@@ -1,1 +1,4 @@
 .venv/
+.env/
+.dlt/secrets.toml
+nhle.duckdb
