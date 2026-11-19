@@ -1,0 +1,7 @@
+hockey_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: '../nhle.duckdb'
+      threads: 4

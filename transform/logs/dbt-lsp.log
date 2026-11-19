@@ -1,0 +1,1013 @@
+==================== 2026-11-19T05:46:50.376325Z | 00000000-0000-0000-0000-000000000000 ====================
+==================== 2026-11-19T05:46:50.376651Z | 16cf7c7e-d482-4ce1-ba24-4fec66e3406c ====================
+05:46:50.376801 [info ]: Starting dbt LSP server
+05:46:50.376825 [info ]: Connecting to LSP client on port 8000
+05:46:50.377382 [info ]: Successfully connected to LSP client
+05:46:50.377420 [info ]: Creating LSP service...
+05:46:50.378378 [info ]: Creating LSP server...
+05:46:50.378420 [info ]: Starting LSP server...
+05:46:50.474868 [info ]: Loading profiles.yml
+==================== 2026-11-19T05:46:50.598164Z | a033a677-71e8-4cdb-aa89-f4b790ce5325 ====================
+05:46:50.598337 [info ]: Started loading project
+05:46:50.598896 [info ]: Loading profiles.yml
+05:46:50.614652 [debug]:    Started loading packages
+05:46:50.615445 [debug]:     Loaded [  0.00s] packages
+05:46:50.616288 [info ]: Finished loading project [  0.02s]
+05:46:50.656422 [info ]: Started parsing
+05:46:50.705994 [debug]:    Started building model nodes
+05:46:50.705987 [debug]:    Started building model nodes
+05:46:50.706053 [debug]:   Finished [  0.00s] building model nodes
+05:46:50.706051 [debug]:    Started building model nodes
+05:46:50.706064 [debug]:   Finished [  0.00s] building model nodes
+05:46:50.706076 [debug]:   Finished [  0.00s] building model nodes
+05:46:50.706596 [debug]:    Started resolving data tests
+05:46:50.706617 [debug]:    Started resolving data tests
+05:46:50.706648 [debug]:   Finished [  0.00s] resolving data tests
+05:46:50.706648 [debug]:   Finished [  0.00s] resolving data tests
+05:46:50.706688 [debug]:    Started resolving data tests
+05:46:50.706753 [debug]:   Finished [  0.00s] resolving data tests
+05:46:50.709344 [debug]:    Started typechecking macros
+05:46:50.863759 [debug]:   Finished [  0.15s] typechecking macros
+05:46:50.864051 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.hockey-analytics
+- models.hockey-analytics.gold
+- models.hockey-analytics.silver
+05:46:50.865407 [info ]: Finished parsing [  0.21s]
+05:46:50.865742 [info ]: Cached model count updated: 0 models (estimate)
+05:46:50.865781 [info ]: Cached model count updated: 0 models (accurate)
+05:46:50.865851 [info ]: Started scheduling
+05:46:50.865954 [info ]: Finished scheduling [  0.00s]
+05:46:50.866014 [debug]: Compilation - 0 nodes selected: {}
+05:46:50.866049 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+05:46:50.866069 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:46:50.866117 [info ]: Started scheduling
+05:46:50.866161 [info ]: Finished scheduling [  0.00s]
+05:46:50.881609 [info ]: Started building task graph
+05:46:50.881693 [info ]: Finished building task graph [  0.00s]
+05:46:50.952842 [info ]: Started scheduling
+05:46:50.952920 [info ]: Finished scheduling [  0.00s]
+05:46:50.953099 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [354ms]
+05:46:50.953223 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-11-19T05:46:52.233943Z | 3ff0cdf0-dd12-4be8-8d5f-1efdc8988319 ====================
+05:46:52.234009 [info ]: Started loading project
+05:46:52.234203 [info ]: Loading profiles.yml
+05:46:52.236072 [info ]: Finished loading project [  0.00s]
+05:46:52.264129 [info ]: Cached model count updated: 0 models (estimate)
+05:46:52.264193 [info ]: Cached model count updated: 0 models (accurate)
+05:46:52.264218 [info ]: Started scheduling
+05:46:52.264250 [info ]: Finished scheduling [  0.00s]
+05:46:52.264267 [debug]: Compilation - 0 nodes selected: {}
+05:46:52.264306 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:46:52.266314 [info ]: Started building task graph
+05:46:52.266447 [info ]: Finished building task graph [  0.00s]
+05:46:52.270421 [info ]: Started scheduling
+05:46:52.270493 [info ]: Finished scheduling [  0.00s]
+05:46:52.277512 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [43ms]
+05:46:52.277665 [info ]: Cached model count updated: 0 models (accurate)
+05:48:00.063751 [debug]: Ignoring unsupported LSP notification
+05:48:00.269941 [debug]: Ignoring unsupported LSP notification
+==================== 2026-11-19T05:48:14.387475Z | c901f708-4417-4e6f-9d11-b58b35828c22 ====================
+05:48:14.387598 [info ]: Started loading project
+05:48:14.387955 [info ]: Loading profiles.yml
+05:48:14.389879 [info ]: Finished loading project [  0.00s]
+==================== 2026-11-19T05:48:14.390972Z | a183f0a5-3ed6-4e1f-aa0c-d68acdbcb5bb ====================
+05:48:14.391026 [info ]: Started loading project
+05:48:14.391205 [info ]: Loading profiles.yml
+05:48:14.397034 [debug]:    Started loading packages
+05:48:14.397603 [debug]:     Loaded [  0.00s] packages
+05:48:14.398190 [info ]: Finished loading project [  0.01s]
+05:48:14.398379 [info ]: Started parsing
+05:48:14.426976 [debug]:    Started building model nodes
+05:48:14.426976 [debug]:    Started building model nodes
+05:48:14.427000 [debug]:    Started building model nodes
+05:48:14.427051 [debug]:   Finished [  0.00s] building model nodes
+05:48:14.427083 [debug]:   Finished [  0.00s] building model nodes
+05:48:14.427143 [debug]:   Finished [  0.00s] building model nodes
+05:48:14.427506 [debug]:    Started resolving data tests
+05:48:14.427547 [debug]:    Started resolving data tests
+05:48:14.427557 [debug]:   Finished [  0.00s] resolving data tests
+05:48:14.427572 [debug]:   Finished [  0.00s] resolving data tests
+05:48:14.427846 [debug]:    Started resolving data tests
+05:48:14.427901 [debug]:   Finished [  0.00s] resolving data tests
+05:48:14.428884 [debug]:    Started typechecking macros
+05:48:14.544596 [debug]:   Finished [  0.12s] typechecking macros
+05:48:14.544845 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.hockey-analytics.bronze
+- models.hockey-analytics.gold
+- models.hockey-analytics.silver
+05:48:14.545622 [info ]: Finished parsing [  0.15s]
+05:48:14.545784 [info ]: Cached model count updated: 0 models (estimate)
+05:48:14.545829 [info ]: Cached model count updated: 0 models (accurate)
+05:48:14.545847 [info ]: Started scheduling
+05:48:14.545872 [info ]: Finished scheduling [  0.00s]
+05:48:14.545883 [debug]: Compilation - 0 nodes selected: {}
+05:48:14.545900 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+05:48:14.545936 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:48:14.545963 [info ]: Started scheduling
+05:48:14.545996 [info ]: Finished scheduling [  0.00s]
+05:48:14.546770 [info ]: Started building task graph
+05:48:14.546809 [info ]: Finished building task graph [  0.00s]
+05:48:14.550317 [info ]: Started scheduling
+05:48:14.550391 [info ]: Finished scheduling [  0.00s]
+05:48:14.550485 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [159ms]
+05:48:14.550552 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [163ms]
+05:48:14.552220 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-11-19T05:48:15.830492Z | 8425609e-f7f5-4b42-b81e-39b9b74cb398 ====================
+05:48:15.830561 [info ]: Started loading project
+05:48:15.830772 [info ]: Loading profiles.yml
+05:48:15.832952 [info ]: Finished loading project [  0.00s]
+05:48:15.863890 [info ]: Cached model count updated: 0 models (estimate)
+05:48:15.863939 [info ]: Cached model count updated: 0 models (accurate)
+05:48:15.863960 [info ]: Started scheduling
+05:48:15.863987 [info ]: Finished scheduling [  0.00s]
+05:48:15.864001 [debug]: Compilation - 0 nodes selected: {}
+05:48:15.864044 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:48:15.865471 [info ]: Started building task graph
+05:48:15.865514 [info ]: Finished building task graph [  0.00s]
+05:48:15.868773 [info ]: Started scheduling
+05:48:15.868847 [info ]: Finished scheduling [  0.00s]
+05:48:15.868927 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [38ms]
+05:48:15.869034 [info ]: Cached model count updated: 0 models (accurate)
+05:50:38.154882 [info ]: Loading profiles.yml
+==================== 2026-11-19T05:52:14.502029Z | 71afb56e-2935-4f76-863b-899047ac50a4 ====================
+05:52:14.502140 [info ]: Started loading project
+05:52:14.502400 [info ]: Loading profiles.yml
+05:52:14.505872 [info ]: Finished loading project [  0.00s]
+==================== 2026-11-19T05:52:14.507026Z | d6609891-be45-4af0-947b-0d6981b151bd ====================
+05:52:14.507106 [info ]: Started loading project
+05:52:14.507326 [info ]: Loading profiles.yml
+05:52:14.578565 [debug]:    Started loading packages
+05:52:14.579171 [debug]:     Loaded [  0.00s] packages
+05:52:14.579845 [info ]: Finished loading project [  0.07s]
+05:52:14.580067 [info ]: Started parsing
+05:52:14.610540 [debug]:    Started building model nodes
+05:52:14.610553 [debug]:    Started building model nodes
+05:52:14.610553 [debug]:    Started building model nodes
+05:52:14.610610 [debug]:   Finished [  0.00s] building model nodes
+05:52:14.610642 [debug]:   Finished [  0.00s] building model nodes
+05:52:14.610664 [debug]:   Finished [  0.00s] building model nodes
+05:52:14.611280 [debug]:    Started resolving data tests
+05:52:14.611329 [debug]:   Finished [  0.00s] resolving data tests
+05:52:14.611358 [debug]:    Started resolving data tests
+05:52:14.611385 [debug]:   Finished [  0.00s] resolving data tests
+05:52:14.611676 [debug]:    Started resolving data tests
+05:52:14.611750 [debug]:   Finished [  0.00s] resolving data tests
+05:52:14.613077 [debug]:    Started typechecking macros
+05:52:14.738351 [debug]:   Finished [  0.13s] typechecking macros
+05:52:14.738613 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- models.hockey-analytics.gold
+- models.hockey-analytics.silver
+05:52:14.739449 [info ]: Finished parsing [  0.16s]
+05:52:14.739612 [info ]: Cached model count updated: 0 models (estimate)
+05:52:14.739641 [info ]: Cached model count updated: 0 models (accurate)
+05:52:14.739672 [info ]: Started scheduling
+05:52:14.739701 [info ]: Finished scheduling [  0.00s]
+05:52:14.739710 [debug]: Compilation - 0 nodes selected: {}
+05:52:14.739728 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+05:52:14.739741 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:52:14.739773 [info ]: Started scheduling
+05:52:14.739809 [info ]: Finished scheduling [  0.00s]
+05:52:14.740546 [info ]: Started building task graph
+05:52:14.740593 [info ]: Finished building task graph [  0.00s]
+05:52:14.746384 [info ]: Started scheduling
+05:52:14.746473 [info ]: Finished scheduling [  0.00s]
+05:52:14.746612 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [239ms]
+05:52:14.746693 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [244ms]
+05:52:14.748010 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-11-19T05:52:16.703657Z | 8af8e7f6-577f-4b9d-aff2-76e3b2ed52f5 ====================
+05:52:16.703730 [info ]: Started loading project
+05:52:16.703927 [info ]: Loading profiles.yml
+05:52:16.705824 [info ]: Finished loading project [  0.00s]
+05:52:16.722832 [info ]: Cached model count updated: 0 models (estimate)
+05:52:16.722884 [info ]: Cached model count updated: 0 models (accurate)
+05:52:16.722905 [info ]: Started scheduling
+05:52:16.722932 [info ]: Finished scheduling [  0.00s]
+05:52:16.722946 [debug]: Compilation - 0 nodes selected: {}
+05:52:16.722964 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:52:16.724004 [info ]: Started building task graph
+05:52:16.724048 [info ]: Finished building task graph [  0.00s]
+05:52:16.727345 [info ]: Started scheduling
+05:52:16.727422 [info ]: Finished scheduling [  0.00s]
+05:52:16.727632 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [23ms]
+05:52:16.727746 [info ]: Cached model count updated: 0 models (accurate)
+05:53:33.229874 [debug]: Ignoring unsupported LSP notification
+05:55:23.943766 [info ]: Loading profiles.yml
+==================== 2026-11-19T05:55:24.067670Z | 8744e7ee-aa66-4fad-8779-8ce7aa8fde91 ====================
+05:55:24.067744 [info ]: Started loading project
+05:55:24.067931 [info ]: Loading profiles.yml
+05:55:24.070106 [info ]: Finished loading project [  0.00s]
+05:55:24.087431 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [19ms]
+05:55:24.087561 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-11-19T05:55:25.321687Z | 877d7893-ba64-42ff-afd5-de095e9a0d8f ====================
+05:55:25.321775 [info ]: Started loading project
+05:55:25.322398 [info ]: Loading profiles.yml
+05:55:25.324694 [info ]: Finished loading project [  0.00s]
+05:55:25.348549 [info ]: Cached model count updated: 0 models (estimate)
+05:55:25.348600 [info ]: Cached model count updated: 0 models (accurate)
+05:55:25.348621 [info ]: Started scheduling
+05:55:25.348647 [info ]: Finished scheduling [  0.00s]
+05:55:25.348660 [debug]: Compilation - 0 nodes selected: {}
+05:55:25.348708 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:55:25.350050 [info ]: Started building task graph
+05:55:25.350093 [info ]: Finished building task graph [  0.00s]
+05:55:25.353238 [info ]: Started scheduling
+05:55:25.353305 [info ]: Finished scheduling [  0.00s]
+05:55:25.353447 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [31ms]
+05:55:25.353544 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-11-19T05:55:34.527895Z | b182b1de-142d-4070-bc8a-deccda6986ab ====================
+05:55:34.527979 [info ]: Started loading project
+05:55:34.528219 [info ]: Loading profiles.yml
+05:55:34.539486 [info ]: Finished loading project [  0.01s]
+==================== 2026-11-19T05:55:34.540932Z | 79472060-786d-413f-8a53-febd67cd8889 ====================
+05:55:34.541002 [info ]: Started loading project
+05:55:34.541191 [info ]: Loading profiles.yml
+05:55:34.623062 [debug]:    Started loading packages
+05:55:34.623708 [debug]:     Loaded [  0.00s] packages
+05:55:34.624333 [info ]: Finished loading project [  0.08s]
+05:55:34.624578 [info ]: Started parsing
+05:55:34.660127 [debug]:    Started building model nodes
+05:55:34.660128 [debug]:    Started building model nodes
+05:55:34.660192 [debug]:   Finished [  0.00s] building model nodes
+05:55:34.660213 [debug]:   Finished [  0.00s] building model nodes
+05:55:34.660368 [debug]:    Started building model nodes
+05:55:34.660413 [debug]:   Finished [  0.00s] building model nodes
+05:55:34.660636 [debug]:    Started resolving data tests
+05:55:34.660659 [debug]:    Started resolving data tests
+05:55:34.660689 [debug]:   Finished [  0.00s] resolving data tests
+05:55:34.660689 [debug]:   Finished [  0.00s] resolving data tests
+05:55:34.660917 [debug]:    Started resolving data tests
+05:55:34.660969 [debug]:   Finished [  0.00s] resolving data tests
+05:55:34.662059 [debug]:    Started typechecking macros
+05:55:34.789705 [debug]:   Finished [  0.13s] typechecking macros
+05:55:34.789946 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- models.hockey-analytics.gold
+- models.hockey-analytics.silver
+05:55:34.790594 [info ]: Finished parsing [  0.17s]
+05:55:34.790816 [info ]: Cached model count updated: 0 models (estimate)
+05:55:34.790848 [info ]: Cached model count updated: 0 models (accurate)
+05:55:34.790866 [info ]: Started scheduling
+05:55:34.790890 [info ]: Finished scheduling [  0.00s]
+05:55:34.790922 [debug]: Compilation - 0 nodes selected: {}
+05:55:34.790942 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+05:55:34.790974 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:55:34.791033 [info ]: Started scheduling
+05:55:34.791064 [info ]: Finished scheduling [  0.00s]
+05:55:34.792083 [info ]: Started building task graph
+05:55:34.792139 [info ]: Finished building task graph [  0.00s]
+05:55:34.795758 [info ]: Started scheduling
+05:55:34.795831 [info ]: Finished scheduling [  0.00s]
+05:55:34.795936 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [255ms]
+05:55:34.796037 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [268ms]
+05:55:34.798369 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-11-19T05:55:36.032002Z | 9af97e08-78a5-433f-bbbd-19e67e1095cd ====================
+05:55:36.032108 [info ]: Started loading project
+05:55:36.032379 [info ]: Loading profiles.yml
+05:55:36.035262 [info ]: Finished loading project [  0.00s]
+05:55:36.062379 [info ]: Cached model count updated: 0 models (estimate)
+05:55:36.062435 [info ]: Cached model count updated: 0 models (accurate)
+05:55:36.062458 [info ]: Started scheduling
+05:55:36.062487 [info ]: Finished scheduling [  0.00s]
+05:55:36.062501 [debug]: Compilation - 0 nodes selected: {}
+05:55:36.062525 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:55:36.064085 [info ]: Started building task graph
+05:55:36.064138 [info ]: Finished building task graph [  0.00s]
+05:55:36.068541 [info ]: Started scheduling
+05:55:36.068616 [info ]: Finished scheduling [  0.00s]
+05:55:36.068891 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [36ms]
+05:55:36.069062 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-11-19T05:55:39.524327Z | 1df3108c-69c0-4abb-b243-c1f8ba0f29a5 ====================
+05:55:39.524467 [info ]: Started loading project
+05:55:39.524920 [info ]: Loading profiles.yml
+05:55:39.529431 [info ]: Finished loading project [  0.00s]
+==================== 2026-11-19T05:55:39.533219Z | bcfca20f-acd8-4cbd-8a50-37d6c3d05716 ====================
+05:55:39.533314 [info ]: Started loading project
+05:55:39.533636 [info ]: Loading profiles.yml
+05:55:39.542579 [debug]:    Started loading packages
+05:55:39.543396 [debug]:     Loaded [  0.00s] packages
+05:55:39.544284 [info ]: Finished loading project [  0.01s]
+05:55:39.544590 [info ]: Started parsing
+05:55:39.577607 [debug]:    Started building model nodes
+05:55:39.577629 [debug]:    Started building model nodes
+05:55:39.577676 [debug]:   Finished [  0.00s] building model nodes
+05:55:39.577686 [debug]:   Finished [  0.00s] building model nodes
+05:55:39.577769 [debug]:    Started building model nodes
+05:55:39.577807 [debug]:   Finished [  0.00s] building model nodes
+05:55:39.578104 [debug]:    Started resolving data tests
+05:55:39.578136 [debug]:    Started resolving data tests
+05:55:39.578161 [debug]:   Finished [  0.00s] resolving data tests
+05:55:39.578162 [debug]:   Finished [  0.00s] resolving data tests
+05:55:39.578300 [debug]:    Started resolving data tests
+05:55:39.578355 [debug]:   Finished [  0.00s] resolving data tests
+05:55:39.579346 [debug]:    Started typechecking macros
+05:55:39.701307 [debug]:   Finished [  0.12s] typechecking macros
+05:55:39.701515 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- models.hockey-analytics.gold
+- models.hockey-analytics.silver
+05:55:39.702264 [info ]: Finished parsing [  0.16s]
+05:55:39.702399 [info ]: Cached model count updated: 0 models (estimate)
+05:55:39.702428 [info ]: Cached model count updated: 0 models (accurate)
+05:55:39.702445 [info ]: Started scheduling
+05:55:39.702469 [info ]: Finished scheduling [  0.00s]
+05:55:39.702477 [debug]: Compilation - 0 nodes selected: {}
+05:55:39.702492 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+05:55:39.702501 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:55:39.702577 [info ]: Started scheduling
+05:55:39.702587 [info ]: Finished scheduling [  0.00s]
+05:55:39.716532 [info ]: Started building task graph
+05:55:39.716591 [info ]: Finished building task graph [  0.00s]
+05:55:39.720420 [info ]: Started scheduling
+05:55:39.720488 [info ]: Finished scheduling [  0.00s]
+05:55:39.720575 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [187ms]
+05:55:39.720650 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [196ms]
+05:55:39.720751 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-11-19T05:55:40.951210Z | 3c2bd67d-5fd1-45e2-96f1-b2db37c2f0f4 ====================
+05:55:40.951279 [info ]: Started loading project
+05:55:40.951530 [info ]: Loading profiles.yml
+05:55:40.953446 [info ]: Finished loading project [  0.00s]
+05:55:40.969625 [info ]: Cached model count updated: 0 models (estimate)
+05:55:40.969686 [info ]: Cached model count updated: 0 models (accurate)
+05:55:40.969708 [info ]: Started scheduling
+05:55:40.969738 [info ]: Finished scheduling [  0.00s]
+05:55:40.969755 [debug]: Compilation - 0 nodes selected: {}
+05:55:40.969774 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:55:40.971019 [info ]: Started building task graph
+05:55:40.971062 [info ]: Finished building task graph [  0.00s]
+05:55:40.975349 [info ]: Started scheduling
+05:55:40.975425 [info ]: Finished scheduling [  0.00s]
+05:55:40.975595 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [24ms]
+05:55:40.975728 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-11-19T05:56:40.397906Z | c4bbd9bf-fde5-4aee-b361-e70add2c0371 ====================
+05:56:40.397979 [info ]: Started loading project
+05:56:40.398171 [info ]: Loading profiles.yml
+05:56:40.400141 [info ]: Finished loading project [  0.00s]
+==================== 2026-11-19T05:56:40.401295Z | 919e06e2-5f5b-4bc3-a245-073df27bdbb9 ====================
+05:56:40.401355 [info ]: Started loading project
+05:56:40.401555 [info ]: Loading profiles.yml
+05:56:40.407886 [debug]:    Started loading packages
+05:56:40.409113 [debug]:     Loaded [  0.00s] packages
+05:56:40.410472 [info ]: Finished loading project [  0.01s]
+05:56:40.410983 [info ]: Started parsing
+05:56:40.446150 [debug]:    Started building model nodes
+05:56:40.446203 [debug]:   Finished [  0.00s] building model nodes
+05:56:40.446325 [debug]:    Started building model nodes
+05:56:40.446367 [debug]:   Finished [  0.00s] building model nodes
+05:56:40.446404 [debug]:    Started building model nodes
+05:56:40.446458 [debug]:   Finished [  0.00s] building model nodes
+05:56:40.446733 [debug]:    Started resolving data tests
+05:56:40.446788 [debug]:   Finished [  0.00s] resolving data tests
+05:56:40.446989 [debug]:    Started resolving data tests
+05:56:40.447027 [debug]:    Started resolving data tests
+05:56:40.447068 [debug]:   Finished [  0.00s] resolving data tests
+05:56:40.447073 [debug]:   Finished [  0.00s] resolving data tests
+05:56:40.448317 [debug]:    Started typechecking macros
+05:56:40.580536 [debug]:   Finished [  0.13s] typechecking macros
+05:56:40.580888 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- models.hockey-analytics.gold
+- models.hockey-analytics.silver
+05:56:40.581895 [info ]: Finished parsing [  0.17s]
+05:56:40.582117 [info ]: Cached model count updated: 0 models (estimate)
+05:56:40.582159 [info ]: Cached model count updated: 0 models (accurate)
+05:56:40.582181 [info ]: Started scheduling
+05:56:40.582210 [info ]: Finished scheduling [  0.00s]
+05:56:40.582250 [debug]: Compilation - 0 nodes selected: {}
+05:56:40.582284 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+05:56:40.582329 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:56:40.582364 [info ]: Started scheduling
+05:56:40.582379 [info ]: Finished scheduling [  0.00s]
+05:56:40.583659 [info ]: Started building task graph
+05:56:40.583714 [info ]: Finished building task graph [  0.00s]
+05:56:40.587930 [info ]: Started scheduling
+05:56:40.588001 [info ]: Finished scheduling [  0.00s]
+05:56:40.588099 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [186ms]
+05:56:40.588174 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [190ms]
+05:56:40.590246 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-11-19T05:56:41.824734Z | 0738e341-1ddd-40e8-ae3a-43c797863e15 ====================
+05:56:41.824867 [info ]: Started loading project
+05:56:41.825081 [info ]: Loading profiles.yml
+05:56:41.826956 [info ]: Finished loading project [  0.00s]
+05:56:41.845520 [info ]: Cached model count updated: 0 models (estimate)
+05:56:41.845582 [info ]: Cached model count updated: 0 models (accurate)
+05:56:41.845608 [info ]: Started scheduling
+05:56:41.845637 [info ]: Finished scheduling [  0.00s]
+05:56:41.845652 [debug]: Compilation - 0 nodes selected: {}
+05:56:41.845720 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:56:41.847117 [info ]: Started building task graph
+05:56:41.847173 [info ]: Finished building task graph [  0.00s]
+05:56:41.851257 [info ]: Started scheduling
+05:56:41.851325 [info ]: Finished scheduling [  0.00s]
+05:56:41.851484 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [26ms]
+05:56:41.851608 [info ]: Cached model count updated: 0 models (accurate)
+05:56:52.047250 [info ]: Loading profiles.yml
+==================== 2026-11-19T05:56:52.190080Z | 0ea30ad4-9294-4f6c-a886-58db51e38bbc ====================
+05:56:52.190164 [info ]: Started loading project
+05:56:52.190391 [info ]: Loading profiles.yml
+05:56:52.192671 [info ]: Finished loading project [  0.00s]
+05:56:52.212299 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [22ms]
+05:56:52.212533 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-11-19T05:56:53.446446Z | bb9fd458-64a2-453a-9bcc-61cf5428aba1 ====================
+05:56:53.446525 [info ]: Started loading project
+05:56:53.446721 [info ]: Loading profiles.yml
+05:56:53.448931 [info ]: Finished loading project [  0.00s]
+05:56:53.466211 [info ]: Cached model count updated: 0 models (estimate)
+05:56:53.466262 [info ]: Cached model count updated: 0 models (accurate)
+05:56:53.466284 [info ]: Started scheduling
+05:56:53.466312 [info ]: Finished scheduling [  0.00s]
+05:56:53.466325 [debug]: Compilation - 0 nodes selected: {}
+05:56:53.466342 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:56:53.467562 [info ]: Started building task graph
+05:56:53.467610 [info ]: Finished building task graph [  0.00s]
+05:56:53.471499 [info ]: Started scheduling
+05:56:53.471574 [info ]: Finished scheduling [  0.00s]
+05:56:53.471854 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [25ms]
+05:56:53.471952 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-11-19T05:56:56.985693Z | c365ebd0-84ae-437b-b5ed-4be3fb6099cc ====================
+05:56:56.985785 [info ]: Started loading project
+05:56:56.986056 [info ]: Loading profiles.yml
+05:56:56.988795 [info ]: Finished loading project [  0.00s]
+05:56:57.012076 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [26ms]
+05:56:57.012198 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-11-19T05:56:58.247799Z | bb84aff3-080f-439d-8cb6-ea841d216aaf ====================
+05:56:58.247872 [info ]: Started loading project
+05:56:58.248423 [info ]: Loading profiles.yml
+05:56:58.250461 [info ]: Finished loading project [  0.00s]
+05:56:58.266655 [info ]: Cached model count updated: 0 models (estimate)
+05:56:58.266710 [info ]: Cached model count updated: 0 models (accurate)
+05:56:58.266733 [info ]: Started scheduling
+05:56:58.266760 [info ]: Finished scheduling [  0.00s]
+05:56:58.266773 [debug]: Compilation - 0 nodes selected: {}
+05:56:58.266793 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:56:58.268024 [info ]: Started building task graph
+05:56:58.268067 [info ]: Finished building task graph [  0.00s]
+05:56:58.271238 [info ]: Started scheduling
+05:56:58.271310 [info ]: Finished scheduling [  0.00s]
+05:56:58.271467 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [23ms]
+05:56:58.271572 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-11-19T05:57:14.139766Z | 6665a851-43b8-4c24-b418-0fed8197a175 ====================
+05:57:14.139849 [info ]: Started loading project
+05:57:14.140059 [info ]: Loading profiles.yml
+05:57:14.142357 [info ]: Finished loading project [  0.00s]
+==================== 2026-11-19T05:57:14.143569Z | 7ecf998f-046d-4b20-a515-c1ca67807477 ====================
+05:57:14.143641 [info ]: Started loading project
+05:57:14.143838 [info ]: Loading profiles.yml
+05:57:14.150181 [debug]:    Started loading packages
+05:57:14.150769 [debug]:     Loaded [  0.00s] packages
+05:57:14.151388 [info ]: Finished loading project [  0.01s]
+05:57:14.151633 [info ]: Started parsing (1 nodes)
+05:57:14.177255 [debug]:    Started building model nodes
+05:57:14.177317 [debug]:   Finished [  0.00s] building model nodes
+05:57:14.177394 [debug]:    Started building model nodes
+05:57:14.177406 [debug]:   Finished [  0.00s] building model nodes
+05:57:14.177998 [debug]:    Started resolving data tests
+05:57:14.178029 [debug]:    Started resolving data tests
+05:57:14.178070 [debug]:   Finished [  0.00s] resolving data tests
+05:57:14.178077 [debug]:   Finished [  0.00s] resolving data tests
+05:57:14.226028 [debug]:    Started building model nodes
+05:57:14.238532 [debug]:   Finished [  0.01s] building model nodes
+05:57:14.239069 [debug]:    Started resolving data tests
+05:57:14.239118 [debug]:   Finished [  0.00s] resolving data tests
+05:57:14.239269 [debug]: Finished parsing models/silver/team_standings.sql [  0.06s]
+05:57:14.239831 [debug]:    Started typechecking macros
+05:57:14.362609 [debug]:   Finished [  0.12s] typechecking macros
+05:57:14.373219 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.hockey-analytics.gold
+05:57:14.374138 [info ]: Finished parsing [  0.22s] (1 nodes, 0 skipped, 0 errors)
+05:57:14.374328 [info ]: Cached model count updated: 1 models (estimate)
+05:57:14.374358 [info ]: Cached model count updated: 1 models (accurate)
+05:57:14.374378 [info ]: Started scheduling
+05:57:14.374403 [info ]: Finished scheduling [  0.00s]
+05:57:14.374412 [debug]: Compilation - 0 nodes selected: {}
+05:57:14.374428 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+05:57:14.374460 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:57:14.374483 [info ]: Started scheduling
+05:57:14.374497 [info ]: Finished scheduling [  0.00s]
+05:57:14.375403 [info ]: Started building task graph
+05:57:14.375443 [info ]: Finished building task graph [  0.00s]
+05:57:14.378631 [info ]: Started scheduling
+05:57:14.378706 [info ]: Finished scheduling [  0.00s]
+05:57:14.378969 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [235ms]
+05:57:14.379048 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [239ms]
+05:57:14.380581 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-11-19T05:57:15.617072Z | 4d32cb41-937b-4ac2-a7c4-2239dedb6e84 ====================
+05:57:15.617156 [info ]: Started loading project
+05:57:15.617405 [info ]: Loading profiles.yml
+05:57:15.619537 [info ]: Finished loading project [  0.00s]
+05:57:15.635746 [info ]: Cached model count updated: 1 models (estimate)
+05:57:15.635801 [info ]: Cached model count updated: 1 models (accurate)
+05:57:15.635827 [info ]: Started scheduling
+05:57:15.635859 [info ]: Finished scheduling [  0.00s]
+05:57:15.635873 [debug]: Compilation - 0 nodes selected: {}
+05:57:15.635891 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:57:15.637085 [info ]: Started building task graph
+05:57:15.637129 [info ]: Finished building task graph [  0.00s]
+05:57:15.640837 [info ]: Started scheduling
+05:57:15.640909 [info ]: Finished scheduling [  0.00s]
+05:57:15.641328 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [24ms]
+05:57:15.641460 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-11-19T05:57:37.933347Z | a56a0c3e-cc86-4774-87a6-07f9ebfec6ad ====================
+05:57:37.933429 [info ]: Started loading project
+05:57:37.933627 [info ]: Loading profiles.yml
+05:57:37.935752 [info ]: Finished loading project [  0.00s]
+==================== 2026-11-19T05:57:37.936984Z | 4a2ddbf8-f7a3-4760-9b51-accf8fbe8413 ====================
+05:57:37.937045 [info ]: Started loading project
+05:57:37.937223 [info ]: Loading profiles.yml
+05:57:37.944048 [debug]:    Started loading packages
+05:57:37.944731 [debug]:     Loaded [  0.00s] packages
+05:57:37.945389 [info ]: Finished loading project [  0.01s]
+05:57:37.945612 [info ]: Started parsing (1 nodes)
+05:57:37.972979 [debug]:    Started building model nodes
+05:57:37.973030 [debug]:   Finished [  0.00s] building model nodes
+05:57:37.973046 [debug]:    Started building model nodes
+05:57:37.973061 [debug]:   Finished [  0.00s] building model nodes
+05:57:37.973466 [debug]:    Started building model nodes
+05:57:37.973466 [debug]:    Started resolving data tests
+05:57:37.973630 [debug]:    Started resolving data tests
+05:57:37.973627 [debug]:   Finished [  0.00s] resolving data tests
+05:57:37.973712 [debug]:   Finished [  0.00s] resolving data tests
+05:57:37.973961 [debug]:   Finished [  0.00s] building model nodes
+05:57:37.974425 [debug]:    Started resolving data tests
+05:57:37.974471 [debug]:   Finished [  0.00s] resolving data tests
+05:57:37.974584 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+05:57:37.975045 [debug]:    Started typechecking macros
+05:57:38.099011 [debug]:   Finished [  0.12s] typechecking macros
+05:57:38.099375 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.hockey-analytics.gold
+05:57:38.100298 [info ]: Finished parsing [  0.15s] (1 nodes, 0 skipped, 0 errors)
+05:57:38.100519 [info ]: Cached model count updated: 1 models (estimate)
+05:57:38.100554 [info ]: Cached model count updated: 1 models (accurate)
+05:57:38.100576 [info ]: Started scheduling
+05:57:38.100608 [info ]: Finished scheduling [  0.00s]
+05:57:38.100620 [debug]: Compilation - 0 nodes selected: {}
+05:57:38.100665 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+05:57:38.100709 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:57:38.100741 [info ]: Started scheduling
+05:57:38.100761 [info ]: Finished scheduling [  0.00s]
+05:57:38.102205 [info ]: Started building task graph
+05:57:38.102263 [info ]: Finished building task graph [  0.00s]
+05:57:38.106296 [info ]: Started scheduling
+05:57:38.106381 [info ]: Finished scheduling [  0.00s]
+05:57:38.106570 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [169ms]
+05:57:38.106644 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [173ms]
+05:57:38.109478 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-11-19T05:57:39.346516Z | f4bd91c3-da91-4da0-b369-a7a4a6b53e4a ====================
+05:57:39.346600 [info ]: Started loading project
+05:57:39.346803 [info ]: Loading profiles.yml
+05:57:39.349015 [info ]: Finished loading project [  0.00s]
+05:57:39.364998 [info ]: Cached model count updated: 1 models (estimate)
+05:57:39.365052 [info ]: Cached model count updated: 1 models (accurate)
+05:57:39.365078 [info ]: Started scheduling
+05:57:39.365111 [info ]: Finished scheduling [  0.00s]
+05:57:39.365127 [debug]: Compilation - 0 nodes selected: {}
+05:57:39.365152 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:57:39.366419 [info ]: Started building task graph
+05:57:39.366470 [info ]: Finished building task graph [  0.00s]
+05:57:39.370572 [info ]: Started scheduling
+05:57:39.370703 [info ]: Finished scheduling [  0.00s]
+05:57:39.370828 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [24ms]
+05:57:39.371017 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-11-19T05:57:42.585318Z | c7f3e623-5f94-4419-9f60-8172f1820eea ====================
+05:57:42.585409 [info ]: Started loading project
+05:57:42.585660 [info ]: Loading profiles.yml
+05:57:42.588709 [info ]: Finished loading project [  0.00s]
+==================== 2026-11-19T05:57:42.590145Z | 79c490bb-1e56-4a1f-a7aa-c49246dd6571 ====================
+05:57:42.590248 [info ]: Started loading project
+05:57:42.590493 [info ]: Loading profiles.yml
+05:57:42.599631 [debug]:    Started loading packages
+05:57:42.600726 [debug]:     Loaded [  0.00s] packages
+05:57:42.602163 [info ]: Finished loading project [  0.01s]
+05:57:42.602470 [info ]: Started parsing (1 nodes)
+05:57:42.637428 [debug]:    Started building model nodes
+05:57:42.637477 [debug]:    Started building model nodes
+05:57:42.637508 [debug]:   Finished [  0.00s] building model nodes
+05:57:42.637518 [debug]:   Finished [  0.00s] building model nodes
+05:57:42.638118 [debug]:    Started resolving data tests
+05:57:42.638209 [debug]:   Finished [  0.00s] resolving data tests
+05:57:42.638320 [debug]:    Started resolving data tests
+05:57:42.638413 [debug]:   Finished [  0.00s] resolving data tests
+05:57:42.638674 [debug]:    Started building model nodes
+05:57:42.639379 [debug]:   Finished [  0.00s] building model nodes
+05:57:42.640088 [debug]:    Started resolving data tests
+05:57:42.640250 [debug]:   Finished [  0.00s] resolving data tests
+05:57:42.640492 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+05:57:42.641224 [debug]:    Started typechecking macros
+05:57:42.790296 [debug]:   Finished [  0.15s] typechecking macros
+05:57:42.790530 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.hockey-analytics.gold
+05:57:42.791417 [info ]: Finished parsing [  0.19s] (1 nodes, 0 skipped, 0 errors)
+05:57:42.791625 [info ]: Cached model count updated: 1 models (estimate)
+05:57:42.791651 [info ]: Cached model count updated: 1 models (accurate)
+05:57:42.791672 [info ]: Started scheduling
+05:57:42.791700 [info ]: Finished scheduling [  0.00s]
+05:57:42.791718 [debug]: Compilation - 0 nodes selected: {}
+05:57:42.791739 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+05:57:42.791775 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:57:42.791801 [info ]: Started scheduling
+05:57:42.791818 [info ]: Finished scheduling [  0.00s]
+05:57:42.792916 [info ]: Started building task graph
+05:57:42.792967 [info ]: Finished building task graph [  0.00s]
+05:57:42.796807 [info ]: Started scheduling
+05:57:42.796889 [info ]: Finished scheduling [  0.00s]
+05:57:42.797252 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [207ms]
+05:57:42.797341 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [212ms]
+05:57:42.799263 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-11-19T05:57:44.040363Z | 75fcc4bb-b4f6-4fd9-bc48-d25110a9f096 ====================
+05:57:44.040477 [info ]: Started loading project
+05:57:44.040705 [info ]: Loading profiles.yml
+05:57:44.042763 [info ]: Finished loading project [  0.00s]
+05:57:44.059273 [info ]: Cached model count updated: 1 models (estimate)
+05:57:44.059327 [info ]: Cached model count updated: 1 models (accurate)
+05:57:44.059351 [info ]: Started scheduling
+05:57:44.059383 [info ]: Finished scheduling [  0.00s]
+05:57:44.059397 [debug]: Compilation - 0 nodes selected: {}
+05:57:44.059414 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:57:44.060792 [info ]: Started building task graph
+05:57:44.060842 [info ]: Finished building task graph [  0.00s]
+05:57:44.064212 [info ]: Started scheduling
+05:57:44.064282 [info ]: Finished scheduling [  0.00s]
+05:57:44.064441 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [24ms]
+05:57:44.064570 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-11-19T05:57:58.529806Z | 3dec5678-2122-45de-9400-ad6517a103f2 ====================
+05:57:58.529889 [info ]: Started loading project
+05:57:58.530080 [info ]: Loading profiles.yml
+05:57:58.532569 [info ]: Finished loading project [  0.00s]
+==================== 2026-11-19T05:57:58.534091Z | 89aea582-74ab-45a0-adad-9617850754f7 ====================
+05:57:58.534162 [info ]: Started loading project
+05:57:58.534350 [info ]: Loading profiles.yml
+05:57:58.541256 [debug]:    Started loading packages
+05:57:58.541916 [debug]:     Loaded [  0.00s] packages
+05:57:58.542862 [info ]: Finished loading project [  0.01s]
+05:57:58.543089 [info ]: Started parsing (2 nodes)
+05:57:58.571381 [debug]:    Started building model nodes
+05:57:58.571379 [debug]:    Started building model nodes
+05:57:58.571444 [debug]:   Finished [  0.00s] building model nodes
+05:57:58.571495 [debug]:   Finished [  0.00s] building model nodes
+05:57:58.572063 [debug]:    Started resolving data tests
+05:57:58.572127 [debug]:   Finished [  0.00s] resolving data tests
+05:57:58.572207 [debug]:    Started resolving data tests
+05:57:58.572240 [debug]: Finished parsing models/silver/gold/team_standings_by_day.sql [  0.00s]
+05:57:58.572283 [debug]:   Finished [  0.00s] resolving data tests
+05:57:58.572489 [debug]:    Started building model nodes
+05:57:58.573401 [debug]:   Finished [  0.00s] building model nodes
+05:57:58.573900 [debug]:    Started resolving data tests
+05:57:58.573946 [debug]:   Finished [  0.00s] resolving data tests
+05:57:58.574081 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+05:57:58.574654 [debug]:    Started typechecking macros
+05:57:58.705270 [debug]:   Finished [  0.13s] typechecking macros
+05:57:58.705492 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.hockey-analytics.gold
+05:57:58.706263 [info ]: Finished parsing [  0.16s] (2 nodes, 0 skipped, 0 errors)
+05:57:58.706441 [info ]: Cached model count updated: 2 models (estimate)
+05:57:58.706470 [info ]: Cached model count updated: 2 models (accurate)
+05:57:58.706491 [info ]: Started scheduling
+05:57:58.706519 [info ]: Finished scheduling [  0.00s]
+05:57:58.706547 [debug]: Compilation - 0 nodes selected: {}
+05:57:58.706565 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+05:57:58.706577 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:57:58.706596 [info ]: Started scheduling
+05:57:58.706630 [info ]: Finished scheduling [  0.00s]
+05:57:58.707465 [info ]: Started building task graph
+05:57:58.707505 [info ]: Finished building task graph [  0.00s]
+05:57:58.711110 [info ]: Started scheduling
+05:57:58.711186 [info ]: Finished scheduling [  0.00s]
+05:57:58.711279 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [177ms]
+05:57:58.711345 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [181ms]
+05:57:58.713588 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T05:57:59.947659Z | 9515c273-747c-492b-a22b-e04bd56ed2c2 ====================
+05:57:59.947749 [info ]: Started loading project
+05:57:59.948106 [info ]: Loading profiles.yml
+05:57:59.950552 [info ]: Finished loading project [  0.00s]
+05:57:59.966926 [info ]: Cached model count updated: 2 models (estimate)
+05:57:59.966986 [info ]: Cached model count updated: 2 models (accurate)
+05:57:59.967015 [info ]: Started scheduling
+05:57:59.967053 [info ]: Finished scheduling [  0.00s]
+05:57:59.967067 [debug]: Compilation - 0 nodes selected: {}
+05:57:59.967088 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:57:59.968601 [info ]: Started building task graph
+05:57:59.968653 [info ]: Finished building task graph [  0.00s]
+05:57:59.972556 [info ]: Started scheduling
+05:57:59.972631 [info ]: Finished scheduling [  0.00s]
+05:57:59.972874 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [25ms]
+05:57:59.973016 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T05:58:00.613059Z | 3b068ca1-ef3d-45b1-aea0-f87d95741a0d ====================
+05:58:00.613128 [info ]: Started loading project
+05:58:00.613338 [info ]: Loading profiles.yml
+05:58:00.615397 [info ]: Finished loading project [  0.00s]
+05:58:00.631671 [info ]: Cached model count updated: 2 models (estimate)
+05:58:00.631721 [info ]: Cached model count updated: 2 models (accurate)
+05:58:00.631750 [info ]: Started scheduling
+05:58:00.633541 [info ]: Finished scheduling [  0.00s]
+05:58:00.633632 [debug]: Compilation - 0 nodes selected: {}
+05:58:00.633690 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+fqn:model.hockey-analytics.team_standings_by_day' does not match any enabled nodes
+05:58:00.633738 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:58:00.635366 [info ]: Started building task graph
+05:58:00.635418 [info ]: Finished building task graph [  0.00s]
+05:58:00.639372 [info ]: Started scheduling
+05:58:00.639455 [info ]: Finished scheduling [  0.00s]
+05:58:00.639515 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [26ms]
+05:58:00.639598 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T05:58:02.564555Z | e88a30a6-ff53-4ab8-ad19-4221e0bace43 ====================
+05:58:02.564624 [info ]: Started loading project
+05:58:02.564817 [info ]: Loading profiles.yml
+05:58:02.566796 [info ]: Finished loading project [  0.00s]
+05:58:02.582227 [info ]: Cached model count updated: 2 models (estimate)
+05:58:02.582278 [info ]: Cached model count updated: 2 models (accurate)
+05:58:02.582304 [info ]: Started scheduling
+05:58:02.582338 [info ]: Finished scheduling [  0.00s]
+05:58:02.582352 [debug]: Compilation - 0 nodes selected: {}
+05:58:02.582371 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:58:02.583628 [info ]: Started building task graph
+05:58:02.583671 [info ]: Finished building task graph [  0.00s]
+05:58:02.586819 [info ]: Started scheduling
+05:58:02.586898 [info ]: Finished scheduling [  0.00s]
+05:58:02.587088 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [22ms]
+05:58:02.587196 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T05:58:03.273117Z | 68f88f8e-de2a-4dab-985c-91debde9d550 ====================
+05:58:03.273190 [info ]: Started loading project
+05:58:03.273385 [info ]: Loading profiles.yml
+05:58:03.275605 [info ]: Finished loading project [  0.00s]
+05:58:03.291420 [info ]: Cached model count updated: 2 models (estimate)
+05:58:03.291477 [info ]: Cached model count updated: 2 models (accurate)
+05:58:03.291508 [info ]: Started scheduling
+05:58:03.291553 [info ]: Finished scheduling [  0.00s]
+05:58:03.291567 [debug]: Compilation - 0 nodes selected: {}
+05:58:03.291595 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+fqn:model.hockey-analytics.team_standings_by_day' does not match any enabled nodes
+05:58:03.291630 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:58:03.292764 [info ]: Started building task graph
+05:58:03.292808 [info ]: Finished building task graph [  0.00s]
+05:58:03.296465 [info ]: Started scheduling
+05:58:03.296539 [info ]: Finished scheduling [  0.00s]
+05:58:03.296747 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [23ms]
+05:58:03.296839 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T05:58:04.590144Z | 19be9d8a-1292-4a9b-8940-232ec51186bc ====================
+05:58:04.590282 [info ]: Started loading project
+05:58:04.590801 [info ]: Loading profiles.yml
+05:58:04.595938 [info ]: Finished loading project [  0.01s]
+05:58:04.615392 [info ]: Cached model count updated: 2 models (estimate)
+05:58:04.615444 [info ]: Cached model count updated: 2 models (accurate)
+05:58:04.615470 [info ]: Started scheduling
+05:58:04.615503 [info ]: Finished scheduling [  0.00s]
+05:58:04.615517 [debug]: Compilation - 0 nodes selected: {}
+05:58:04.615533 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:58:04.616887 [info ]: Started building task graph
+05:58:04.616932 [info ]: Finished building task graph [  0.00s]
+05:58:04.620013 [info ]: Started scheduling
+05:58:04.620079 [info ]: Finished scheduling [  0.00s]
+05:58:04.620235 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [30ms]
+05:58:04.620341 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T05:58:10.045489Z | ddd3d7f3-2a22-4add-ba33-b85a5a4523b5 ====================
+05:58:10.045589 [info ]: Started loading project
+05:58:10.045917 [info ]: Loading profiles.yml
+05:58:10.048867 [info ]: Finished loading project [  0.00s]
+==================== 2026-11-19T05:58:10.050704Z | 69a0e621-b4f9-4b4f-8e4a-00bf538bc5d7 ====================
+05:58:10.050782 [info ]: Started loading project
+05:58:10.051033 [info ]: Loading profiles.yml
+05:58:10.058131 [debug]:    Started loading packages
+05:58:10.058782 [debug]:     Loaded [  0.00s] packages
+05:58:10.059455 [info ]: Finished loading project [  0.01s]
+05:58:10.059691 [info ]: Started parsing (2 nodes)
+05:58:10.086661 [debug]:    Started building model nodes
+05:58:10.086717 [debug]:   Finished [  0.00s] building model nodes
+05:58:10.086880 [debug]:    Started building model nodes
+05:58:10.086924 [debug]:   Finished [  0.00s] building model nodes
+05:58:10.087231 [debug]:    Started resolving data tests
+05:58:10.087285 [debug]:   Finished [  0.00s] resolving data tests
+05:58:10.087333 [debug]: Finished parsing models/gold/team_standings_by_day.sql [  0.00s]
+05:58:10.087390 [debug]:    Started resolving data tests
+05:58:10.087425 [debug]:   Finished [  0.00s] resolving data tests
+05:58:10.088000 [debug]:    Started building model nodes
+05:58:10.088852 [debug]:   Finished [  0.00s] building model nodes
+05:58:10.089345 [debug]:    Started resolving data tests
+05:58:10.089400 [debug]:   Finished [  0.00s] resolving data tests
+05:58:10.089525 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+05:58:10.090233 [debug]:    Started typechecking macros
+05:58:10.215116 [debug]:   Finished [  0.12s] typechecking macros
+05:58:10.217022 [info ]: Finished parsing [  0.16s] (2 nodes, 0 skipped, 0 errors)
+05:58:10.217560 [info ]: Cached model count updated: 2 models (estimate)
+05:58:10.217632 [info ]: Cached model count updated: 2 models (accurate)
+05:58:10.217670 [info ]: Started scheduling
+05:58:10.217707 [info ]: Finished scheduling [  0.00s]
+05:58:10.217722 [debug]: Compilation - 0 nodes selected: {}
+05:58:10.217747 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+05:58:10.217790 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:58:10.217819 [info ]: Started scheduling
+05:58:10.217838 [info ]: Finished scheduling [  0.00s]
+05:58:10.219253 [info ]: Started building task graph
+05:58:10.219304 [info ]: Finished building task graph [  0.00s]
+05:58:10.223504 [info ]: Started scheduling
+05:58:10.223592 [info ]: Finished scheduling [  0.00s]
+05:58:10.223702 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [172ms]
+05:58:10.223800 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [178ms]
+05:58:10.225542 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T05:58:11.488760Z | a3901b15-0294-43c8-97c8-6395f4092282 ====================
+05:58:11.488839 [info ]: Started loading project
+05:58:11.489055 [info ]: Loading profiles.yml
+05:58:11.491061 [info ]: Finished loading project [  0.00s]
+05:58:11.507468 [info ]: Cached model count updated: 2 models (estimate)
+05:58:11.507527 [info ]: Cached model count updated: 2 models (accurate)
+05:58:11.507554 [info ]: Started scheduling
+05:58:11.507591 [info ]: Finished scheduling [  0.00s]
+05:58:11.507619 [debug]: Compilation - 0 nodes selected: {}
+05:58:11.507642 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:58:11.509095 [info ]: Started building task graph
+05:58:11.509142 [info ]: Finished building task graph [  0.00s]
+05:58:11.512822 [info ]: Started scheduling
+05:58:11.512896 [info ]: Finished scheduling [  0.00s]
+05:58:11.513115 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [24ms]
+05:58:11.513237 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T05:58:12.153183Z | 7328ad62-a2fa-4833-9dd0-6d68cd73c894 ====================
+05:58:12.153278 [info ]: Started loading project
+05:58:12.153597 [info ]: Loading profiles.yml
+05:58:12.155927 [info ]: Finished loading project [  0.00s]
+05:58:12.172125 [info ]: Cached model count updated: 2 models (estimate)
+05:58:12.172171 [info ]: Cached model count updated: 2 models (accurate)
+05:58:12.172199 [info ]: Started scheduling
+05:58:12.172243 [info ]: Finished scheduling [  0.00s]
+05:58:12.172293 [debug]: Compilation - 0 nodes selected: {}
+05:58:12.172316 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+fqn:model.hockey-analytics.team_standings_by_day' does not match any enabled nodes
+05:58:12.172351 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:58:12.173884 [info ]: Started building task graph
+05:58:12.173939 [info ]: Finished building task graph [  0.00s]
+05:58:12.177653 [info ]: Started scheduling
+05:58:12.177730 [info ]: Finished scheduling [  0.00s]
+05:58:12.177899 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [24ms]
+05:58:12.177992 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T05:58:13.473456Z | d3d53bcb-deb4-4dbc-833e-670bc0524200 ====================
+05:58:13.473542 [info ]: Started loading project
+05:58:13.473792 [info ]: Loading profiles.yml
+05:58:13.476426 [info ]: Finished loading project [  0.00s]
+05:58:13.510579 [info ]: Cached model count updated: 2 models (estimate)
+05:58:13.510638 [info ]: Cached model count updated: 2 models (accurate)
+05:58:13.510667 [info ]: Started scheduling
+05:58:13.510703 [info ]: Finished scheduling [  0.00s]
+05:58:13.510718 [debug]: Compilation - 0 nodes selected: {}
+05:58:13.510736 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:58:13.512194 [info ]: Started building task graph
+05:58:13.512243 [info ]: Finished building task graph [  0.00s]
+05:58:13.515476 [info ]: Started scheduling
+05:58:13.515558 [info ]: Finished scheduling [  0.00s]
+05:58:13.515702 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [42ms]
+05:58:13.515851 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T05:58:17.532964Z | 9c86c6cc-ede3-4316-bd30-74c23579402c ====================
+05:58:17.533032 [info ]: Started loading project
+05:58:17.533222 [info ]: Loading profiles.yml
+05:58:17.535232 [info ]: Finished loading project [  0.00s]
+==================== 2026-11-19T05:58:17.536357Z | 1abc61b2-08c9-498f-bab4-cfdfa9f8cf9f ====================
+05:58:17.536426 [info ]: Started loading project
+05:58:17.536589 [info ]: Loading profiles.yml
+05:58:17.542763 [debug]:    Started loading packages
+05:58:17.544095 [debug]:     Loaded [  0.00s] packages
+05:58:17.545544 [info ]: Finished loading project [  0.01s]
+05:58:17.545973 [info ]: Started parsing (2 nodes)
+05:58:17.579495 [debug]:    Started building model nodes
+05:58:17.579575 [debug]:   Finished [  0.00s] building model nodes
+05:58:17.579632 [debug]: Finished parsing models/gold/team_standings_by_day.sql [  0.00s]
+05:58:17.579929 [debug]:    Started building model nodes
+05:58:17.580239 [debug]:    Started building model nodes
+05:58:17.580332 [debug]:    Started resolving data tests
+05:58:17.580345 [debug]:   Finished [  0.00s] building model nodes
+05:58:17.580380 [debug]:   Finished [  0.00s] resolving data tests
+05:58:17.580830 [debug]:   Finished [  0.00s] building model nodes
+05:58:17.581253 [debug]:    Started resolving data tests
+05:58:17.581296 [debug]:   Finished [  0.00s] resolving data tests
+05:58:17.581414 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+05:58:17.581680 [debug]:    Started resolving data tests
+05:58:17.581837 [debug]:   Finished [  0.00s] resolving data tests
+05:58:17.584201 [debug]:    Started typechecking macros
+05:58:17.714334 [debug]:   Finished [  0.13s] typechecking macros
+05:58:17.715269 [info ]: Finished parsing [  0.17s] (2 nodes, 0 skipped, 0 errors)
+05:58:17.715479 [info ]: Cached model count updated: 2 models (estimate)
+05:58:17.715512 [info ]: Cached model count updated: 2 models (accurate)
+05:58:17.715534 [info ]: Started scheduling
+05:58:17.715559 [info ]: Finished scheduling [  0.00s]
+05:58:17.715567 [debug]: Compilation - 0 nodes selected: {}
+05:58:17.715588 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+05:58:17.715631 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:58:17.715669 [info ]: Started scheduling
+05:58:17.715685 [info ]: Finished scheduling [  0.00s]
+05:58:17.716805 [info ]: Started building task graph
+05:58:17.716851 [info ]: Finished building task graph [  0.00s]
+05:58:17.720525 [info ]: Started scheduling
+05:58:17.720615 [info ]: Finished scheduling [  0.00s]
+05:58:17.720747 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [184ms]
+05:58:17.720811 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [187ms]
+05:58:17.722045 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T05:58:18.957211Z | c72728d8-d45d-4980-b2d8-9a48851c415a ====================
+05:58:18.957288 [info ]: Started loading project
+05:58:18.957482 [info ]: Loading profiles.yml
+05:58:18.959327 [info ]: Finished loading project [  0.00s]
+05:58:18.975402 [info ]: Cached model count updated: 2 models (estimate)
+05:58:18.975458 [info ]: Cached model count updated: 2 models (accurate)
+05:58:18.975485 [info ]: Started scheduling
+05:58:18.975522 [info ]: Finished scheduling [  0.00s]
+05:58:18.975537 [debug]: Compilation - 0 nodes selected: {}
+05:58:18.975555 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+05:58:18.976754 [info ]: Started building task graph
+05:58:18.976795 [info ]: Finished building task graph [  0.00s]
+05:58:18.979983 [info ]: Started scheduling
+05:58:18.980050 [info ]: Finished scheduling [  0.00s]
+05:58:18.980220 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [23ms]
+05:58:18.980348 [info ]: Cached model count updated: 2 models (accurate)
+05:58:33.368900 [info ]: Loading profiles.yml

@@ -1,0 +1,152 @@
+==================== 2026-11-19T05:41:09.942676Z | 01a1f252-b8ac-70e3-b356-ad33ac070f6a ====================
+05:41:09.943563 [info ]: dbt 2.0.12
+05:41:09.959656 [info ]: Started loading project
+05:41:10.003297 [info ]: Loading ~/.dbt/profiles.yml
+05:41:10.031546 [info ]: Finished loading project [  0.07s]
+05:41:10.031739 [error]: [IoError (dbt1001)]: Profile 'hockey_analytics' not found in profiles.yml
+  --> transform/dbt_project.yml:2:10
+05:41:10.311367 [info ]: 
+==================== Execution Summary =====================
+Finished 'debug' with 1 error [368ms]
+==================== 2026-11-19T05:42:02.047970Z | 01a1f253-843c-7b53-a41a-2a38a3a75d9f ====================
+05:42:02.048251 [info ]: dbt 2.0.12
+05:42:02.048606 [info ]: Started loading project
+05:42:02.049697 [info ]: Loading profiles.yml
+05:42:02.084203 [info ]: Finished loading project [  0.04s]
+05:42:02.109536 [info ]: Started debugging
+05:42:02.109664 [info ]: Debugging profile: dev
+05:42:02.109720 [info ]: Debugging dbt version: 2.0.12
+05:42:02.109734 [info ]: Debugging platform: linux x86_64 (unix)
+05:42:02.109764 [info ]: Debugging adapter type: duckdb (remote)
+05:42:02.111861 [info ]: Debugging dependencies:
+  git: OK
+05:42:02.112184 [info ]: Debugging connection:
+  "path": "./nhle.duckdb"
+05:42:02.118051 [debug]: DuckDB driver resolved: duckdb 1.5.4
+05:42:03.365645 [debug]: borrow_tlocal_connection() took 1.252525996s
+05:42:03.367212 [debug]: create_debug_span(...).entered() took 30.332µs
+05:42:03.375779 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 8.068521ms
+05:42:03.375820 [debug]: reader.schema() took 491ns
+05:42:03.375869 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 8.628935ms
+05:42:03.375910 [debug]: concat_batches + normalize_result_column_names took 36.811µs
+05:42:03.375925 [debug]: record_current_span_status_from_attrs took 10.7µs
+05:42:03.375934 [debug]: Query executed on node unknown:
+select 1 as id
+05:42:03.375971 [debug]: drop(query_span_guard) (span exit/export) took 41.523µs
+05:42:03.382327 [debug]: adapter.execute() (full call, incl. adbc_execute_with_options) took 16.628055ms
+05:42:03.382528 [info ]: Debugging connection test: OK (1.3s)
+05:42:03.386959 [info ]: Debugged All checks passed!
+05:42:03.387090 [info ]: Finished debugging [  1.28s]
+05:42:03.432943 [info ]: 
+==================== Execution Summary =====================
+Finished 'debug' successfully for target 'dev' [1.4s]
+==================== 2026-11-19T05:42:27.268016Z | 01a1f253-e6bf-7b93-b57c-ce463484b460 ====================
+05:42:27.268243 [info ]: dbt 2.0.12
+05:42:27.268536 [info ]: Started loading project
+05:42:27.269405 [info ]: Loading ~/.dbt/profiles.yml
+05:42:27.269743 [info ]: Finished loading project [  0.00s]
+05:42:27.269863 [error]: [IoError (dbt1001)]: Profile 'hockey_analytics' not found in profiles.yml
+  --> transform/dbt_project.yml:2:10
+05:42:27.456555 [info ]: 
+==================== Execution Summary =====================
+Finished 'debug' with 1 error [188ms]
+==================== 2026-11-19T05:45:19.457333Z | 01a1f256-86cf-7ee0-8c37-eb0d985814c8 ====================
+05:45:19.473811 [info ]: dbt 2.0.12
+05:45:19.497402 [info ]: Started loading project
+05:45:19.553881 [info ]: Loading profiles.yml
+05:45:19.612601 [info ]: Finished loading project [  0.12s]
+05:45:19.648451 [info ]: Started debugging
+05:45:19.648572 [info ]: Debugging profile: dev
+05:45:19.648672 [info ]: Debugging dbt version: 2.0.12
+05:45:19.648734 [info ]: Debugging platform: linux x86_64 (unix)
+05:45:19.653558 [info ]: Debugging adapter type: duckdb (remote)
+05:45:19.655323 [info ]: Debugging dependencies:
+  git: OK
+05:45:19.655473 [info ]: Debugging connection:
+  "path": "../nhle.duckdb"
+05:45:19.660613 [debug]: DuckDB driver resolved: duckdb 1.5.4
+05:45:19.916192 [debug]: borrow_tlocal_connection() took 260.031032ms
+05:45:19.918358 [debug]: create_debug_span(...).entered() took 31.698µs
+05:45:19.930266 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 11.308253ms
+05:45:19.930308 [debug]: reader.schema() took 587ns
+05:45:19.930378 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 11.990353ms
+05:45:19.930418 [debug]: concat_batches + normalize_result_column_names took 36.003µs
+05:45:19.930459 [debug]: record_current_span_status_from_attrs took 14.088µs
+05:45:19.930476 [debug]: Query executed on node unknown:
+select 1 as id
+05:45:19.930519 [debug]: drop(query_span_guard) (span exit/export) took 50.188µs
+05:45:19.937096 [debug]: adapter.execute() (full call, incl. adbc_execute_with_options) took 20.860581ms
+05:45:19.937246 [info ]: Debugging connection test: OK
+05:45:19.940446 [info ]: Debugged All checks passed!
+05:45:19.940557 [info ]: Finished debugging [  0.29s]
+05:45:20.191929 [info ]: 
+==================== Execution Summary =====================
+Finished 'debug' successfully for target 'dev' [734ms]
+==================== 2026-11-19T05:46:42.597644Z | 01a1f257-cb6a-7551-be96-26e8f4cc81ab ====================
+05:46:43.155252 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [557ms]
+==================== 2026-11-19T05:47:10.723864Z | 01a1f258-3a00-7172-830f-921a0fd7b3b7 ====================
+05:47:10.724063 [info ]: dbt 2.0.12
+05:47:10.724356 [info ]: Started loading project
+05:47:10.725212 [info ]: Loading profiles.yml
+05:47:10.725679 [info ]: Finished loading project [  0.00s]
+05:47:10.725774 [info ]: Started debugging
+05:47:10.725832 [info ]: Debugging profile: dev
+05:47:10.725893 [info ]: Debugging dbt version: 2.0.12
+05:47:10.725969 [info ]: Debugging platform: linux x86_64 (unix)
+05:47:10.726065 [info ]: Debugging adapter type: duckdb (remote)
+05:47:10.728121 [info ]: Debugging dependencies:
+  git: OK
+05:47:10.728235 [info ]: Debugging connection:
+  "path": "../nhle.duckdb"
+05:47:10.728902 [debug]: DuckDB driver resolved: duckdb 1.5.4
+05:47:10.764178 [debug]: borrow_tlocal_connection() took 35.529672ms
+05:47:10.765777 [debug]: create_debug_span(...).entered() took 33.24µs
+05:47:10.766938 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 600.754µs
+05:47:10.766970 [debug]: reader.schema() took 388ns
+05:47:10.767015 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 1.206838ms
+05:47:10.767060 [debug]: concat_batches + normalize_result_column_names took 35.663µs
+05:47:10.767095 [debug]: record_current_span_status_from_attrs took 11.629µs
+05:47:10.767108 [debug]: Query executed on node unknown:
+select 1 as id
+05:47:10.767164 [debug]: drop(query_span_guard) (span exit/export) took 62.12µs
+05:47:10.767266 [debug]: adapter.execute() (full call, incl. adbc_execute_with_options) took 3.042728ms
+05:47:10.767361 [info ]: Debugging connection test: OK
+05:47:10.770488 [info ]: Debugged All checks passed!
+05:47:10.770582 [info ]: Finished debugging [  0.04s]
+05:47:10.999067 [info ]: 
+==================== Execution Summary =====================
+Finished 'debug' successfully for target 'dev' [275ms]
+==================== 2026-11-19T05:50:36.551478Z | 01a1f25b-5d51-7a90-8074-548bd84e685a ====================
+05:50:36.571931 [info ]: dbt 2.0.12
+05:50:36.600220 [info ]: Started loading project
+05:50:36.666752 [info ]: Loading profiles.yml
+05:50:36.734456 [info ]: Finished loading project [  0.13s]
+05:50:36.771277 [info ]: Started debugging
+05:50:36.771405 [info ]: Debugging profile: dev
+05:50:36.771462 [info ]: Debugging dbt version: 2.0.12
+05:50:36.771475 [info ]: Debugging platform: linux x86_64 (unix)
+05:50:36.776521 [info ]: Debugging adapter type: duckdb (remote)
+05:50:36.799734 [info ]: Debugging dependencies:
+  git: OK
+05:50:36.799878 [info ]: Debugging connection:
+  "path": "../nhle.duckdb"
+05:50:36.806176 [debug]: DuckDB driver resolved: duckdb 1.5.4
+05:50:37.067999 [debug]: borrow_tlocal_connection() took 267.031057ms
+05:50:37.070195 [debug]: create_debug_span(...).entered() took 30.046µs
+05:50:37.081736 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 11.00945ms
+05:50:37.081780 [debug]: reader.schema() took 591ns
+05:50:37.081848 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 11.625919ms
+05:50:37.081890 [debug]: concat_batches + normalize_result_column_names took 37.827µs
+05:50:37.081910 [debug]: record_current_span_status_from_attrs took 10.442µs
+05:50:37.081941 [debug]: Query executed on node unknown:
+select 1 as id
+05:50:37.081984 [debug]: drop(query_span_guard) (span exit/export) took 48.762µs
+05:50:37.088785 [debug]: adapter.execute() (full call, incl. adbc_execute_with_options) took 20.709127ms
+05:50:37.088936 [info ]: Debugging connection test: OK
+05:50:37.782509 [info ]: Debugged All checks passed!
+05:50:37.782678 [info ]: Finished debugging [  1.01s]
+05:50:37.983908 [info ]: 
+==================== Execution Summary =====================
+Finished 'debug' successfully for target 'dev' [1.4s]
