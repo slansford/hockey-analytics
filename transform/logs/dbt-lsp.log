@@ -2300,3 +2300,120 @@ Finished 'compile' successfully for target 'dev' [33ms]
 Processed: 1 model
 Summary: 1 total | 1 success
 00:25:24.808557 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-21T01:53:36.676026Z | d68da485-d3b3-425c-954c-256cb412a652 ====================
+01:53:36.676154 [info ]: Started loading project
+01:53:36.676466 [info ]: Loading profiles.yml
+01:53:36.681143 [info ]: Finished loading project [  0.00s]
+01:53:36.701593 [info ]: Cached model count updated: 2 models (estimate)
+01:53:36.701645 [info ]: Cached model count updated: 2 models (accurate)
+01:53:36.701683 [info ]: Started scheduling
+01:53:36.701739 [info ]: Finished scheduling [  0.00s]
+01:53:36.701778 [debug]: Compilation - 0 nodes selected: {}
+01:53:36.701807 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+fqn:model.hockey_analytics.team_standings_by_day' does not match any enabled nodes
+01:53:36.701824 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+01:53:36.704564 [info ]: Started building task graph
+01:53:36.704678 [info ]: Finished building task graph [  0.00s]
+01:53:36.713035 [info ]: Started scheduling
+01:53:36.713154 [info ]: Finished scheduling [  0.00s]
+01:53:36.713386 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [37ms]
+01:53:36.713530 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-21T01:53:37.071547Z | 2fc12cdd-1727-4d7a-b11c-c92da955882e ====================
+01:53:37.071644 [info ]: Started loading project
+01:53:37.071863 [info ]: Loading profiles.yml
+01:53:37.075947 [info ]: Finished loading project [  0.00s]
+01:53:37.104609 [info ]: Cached model count updated: 2 models (estimate)
+01:53:37.104667 [info ]: Cached model count updated: 2 models (accurate)
+01:53:37.104701 [info ]: Started scheduling
+01:53:37.104752 [info ]: Finished scheduling [  0.00s]
+01:53:37.104767 [debug]: Compilation - 0 nodes selected: {}
+01:53:37.104793 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+fqn:model.hockey_analytics.team_standings_by_day' does not match any enabled nodes
+01:53:37.104834 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+01:53:37.106159 [info ]: Started building task graph
+01:53:37.106208 [info ]: Finished building task graph [  0.00s]
+01:53:37.111303 [info ]: Started scheduling
+01:53:37.111431 [info ]: Finished scheduling [  0.00s]
+01:53:37.113221 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [41ms]
+01:53:37.113395 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-21T01:53:38.441505Z | c65afcdb-5b8d-4e82-bcaa-7c5a16c5966a ====================
+01:53:38.441612 [info ]: Started loading project
+01:53:38.441847 [info ]: Loading profiles.yml
+01:53:38.445144 [info ]: Finished loading project [  0.00s]
+01:53:38.472098 [info ]: Cached model count updated: 2 models (estimate)
+01:53:38.472160 [info ]: Cached model count updated: 2 models (accurate)
+01:53:38.472190 [info ]: Started scheduling
+01:53:38.472260 [info ]: Finished scheduling [  0.00s]
+01:53:38.472277 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+01:53:38.473491 [info ]: Started building task graph
+01:53:38.473559 [info ]: Finished building task graph [  0.00s]
+01:53:38.474636 [info ]: Started rendering (1 nodes)
+01:53:38.474680 [info ]: Started model silver.team_standings
+01:53:38.474691 [debug]: Started rendering model silver.team_standings
+01:53:38.475146 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+01:53:38.475351 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+01:53:38.475392 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+01:53:38.475409 [info ]: Started analyzing (1 nodes)
+01:53:38.475415 [debug]: Started analyzing model silver.team_standings
+01:53:38.479329 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+01:53:38.479365 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+01:53:38.479373 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+01:53:38.482774 [info ]: Started scheduling
+01:53:38.482903 [info ]: Finished scheduling [  0.00s]
+01:53:38.483772 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [42ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+01:53:38.484074 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-21T01:53:39.127518Z | aa3d5b4c-8745-4b97-a911-524f21d4a1fd ====================
+01:53:39.127640 [info ]: Started loading project
+01:53:39.127952 [info ]: Loading profiles.yml
+01:53:39.131868 [info ]: Finished loading project [  0.00s]
+01:53:39.149608 [info ]: Cached model count updated: 2 models (estimate)
+01:53:39.149668 [info ]: Cached model count updated: 2 models (accurate)
+01:53:39.149702 [info ]: Started scheduling
+01:53:39.149750 [info ]: Finished scheduling [  0.00s]
+01:53:39.149766 [debug]: Compilation - 0 nodes selected: {}
+01:53:39.149832 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+fqn:model.hockey_analytics.team_standings_by_day' does not match any enabled nodes
+01:53:39.149871 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+01:53:39.150992 [info ]: Started building task graph
+01:53:39.151037 [info ]: Finished building task graph [  0.00s]
+01:53:39.155295 [info ]: Started scheduling
+01:53:39.155373 [info ]: Finished scheduling [  0.00s]
+01:53:39.155488 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [27ms]
+01:53:39.155584 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-21T01:53:40.403249Z | 754be4bc-4ef1-438e-b334-4d5dbd6acef0 ====================
+01:53:40.403356 [info ]: Started loading project
+01:53:40.403569 [info ]: Loading profiles.yml
+01:53:40.408917 [info ]: Finished loading project [  0.01s]
+01:53:40.436340 [info ]: Cached model count updated: 2 models (estimate)
+01:53:40.436395 [info ]: Cached model count updated: 2 models (accurate)
+01:53:40.436425 [info ]: Started scheduling
+01:53:40.436474 [info ]: Finished scheduling [  0.00s]
+01:53:40.436490 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+01:53:40.437607 [info ]: Started building task graph
+01:53:40.437714 [info ]: Finished building task graph [  0.00s]
+01:53:40.441000 [info ]: Started rendering (1 nodes)
+01:53:40.441079 [info ]: Started model silver.team_standings
+01:53:40.441092 [debug]: Started rendering model silver.team_standings
+01:53:40.441551 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+01:53:40.441739 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+01:53:40.441777 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+01:53:40.441796 [info ]: Started analyzing (1 nodes)
+01:53:40.441802 [debug]: Started analyzing model silver.team_standings
+01:53:40.442291 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+01:53:40.442326 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+01:53:40.442334 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+01:53:40.445312 [info ]: Started scheduling
+01:53:40.445392 [info ]: Finished scheduling [  0.00s]
+01:53:40.445546 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [42ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+01:53:40.445664 [info ]: Cached model count updated: 2 models (accurate)
