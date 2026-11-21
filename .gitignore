@@ -1,4 +1,6 @@
 .venv/
 .env
 .dlt/secrets.toml
+transform/target/
+transform/logs/
 nhle.duckdb
