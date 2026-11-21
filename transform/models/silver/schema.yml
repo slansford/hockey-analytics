@@ -1,0 +1,6 @@
+models:
+  - name: team_standings
+    columns:
+      - name: date
+        data_tests:
+          - not_null

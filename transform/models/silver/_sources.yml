@@ -1,0 +1,8 @@
+sources:
+  - name: bronze
+    database: nhle
+    schema: bronze
+    tables:
+      - name: nhle_games
+      - name: nhle_player_game_stats
+      - name: nhle_team_standings

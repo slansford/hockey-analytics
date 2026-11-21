@@ -1,0 +1,21 @@
+{
+  "target_dir": "/home/slansford/projects/hockey-analytics/transform/target",
+  "fingerprints": {
+    "run_results.json": {
+      "size": 4095,
+      "modified_secs": 1795134345
+    },
+    "semantic_manifest.json": {
+      "size": 234,
+      "modified_secs": 1795134345
+    },
+    "manifest.json": {
+      "size": 514508,
+      "modified_secs": 1795134345
+    }
+  },
+  "write_source": "DirectWrite",
+  "context_dir": null,
+  "context_fingerprints": {},
+  "source_identity": null
+}

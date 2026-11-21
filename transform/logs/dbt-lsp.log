@@ -1011,3 +1011,1292 @@ Finished 'compile' successfully for target 'dev' [187ms]
 Finished 'compile' with 1 warning for target 'dev' [23ms]
 05:58:18.980348 [info ]: Cached model count updated: 2 models (accurate)
 05:58:33.368900 [info ]: Loading profiles.yml
+==================== 2026-11-19T06:01:01.954295Z | 3f3965df-2204-48b5-a6c3-fb61b64e7f00 ====================
+06:01:01.954373 [info ]: Started loading project
+06:01:01.954602 [info ]: Loading profiles.yml
+06:01:01.958466 [info ]: Finished loading project [  0.00s]
+==================== 2026-11-19T06:01:01.959666Z | 324f0e35-d5ab-4904-a5b9-35f1f3879535 ====================
+06:01:01.959735 [info ]: Started loading project
+06:01:01.959947 [info ]: Loading profiles.yml
+06:01:02.034696 [debug]:    Started loading packages
+06:01:02.035412 [debug]:     Loaded [  0.00s] packages
+06:01:02.036073 [info ]: Finished loading project [  0.08s]
+06:01:02.036304 [info ]: Started parsing (3 nodes)
+06:01:02.070054 [debug]:    Started building model nodes
+06:01:02.070054 [debug]:    Started building model nodes
+06:01:02.070118 [debug]:   Finished [  0.00s] building model nodes
+06:01:02.070187 [debug]:   Finished [  0.00s] building model nodes
+06:01:02.070635 [debug]:    Started resolving data tests
+06:01:02.070698 [debug]:   Finished [  0.00s] resolving data tests
+06:01:02.070908 [debug]:    Started resolving data tests
+06:01:02.071000 [debug]:   Finished [  0.00s] resolving data tests
+06:01:02.082945 [debug]: Finished parsing models/silver/_sources.yml [  0.01s]
+06:01:02.083986 [debug]: Finished parsing models/gold/team_standings_by_day.sql [  0.00s]
+06:01:02.084484 [debug]:    Started building model nodes
+06:01:02.085456 [debug]:   Finished [  0.00s] building model nodes
+06:01:02.086003 [debug]:    Started resolving data tests
+06:01:02.086280 [debug]:   Finished [  0.00s] resolving data tests
+06:01:02.086433 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+06:01:02.087424 [debug]:    Started typechecking macros
+06:01:02.247934 [debug]:   Finished [  0.16s] typechecking macros
+06:01:02.249037 [info ]: Finished parsing [  0.21s] (3 nodes, 0 skipped, 0 errors)
+06:01:02.249408 [info ]: Cached model count updated: 2 models (estimate)
+06:01:02.249442 [info ]: Cached model count updated: 2 models (accurate)
+06:01:02.249464 [info ]: Started scheduling
+06:01:02.249491 [info ]: Finished scheduling [  0.00s]
+06:01:02.249500 [debug]: Compilation - 0 nodes selected: {}
+06:01:02.249526 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+06:01:02.249585 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+06:01:02.249625 [info ]: Started scheduling
+06:01:02.249649 [info ]: Finished scheduling [  0.00s]
+06:01:02.250752 [info ]: Started building task graph
+06:01:02.250794 [info ]: Finished building task graph [  0.00s]
+06:01:02.255902 [info ]: Started scheduling
+06:01:02.255998 [info ]: Finished scheduling [  0.00s]
+06:01:02.256142 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [296ms]
+06:01:02.256241 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [301ms]
+06:01:02.258274 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T06:01:03.495099Z | e54f2008-2377-4413-89a5-109c63bc6dda ====================
+06:01:03.495183 [info ]: Started loading project
+06:01:03.495412 [info ]: Loading profiles.yml
+06:01:03.497666 [info ]: Finished loading project [  0.00s]
+06:01:03.514446 [info ]: Cached model count updated: 2 models (estimate)
+06:01:03.514496 [info ]: Cached model count updated: 2 models (accurate)
+06:01:03.514521 [info ]: Started scheduling
+06:01:03.514554 [info ]: Finished scheduling [  0.00s]
+06:01:03.514568 [debug]: Compilation - 0 nodes selected: {}
+06:01:03.514585 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+06:01:03.515872 [info ]: Started building task graph
+06:01:03.516049 [info ]: Finished building task graph [  0.00s]
+06:01:03.520056 [info ]: Started scheduling
+06:01:03.520125 [info ]: Finished scheduling [  0.00s]
+06:01:03.520353 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [25ms]
+06:01:03.520470 [info ]: Cached model count updated: 2 models (accurate)
+06:01:08.293475 [debug]: Ignoring unsupported LSP notification
+06:01:52.484303 [debug]: Ignoring unsupported LSP notification
+06:03:15.982310 [debug]: Ignoring unsupported LSP notification
+06:03:35.406301 [debug]: Ignoring unsupported LSP notification
+==================== 2026-11-19T06:03:42.156699Z | 3386a23f-cdb0-4d3b-bcb2-5f0db6b92819 ====================
+06:03:42.156778 [info ]: Started loading project
+06:03:42.157009 [info ]: Loading profiles.yml
+06:03:42.183985 [info ]: Started parsing (1 nodes)
+06:03:42.221622 [info ]: Finished loading project [  0.06s]
+06:03:42.222097 [debug]:    Started building model nodes
+06:03:42.222138 [debug]:   Finished [  0.00s] building model nodes
+06:03:42.222243 [debug]:    Started building model nodes
+06:03:42.222291 [debug]:   Finished [  0.00s] building model nodes
+06:03:42.222648 [debug]:    Started resolving data tests
+06:03:42.222707 [debug]:   Finished [  0.00s] resolving data tests
+06:03:42.222735 [debug]:    Started resolving data tests
+06:03:42.222788 [debug]:   Finished [  0.00s] resolving data tests
+06:03:42.234415 [debug]: Finished parsing models/silver/_sources.yml [  0.01s]
+06:03:42.258831 [debug]:    Started building model nodes
+06:03:42.258883 [debug]:   Finished [  0.00s] building model nodes
+06:03:42.259322 [debug]:    Started resolving data tests
+06:03:42.259367 [debug]:   Finished [  0.00s] resolving data tests
+06:03:42.265884 [debug]:    Started typechecking macros
+06:03:42.389037 [debug]:   Finished [  0.12s] typechecking macros
+06:03:42.389891 [info ]: Finished parsing [  0.21s] (1 nodes, 0 skipped, 0 errors)
+06:03:42.391059 [info ]: Cached model count updated: 2 models (estimate)
+06:03:42.391095 [info ]: Cached model count updated: 2 models (accurate)
+06:03:42.391122 [info ]: Started scheduling
+06:03:42.391166 [info ]: Finished scheduling [  0.00s]
+06:03:42.391200 [debug]: Compilation - 0 nodes selected: {}
+06:03:42.391226 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+source:hockey_analytics.bronze.nhle_team_standings +source:hockey_analytics.bronze.nhle_player_game_stats +source:hockey_analytics.bronze.nhle_games' does not match any enabled nodes
+06:03:42.391241 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+06:03:42.392117 [info ]: Started building task graph
+06:03:42.392160 [info ]: Finished building task graph [  0.00s]
+06:03:42.400099 [info ]: Started scheduling
+06:03:42.400189 [info ]: Finished scheduling [  0.00s]
+06:03:42.400689 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [243ms]
+06:03:42.400798 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T06:03:43.718572Z | de64c161-d612-4ac5-b385-da3ac36de15b ====================
+06:03:43.718663 [info ]: Started loading project
+06:03:43.718880 [info ]: Loading profiles.yml
+06:03:43.721022 [info ]: Finished loading project [  0.00s]
+06:03:43.736691 [info ]: Cached model count updated: 2 models (estimate)
+06:03:43.736740 [info ]: Cached model count updated: 2 models (accurate)
+06:03:43.736769 [info ]: Started scheduling
+06:03:43.736807 [info ]: Finished scheduling [  0.00s]
+06:03:43.736821 [debug]: Compilation - 0 nodes selected: {}
+06:03:43.736862 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+06:03:43.737988 [info ]: Started building task graph
+06:03:43.738030 [info ]: Finished building task graph [  0.00s]
+06:03:43.741216 [info ]: Started scheduling
+06:03:43.741300 [info ]: Finished scheduling [  0.00s]
+06:03:43.741459 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [22ms]
+06:03:43.741596 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T06:04:07.646135Z | 038fc66f-d0f4-486f-a67f-53d8d65ad70b ====================
+06:04:07.646266 [info ]: Started loading project
+06:04:07.646565 [info ]: Loading profiles.yml
+06:04:07.650358 [info ]: Finished loading project [  0.00s]
+06:04:07.669982 [info ]: Cached model count updated: 2 models (estimate)
+06:04:07.670040 [info ]: Cached model count updated: 2 models (accurate)
+06:04:07.670078 [info ]: Started scheduling
+06:04:07.670127 [info ]: Finished scheduling [  0.00s]
+06:04:07.670150 [debug]: Compilation - 0 nodes selected: {}
+06:04:07.670192 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+fqn:model.hockey_analytics.team_standings' does not match any enabled nodes
+06:04:07.670238 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+06:04:07.671756 [info ]: Started building task graph
+06:04:07.671813 [info ]: Finished building task graph [  0.00s]
+06:04:07.675790 [info ]: Started scheduling
+06:04:07.675882 [info ]: Finished scheduling [  0.00s]
+06:04:07.676127 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [29ms]
+06:04:07.676250 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T06:04:07.998459Z | 153a4956-4622-4346-acd8-63a0f7a4d654 ====================
+06:04:07.998549 [info ]: Started loading project
+06:04:07.998785 [info ]: Loading profiles.yml
+06:04:08.001076 [info ]: Finished loading project [  0.00s]
+06:04:08.016644 [info ]: Cached model count updated: 2 models (estimate)
+06:04:08.016693 [info ]: Cached model count updated: 2 models (accurate)
+06:04:08.016726 [info ]: Started scheduling
+06:04:08.016773 [info ]: Finished scheduling [  0.00s]
+06:04:08.016796 [debug]: Compilation - 0 nodes selected: {}
+06:04:08.016854 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+fqn:model.hockey_analytics.team_standings' does not match any enabled nodes
+06:04:08.016873 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+06:04:08.018055 [info ]: Started building task graph
+06:04:08.018099 [info ]: Finished building task graph [  0.00s]
+06:04:08.021360 [info ]: Started scheduling
+06:04:08.021432 [info ]: Finished scheduling [  0.00s]
+06:04:08.021600 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [23ms]
+06:04:08.021690 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T06:04:09.255073Z | f1f83d4d-287f-4c76-ac8b-0d44857a0fd1 ====================
+06:04:09.255160 [info ]: Started loading project
+06:04:09.255350 [info ]: Loading profiles.yml
+06:04:09.257627 [info ]: Finished loading project [  0.00s]
+06:04:09.273394 [info ]: Cached model count updated: 2 models (estimate)
+06:04:09.273442 [info ]: Cached model count updated: 2 models (accurate)
+06:04:09.273471 [info ]: Started scheduling
+06:04:09.273510 [info ]: Finished scheduling [  0.00s]
+06:04:09.273524 [debug]: Compilation - 0 nodes selected: {}
+06:04:09.273565 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+06:04:09.274692 [info ]: Started building task graph
+06:04:09.274735 [info ]: Finished building task graph [  0.00s]
+06:04:09.279090 [info ]: Started scheduling
+06:04:09.279160 [info ]: Finished scheduling [  0.00s]
+06:04:09.279328 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [24ms]
+06:04:09.279427 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T06:04:09.966240Z | ac470706-ac33-4b3b-bdc1-073798ffc916 ====================
+06:04:09.966311 [info ]: Started loading project
+06:04:09.966523 [info ]: Loading profiles.yml
+06:04:09.969179 [info ]: Finished loading project [  0.00s]
+06:04:09.985708 [info ]: Cached model count updated: 2 models (estimate)
+06:04:09.985758 [info ]: Cached model count updated: 2 models (accurate)
+06:04:09.985795 [info ]: Started scheduling
+06:04:09.985845 [info ]: Finished scheduling [  0.00s]
+06:04:09.985881 [debug]: Compilation - 0 nodes selected: {}
+06:04:09.985906 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+fqn:model.hockey_analytics.team_standings' does not match any enabled nodes
+06:04:09.985921 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+06:04:09.987245 [info ]: Started building task graph
+06:04:09.987297 [info ]: Finished building task graph [  0.00s]
+06:04:09.990905 [info ]: Started scheduling
+06:04:09.990983 [info ]: Finished scheduling [  0.00s]
+06:04:09.991062 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [24ms]
+06:04:09.991134 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T06:04:11.267805Z | 52681122-530c-4b6b-b47f-be62148bfdff ====================
+06:04:11.267894 [info ]: Started loading project
+06:04:11.268134 [info ]: Loading profiles.yml
+06:04:11.270416 [info ]: Finished loading project [  0.00s]
+06:04:11.285935 [info ]: Cached model count updated: 2 models (estimate)
+06:04:11.285990 [info ]: Cached model count updated: 2 models (accurate)
+06:04:11.286021 [info ]: Started scheduling
+06:04:11.286060 [info ]: Finished scheduling [  0.00s]
+06:04:11.286074 [debug]: Compilation - 0 nodes selected: {}
+06:04:11.286096 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+06:04:11.287246 [info ]: Started building task graph
+06:04:11.287289 [info ]: Finished building task graph [  0.00s]
+06:04:11.291356 [info ]: Started scheduling
+06:04:11.291452 [info ]: Finished scheduling [  0.00s]
+06:04:11.291621 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [23ms]
+06:04:11.291723 [info ]: Cached model count updated: 2 models (accurate)
+06:06:29.401371 [debug]: Ignoring unsupported LSP notification
+06:06:46.260198 [debug]: Ignoring unsupported LSP notification
+06:06:54.677884 [debug]: Ignoring unsupported LSP notification
+06:06:54.678054 [debug]: Ignoring unsupported LSP notification
+06:06:56.293858 [debug]: Ignoring unsupported LSP notification
+06:07:34.949570 [debug]: Ignoring unsupported LSP notification
+==================== 2026-11-19T06:07:35.378685Z | 8f76d3ad-801e-45b6-b758-ad4b615e3fc6 ====================
+06:07:35.378767 [info ]: Started loading project
+06:07:35.378977 [info ]: Loading profiles.yml
+06:07:35.384209 [info ]: Started parsing (1 nodes)
+06:07:35.429575 [info ]: Finished loading project [  0.05s]
+06:07:35.430231 [debug]:    Started building model nodes
+06:07:35.430247 [debug]:    Started building model nodes
+06:07:35.430313 [debug]:   Finished [  0.00s] building model nodes
+06:07:35.430326 [debug]:   Finished [  0.00s] building model nodes
+06:07:35.430906 [debug]:    Started resolving data tests
+06:07:35.430941 [debug]:    Started resolving data tests
+06:07:35.430994 [debug]:   Finished [  0.00s] resolving data tests
+06:07:35.431011 [debug]:   Finished [  0.00s] resolving data tests
+06:07:35.434932 [debug]:    Started building model nodes
+06:07:35.435582 [debug]:   Finished [  0.00s] building model nodes
+06:07:35.436180 [debug]:    Started resolving data tests
+06:07:35.436239 [debug]:   Finished [  0.00s] resolving data tests
+06:07:35.436400 [debug]: Finished parsing models/silver/team_standings.sql [  0.01s]
+06:07:35.437446 [debug]:    Started typechecking macros
+06:07:35.570203 [debug]:   Finished [  0.13s] typechecking macros
+06:07:35.571434 [info ]: Finished parsing [  0.19s] (1 nodes, 0 skipped, 0 errors)
+06:07:35.573109 [info ]: Cached model count updated: 2 models (estimate)
+06:07:35.573157 [info ]: Cached model count updated: 2 models (accurate)
+06:07:35.573186 [info ]: Started scheduling
+06:07:35.573266 [info ]: Finished scheduling [  0.00s]
+06:07:35.573303 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+06:07:35.580239 [info ]: Started building task graph
+06:07:35.598243 [info ]: Finished building task graph [  0.02s]
+06:07:35.608084 [info ]: Started rendering (1 nodes)
+06:07:35.608145 [info ]: Started model silver.team_standings
+06:07:35.608159 [debug]: Started rendering model silver.team_standings
+06:07:35.612597 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+06:07:35.612873 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+06:07:35.612926 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+06:07:35.622789 [info ]: Started analyzing (1 nodes)
+06:07:35.622846 [debug]: Started analyzing model silver.team_standings
+06:07:35.775878 [warn ]: [SyntaxInvalid (dbt0101)]: mismatched input '<EOF>' expecting one of 'FROM', 'SELECT', 'TABLE', 'VALUES', '('
+  --> models/silver/team_standings.sql:90:2 (target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql:90:2)
+06:07:35.776167 [debug]: Finished analyzing [  0.15s] model silver.team_standings [success]
+06:07:35.776226 [info ]: Finished analyzing [  0.15s] (1 nodes, 0 skipped, 0 errors)
+06:07:35.776244 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.16s]
+06:07:35.784817 [info ]: Started scheduling
+06:07:35.784916 [info ]: Finished scheduling [  0.00s]
+06:07:35.785459 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [406ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+06:07:35.785586 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T06:07:36.426509Z | 7793f4a8-a074-46a0-ba48-3efeebc0e869 ====================
+06:07:36.426602 [info ]: Started loading project
+06:07:36.426822 [info ]: Loading profiles.yml
+06:07:36.429631 [info ]: Finished loading project [  0.00s]
+06:07:36.447284 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [20ms]
+06:07:36.447429 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T06:07:37.722708Z | 5d7bc39a-d0ea-40a4-97d0-abd33263c65f ====================
+06:07:37.722807 [info ]: Started loading project
+06:07:37.723019 [info ]: Loading profiles.yml
+06:07:37.725983 [info ]: Finished loading project [  0.00s]
+06:07:37.743526 [info ]: Cached model count updated: 2 models (estimate)
+06:07:37.743580 [info ]: Cached model count updated: 2 models (accurate)
+06:07:37.743607 [info ]: Started scheduling
+06:07:37.743656 [info ]: Finished scheduling [  0.00s]
+06:07:37.743696 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+06:07:37.744860 [info ]: Started building task graph
+06:07:37.744945 [info ]: Finished building task graph [  0.00s]
+06:07:37.745703 [info ]: Started rendering (1 nodes)
+06:07:37.745749 [info ]: Started model silver.team_standings
+06:07:37.745760 [debug]: Started rendering model silver.team_standings
+06:07:37.746119 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+06:07:37.746266 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+06:07:37.746305 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+06:07:37.746326 [info ]: Started analyzing (1 nodes)
+06:07:37.746361 [debug]: Started analyzing model silver.team_standings
+06:07:37.762631 [warn ]: [SyntaxInvalid (dbt0101)]: mismatched input '<EOF>' expecting one of 'FROM', 'SELECT', 'TABLE', 'VALUES', '('
+  --> models/silver/team_standings.sql:90:2 (target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql:90:2)
+06:07:37.762912 [debug]: Finished analyzing [  0.02s] model silver.team_standings [success]
+06:07:37.762969 [info ]: Finished analyzing [  0.02s] (1 nodes, 0 skipped, 0 errors)
+06:07:37.763085 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.02s]
+06:07:37.768511 [info ]: Started scheduling
+06:07:37.768593 [info ]: Finished scheduling [  0.00s]
+06:07:37.768672 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [45ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+06:07:37.768799 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T06:07:38.222567Z | 4dba0acc-1ea2-4ef8-bbcd-443dbc0e1607 ====================
+06:07:38.222697 [info ]: Started loading project
+06:07:38.222918 [info ]: Loading profiles.yml
+06:07:38.225514 [info ]: Finished loading project [  0.00s]
+06:07:38.244804 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [22ms]
+06:07:38.244931 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T06:07:39.546771Z | d1401c9a-7717-4537-ab6d-131502fb57f5 ====================
+06:07:39.546853 [info ]: Started loading project
+06:07:39.547072 [info ]: Loading profiles.yml
+06:07:39.549797 [info ]: Finished loading project [  0.00s]
+06:07:39.566970 [info ]: Cached model count updated: 2 models (estimate)
+06:07:39.567033 [info ]: Cached model count updated: 2 models (accurate)
+06:07:39.567071 [info ]: Started scheduling
+06:07:39.567147 [info ]: Finished scheduling [  0.00s]
+06:07:39.567190 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+06:07:39.568696 [info ]: Started building task graph
+06:07:39.568778 [info ]: Finished building task graph [  0.00s]
+06:07:39.569616 [info ]: Started rendering (1 nodes)
+06:07:39.569664 [info ]: Started model silver.team_standings
+06:07:39.569675 [debug]: Started rendering model silver.team_standings
+06:07:39.570083 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+06:07:39.570336 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+06:07:39.570386 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+06:07:39.570413 [info ]: Started analyzing (1 nodes)
+06:07:39.570422 [debug]: Started analyzing model silver.team_standings
+06:07:39.570825 [warn ]: [SyntaxInvalid (dbt0101)]: mismatched input '<EOF>' expecting one of 'FROM', 'SELECT', 'TABLE', 'VALUES', '('
+  --> models/silver/team_standings.sql:90:2 (target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql:90:2)
+06:07:39.570960 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+06:07:39.570990 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+06:07:39.571009 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+06:07:39.575103 [info ]: Started scheduling
+06:07:39.575208 [info ]: Finished scheduling [  0.00s]
+06:07:39.575281 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [28ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+06:07:39.575397 [info ]: Cached model count updated: 2 models (accurate)
+06:07:47.977586 [debug]: Ignoring unsupported LSP notification
+06:08:02.668497 [debug]: Ignoring unsupported LSP notification
+06:08:05.004392 [debug]: Ignoring unsupported LSP notification
+06:08:05.900551 [debug]: Ignoring unsupported LSP notification
+==================== 2026-11-19T06:08:08.965398Z | a15847f7-171a-48d5-9446-a8477871887e ====================
+06:08:08.965470 [info ]: Started loading project
+06:08:08.965707 [info ]: Loading profiles.yml
+06:08:08.970503 [info ]: Started parsing (1 nodes)
+06:08:09.022714 [info ]: Finished loading project [  0.06s]
+06:08:09.023022 [debug]:    Started building model nodes
+06:08:09.023056 [debug]:   Finished [  0.00s] building model nodes
+06:08:09.023184 [debug]:    Started building model nodes
+06:08:09.023224 [debug]:   Finished [  0.00s] building model nodes
+06:08:09.023546 [debug]:    Started resolving data tests
+06:08:09.023611 [debug]:   Finished [  0.00s] resolving data tests
+06:08:09.023764 [debug]:    Started resolving data tests
+06:08:09.023826 [debug]:   Finished [  0.00s] resolving data tests
+06:08:09.024027 [debug]:    Started building model nodes
+06:08:09.024714 [debug]:   Finished [  0.00s] building model nodes
+06:08:09.025313 [debug]:    Started resolving data tests
+06:08:09.025362 [debug]:   Finished [  0.00s] resolving data tests
+06:08:09.025472 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+06:08:09.026132 [debug]:    Started typechecking macros
+06:08:09.151910 [debug]:   Finished [  0.13s] typechecking macros
+06:08:09.153046 [info ]: Finished parsing [  0.18s] (1 nodes, 0 skipped, 0 errors)
+06:08:09.154319 [info ]: Cached model count updated: 2 models (estimate)
+06:08:09.154366 [info ]: Cached model count updated: 2 models (accurate)
+06:08:09.154391 [info ]: Started scheduling
+06:08:09.154442 [info ]: Finished scheduling [  0.00s]
+06:08:09.154479 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+06:08:09.155366 [info ]: Started building task graph
+06:08:09.155425 [info ]: Finished building task graph [  0.00s]
+06:08:09.156096 [info ]: Started rendering (1 nodes)
+06:08:09.156142 [info ]: Started model silver.team_standings
+06:08:09.156153 [debug]: Started rendering model silver.team_standings
+06:08:09.156951 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+06:08:09.157179 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+06:08:09.157219 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+06:08:09.157237 [info ]: Started analyzing (1 nodes)
+06:08:09.157244 [debug]: Started analyzing model silver.team_standings
+06:08:09.158687 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+06:08:09.158735 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+06:08:09.158748 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+06:08:09.162364 [info ]: Started scheduling
+06:08:09.162472 [info ]: Finished scheduling [  0.00s]
+06:08:09.162934 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [197ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+06:08:09.163055 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T06:08:10.445884Z | 942c79eb-8bde-4a27-ae34-96df81e42c6f ====================
+06:08:10.445957 [info ]: Started loading project
+06:08:10.446164 [info ]: Loading profiles.yml
+06:08:10.449076 [info ]: Finished loading project [  0.00s]
+06:08:10.464721 [info ]: Cached model count updated: 2 models (estimate)
+06:08:10.464775 [info ]: Cached model count updated: 2 models (accurate)
+06:08:10.464807 [info ]: Started scheduling
+06:08:10.464856 [info ]: Finished scheduling [  0.00s]
+06:08:10.464873 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+06:08:10.465939 [info ]: Started building task graph
+06:08:10.465999 [info ]: Finished building task graph [  0.00s]
+06:08:10.466659 [info ]: Started rendering (1 nodes)
+06:08:10.466695 [info ]: Started model silver.team_standings
+06:08:10.466705 [debug]: Started rendering model silver.team_standings
+06:08:10.467138 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+06:08:10.467306 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+06:08:10.467342 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+06:08:10.467359 [info ]: Started analyzing (1 nodes)
+06:08:10.467366 [debug]: Started analyzing model silver.team_standings
+06:08:10.467727 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+06:08:10.467758 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+06:08:10.467765 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+06:08:10.471877 [info ]: Started scheduling
+06:08:10.471966 [info ]: Finished scheduling [  0.00s]
+06:08:10.472034 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [26ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+06:08:10.472259 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T06:08:10.858421Z | 625a75a4-3224-4a3e-acfd-be4774645aa8 ====================
+06:08:10.858504 [info ]: Started loading project
+06:08:10.858722 [info ]: Loading profiles.yml
+06:08:10.864632 [info ]: Started parsing (1 nodes)
+06:08:10.923055 [info ]: Finished loading project [  0.06s]
+06:08:10.923241 [debug]:    Started building model nodes
+06:08:10.923303 [debug]:   Finished [  0.00s] building model nodes
+06:08:10.923559 [debug]:    Started building model nodes
+06:08:10.923606 [debug]:   Finished [  0.00s] building model nodes
+06:08:10.924134 [debug]:    Started resolving data tests
+06:08:10.924287 [debug]:    Started resolving data tests
+06:08:10.924306 [debug]:   Finished [  0.00s] resolving data tests
+06:08:10.924339 [debug]:   Finished [  0.00s] resolving data tests
+06:08:10.924504 [debug]:    Started building model nodes
+06:08:10.925124 [debug]:   Finished [  0.00s] building model nodes
+06:08:10.925762 [debug]:    Started resolving data tests
+06:08:10.925809 [debug]:   Finished [  0.00s] resolving data tests
+06:08:10.925910 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+06:08:10.926555 [debug]:    Started typechecking macros
+06:08:11.047603 [debug]:   Finished [  0.12s] typechecking macros
+06:08:11.048713 [info ]: Finished parsing [  0.18s] (1 nodes, 0 skipped, 0 errors)
+06:08:11.050172 [info ]: Cached model count updated: 2 models (estimate)
+06:08:11.050210 [info ]: Cached model count updated: 2 models (accurate)
+06:08:11.050236 [info ]: Started scheduling
+06:08:11.050288 [info ]: Finished scheduling [  0.00s]
+06:08:11.050324 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+06:08:11.051249 [info ]: Started building task graph
+06:08:11.051307 [info ]: Finished building task graph [  0.00s]
+06:08:11.051930 [info ]: Started rendering (1 nodes)
+06:08:11.051969 [info ]: Started model silver.team_standings
+06:08:11.051979 [debug]: Started rendering model silver.team_standings
+06:08:11.052817 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+06:08:11.053026 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+06:08:11.053063 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+06:08:11.053089 [info ]: Started analyzing (1 nodes)
+06:08:11.053097 [debug]: Started analyzing model silver.team_standings
+06:08:11.053444 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+06:08:11.053478 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+06:08:11.053486 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+06:08:11.056530 [info ]: Started scheduling
+06:08:11.056631 [info ]: Finished scheduling [  0.00s]
+06:08:11.057373 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [198ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+06:08:11.057524 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T06:08:11.418771Z | f1b758c6-b6b2-4439-be27-eb48ecfdd66b ====================
+06:08:11.418847 [info ]: Started loading project
+06:08:11.419058 [info ]: Loading profiles.yml
+06:08:11.421665 [info ]: Finished loading project [  0.00s]
+06:08:11.438929 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [20ms]
+06:08:11.439083 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T06:08:12.762142Z | c11fa6a2-b48d-48b7-86ba-7976cc161210 ====================
+06:08:12.762241 [info ]: Started loading project
+06:08:12.762524 [info ]: Loading profiles.yml
+06:08:12.766426 [info ]: Finished loading project [  0.00s]
+06:08:12.783583 [info ]: Cached model count updated: 2 models (estimate)
+06:08:12.783638 [info ]: Cached model count updated: 2 models (accurate)
+06:08:12.783665 [info ]: Started scheduling
+06:08:12.783714 [info ]: Finished scheduling [  0.00s]
+06:08:12.783730 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+06:08:12.784831 [info ]: Started building task graph
+06:08:12.784893 [info ]: Finished building task graph [  0.00s]
+06:08:12.785512 [info ]: Started rendering (1 nodes)
+06:08:12.785551 [info ]: Started model silver.team_standings
+06:08:12.785561 [debug]: Started rendering model silver.team_standings
+06:08:12.785896 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+06:08:12.786067 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+06:08:12.786121 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+06:08:12.786148 [info ]: Started analyzing (1 nodes)
+06:08:12.786157 [debug]: Started analyzing model silver.team_standings
+06:08:12.786802 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+06:08:12.786862 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+06:08:12.786880 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+06:08:12.791044 [info ]: Started scheduling
+06:08:12.791128 [info ]: Finished scheduling [  0.00s]
+06:08:12.791189 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [29ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+06:08:12.791305 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T06:08:13.422071Z | f4894289-2e93-4681-bdfd-c3a45e768be6 ====================
+06:08:13.422182 [info ]: Started loading project
+06:08:13.422444 [info ]: Loading profiles.yml
+06:08:13.426330 [info ]: Finished loading project [  0.00s]
+06:08:13.445238 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [23ms]
+06:08:13.445352 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-19T06:08:14.749519Z | a278251f-f8d4-4fb9-b232-c175038c6b86 ====================
+06:08:14.749600 [info ]: Started loading project
+06:08:14.749798 [info ]: Loading profiles.yml
+06:08:14.752427 [info ]: Finished loading project [  0.00s]
+06:08:14.768496 [info ]: Cached model count updated: 2 models (estimate)
+06:08:14.768553 [info ]: Cached model count updated: 2 models (accurate)
+06:08:14.768583 [info ]: Started scheduling
+06:08:14.768634 [info ]: Finished scheduling [  0.00s]
+06:08:14.768663 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+06:08:14.769903 [info ]: Started building task graph
+06:08:14.769967 [info ]: Finished building task graph [  0.00s]
+06:08:14.770661 [info ]: Started rendering (1 nodes)
+06:08:14.770702 [info ]: Started model silver.team_standings
+06:08:14.770713 [debug]: Started rendering model silver.team_standings
+06:08:14.771023 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+06:08:14.771150 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+06:08:14.771189 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+06:08:14.771205 [info ]: Started analyzing (1 nodes)
+06:08:14.771211 [debug]: Started analyzing model silver.team_standings
+06:08:14.771549 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+06:08:14.771584 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+06:08:14.771591 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+06:08:14.774609 [info ]: Started scheduling
+06:08:14.774694 [info ]: Finished scheduling [  0.00s]
+06:08:14.774737 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [25ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+06:08:14.774844 [info ]: Cached model count updated: 2 models (accurate)
+00:15:15.675752 [debug]: Ignoring unsupported LSP notification
+==================== 2026-11-20T00:15:19.656964Z | 1f3ae562-66e4-47f5-b572-027913e77f0c ====================
+00:15:19.657111 [info ]: Started loading project
+00:15:19.657430 [info ]: Loading profiles.yml
+00:15:19.667165 [info ]: Started parsing (1 nodes)
+00:15:19.739517 [info ]: Finished loading project [  0.08s]
+00:15:19.740070 [debug]:    Started building model nodes
+00:15:19.740108 [debug]:   Finished [  0.00s] building model nodes
+00:15:19.740107 [debug]:    Started building model nodes
+00:15:19.740120 [debug]:   Finished [  0.00s] building model nodes
+00:15:19.740576 [debug]:    Started resolving data tests
+00:15:19.740636 [debug]:   Finished [  0.00s] resolving data tests
+00:15:19.740706 [debug]:    Started resolving data tests
+00:15:19.740782 [debug]:   Finished [  0.00s] resolving data tests
+00:15:19.740968 [debug]:    Started building model nodes
+00:15:19.741450 [debug]:   Finished [  0.00s] building model nodes
+00:15:19.741972 [debug]:    Started resolving data tests
+00:15:19.742015 [debug]:   Finished [  0.00s] resolving data tests
+00:15:19.742127 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+00:15:19.742732 [debug]:    Started typechecking macros
+00:15:19.861791 [debug]:   Finished [  0.12s] typechecking macros
+00:15:19.862861 [info ]: Finished parsing [  0.20s] (1 nodes, 0 skipped, 0 errors)
+00:15:19.864561 [info ]: Cached model count updated: 2 models (estimate)
+00:15:19.864616 [info ]: Cached model count updated: 2 models (accurate)
+00:15:19.864645 [info ]: Started scheduling
+00:15:19.864705 [info ]: Finished scheduling [  0.00s]
+00:15:19.864737 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+00:15:19.866299 [info ]: Started building task graph
+00:15:19.866392 [info ]: Finished building task graph [  0.00s]
+00:15:19.867505 [info ]: Started rendering (1 nodes)
+00:15:19.867554 [info ]: Started model silver.team_standings
+00:15:19.867566 [debug]: Started rendering model silver.team_standings
+00:15:19.869306 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+00:15:19.869828 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+00:15:19.869885 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:15:19.869941 [info ]: Started analyzing (1 nodes)
+00:15:19.869956 [debug]: Started analyzing model silver.team_standings
+00:15:19.870612 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+00:15:19.870646 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:15:19.870654 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+00:15:19.873923 [info ]: Started scheduling
+00:15:19.874030 [info ]: Finished scheduling [  0.00s]
+00:15:19.874582 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [217ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+00:15:19.874700 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-20T00:15:21.188793Z | 9cc0ccbc-f9e6-415a-88b4-24ca9ffa9da8 ====================
+00:15:21.188878 [info ]: Started loading project
+00:15:21.189078 [info ]: Loading profiles.yml
+00:15:21.191833 [info ]: Finished loading project [  0.00s]
+00:15:21.208058 [info ]: Cached model count updated: 2 models (estimate)
+00:15:21.208107 [info ]: Cached model count updated: 2 models (accurate)
+00:15:21.208134 [info ]: Started scheduling
+00:15:21.208178 [info ]: Finished scheduling [  0.00s]
+00:15:21.208213 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+00:15:21.209260 [info ]: Started building task graph
+00:15:21.209324 [info ]: Finished building task graph [  0.00s]
+00:15:21.210236 [info ]: Started rendering (1 nodes)
+00:15:21.210272 [info ]: Started model silver.team_standings
+00:15:21.210282 [debug]: Started rendering model silver.team_standings
+00:15:21.210664 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+00:15:21.210811 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+00:15:21.210847 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:15:21.210863 [info ]: Started analyzing (1 nodes)
+00:15:21.210869 [debug]: Started analyzing model silver.team_standings
+00:15:21.211262 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+00:15:21.211297 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:15:21.211304 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+00:15:21.214208 [info ]: Started scheduling
+00:15:21.214294 [info ]: Finished scheduling [  0.00s]
+00:15:21.214393 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [25ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+00:15:21.214646 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-20T00:15:21.846535Z | 9603796e-ccbb-40bd-9939-5714aedc2eab ====================
+00:15:21.846640 [info ]: Started loading project
+00:15:21.846845 [info ]: Loading profiles.yml
+00:15:21.855776 [info ]: Finished loading project [  0.01s]
+00:15:21.878338 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [31ms]
+00:15:21.878449 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-20T00:15:23.148893Z | 9019e674-42e0-4b58-8bd6-834f0b15b658 ====================
+00:15:23.148964 [info ]: Started loading project
+00:15:23.149302 [info ]: Loading profiles.yml
+00:15:23.152696 [info ]: Finished loading project [  0.00s]
+00:15:23.182754 [info ]: Cached model count updated: 2 models (estimate)
+00:15:23.182837 [info ]: Cached model count updated: 2 models (accurate)
+00:15:23.182866 [info ]: Started scheduling
+00:15:23.182913 [info ]: Finished scheduling [  0.00s]
+00:15:23.182926 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+00:15:23.184880 [info ]: Started building task graph
+00:15:23.184939 [info ]: Finished building task graph [  0.00s]
+00:15:23.187069 [info ]: Started rendering (1 nodes)
+00:15:23.187106 [info ]: Started model silver.team_standings
+00:15:23.187115 [debug]: Started rendering model silver.team_standings
+00:15:23.187550 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+00:15:23.187694 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+00:15:23.187707 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:15:23.187721 [info ]: Started analyzing (1 nodes)
+00:15:23.187727 [debug]: Started analyzing model silver.team_standings
+00:15:23.188097 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+00:15:23.188130 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:15:23.188137 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+00:15:23.192370 [info ]: Started scheduling
+00:15:23.192457 [info ]: Finished scheduling [  0.00s]
+00:15:23.192507 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [43ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+00:15:23.192642 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-20T00:19:26.079634Z | 918223d0-c0f7-4703-a0ca-4444a718d5f0 ====================
+00:19:26.079801 [info ]: Started loading project
+00:19:26.080268 [info ]: Loading profiles.yml
+00:19:26.088632 [info ]: Finished loading project [  0.01s]
+==================== 2026-11-20T00:19:26.090714Z | faeaaa71-669f-45bf-b36d-a9f4db814510 ====================
+00:19:26.090780 [info ]: Started loading project
+00:19:26.090972 [info ]: Loading profiles.yml
+00:19:26.161279 [debug]:    Started loading packages
+00:19:26.163648 [debug]:     Loaded [  0.00s] packages
+00:19:26.164450 [info ]: Finished loading project [  0.07s]
+00:19:26.164695 [info ]: Started parsing (4 nodes)
+00:19:26.212431 [debug]:    Started building model nodes
+00:19:26.212509 [debug]:   Finished [  0.00s] building model nodes
+00:19:26.212554 [debug]:    Started building model nodes
+00:19:26.212570 [debug]:   Finished [  0.00s] building model nodes
+00:19:26.213499 [debug]:    Started resolving data tests
+00:19:26.213596 [debug]:   Finished [  0.00s] resolving data tests
+00:19:26.214259 [debug]:    Started resolving data tests
+00:19:26.214453 [debug]:   Finished [  0.00s] resolving data tests
+00:19:26.214568 [debug]: Finished parsing models/silver/_sources.yml [  0.00s]
+00:19:26.214675 [debug]: Finished parsing models/silver/schema.yml [  0.00s]
+00:19:26.219195 [debug]: Finished parsing models/gold/team_standings_by_day.sql [  0.00s]
+00:19:26.221784 [debug]:    Started building model nodes
+00:19:26.224368 [debug]:   Finished [  0.00s] building model nodes
+00:19:26.226456 [debug]:    Started resolving data tests
+00:19:26.226553 [debug]:   Finished [  0.00s] resolving data tests
+00:19:26.226724 [debug]: Finished parsing models/silver/team_standings.sql [  0.01s]
+00:19:26.227808 [debug]:    Started typechecking macros
+00:19:26.349127 [debug]:   Finished [  0.12s] typechecking macros
+00:19:26.350064 [info ]: Finished parsing [  0.19s] (4 nodes, 0 skipped, 0 errors)
+00:19:26.350512 [info ]: Cached model count updated: 2 models (estimate)
+00:19:26.350555 [info ]: Cached model count updated: 2 models (accurate)
+00:19:26.350587 [info ]: Started scheduling
+00:19:26.350650 [info ]: Finished scheduling [  0.00s]
+00:19:26.350667 [debug]: Compilation - 0 nodes selected: {}
+00:19:26.350961 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+00:19:26.351101 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+00:19:26.351473 [info ]: Started scheduling
+00:19:26.351553 [info ]: Finished scheduling [  0.00s]
+00:19:26.372440 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "nhle", schema: "bronze", table: "nhle_team_standings" }) and interval: None
+00:19:26.374796 [info ]: Started building task graph
+00:19:26.374848 [info ]: Finished building task graph [  0.00s]
+00:19:26.378705 [info ]: Started scheduling
+00:19:26.378778 [info ]: Finished scheduling [  0.00s]
+00:19:26.378889 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [288ms]
+00:19:26.378951 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [299ms]
+00:19:26.380953 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-20T00:19:27.616604Z | c15ef613-47f8-44cc-8379-177c6fcf57f1 ====================
+00:19:27.616686 [info ]: Started loading project
+00:19:27.616883 [info ]: Loading profiles.yml
+00:19:27.618948 [info ]: Finished loading project [  0.00s]
+00:19:27.637718 [info ]: Cached model count updated: 2 models (estimate)
+00:19:27.637766 [info ]: Cached model count updated: 2 models (accurate)
+00:19:27.637793 [info ]: Started scheduling
+00:19:27.637861 [info ]: Finished scheduling [  0.00s]
+00:19:27.637891 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+00:19:27.639925 [info ]: Started building task graph
+00:19:27.640000 [info ]: Finished building task graph [  0.00s]
+00:19:27.642056 [info ]: Started rendering (1 nodes)
+00:19:27.642120 [info ]: Started model silver.team_standings
+00:19:27.642136 [debug]: Started rendering model silver.team_standings
+00:19:27.643921 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+00:19:27.644167 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+00:19:27.644216 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:19:27.644241 [info ]: Started analyzing (1 nodes)
+00:19:27.644250 [debug]: Started analyzing model silver.team_standings
+00:19:27.644664 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+00:19:27.644696 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:19:27.644704 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+00:19:27.648217 [info ]: Started scheduling
+00:19:27.648336 [info ]: Finished scheduling [  0.00s]
+00:19:27.648411 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [31ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+00:19:27.648586 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-20T00:20:02.194121Z | d221aeed-2a01-47c3-8694-2f5bf882149f ====================
+00:20:02.194213 [info ]: Started loading project
+00:20:02.194411 [info ]: Loading profiles.yml
+00:20:02.198836 [info ]: Finished loading project [  0.00s]
+00:20:02.229262 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [35ms]
+00:20:02.229374 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-20T00:20:03.506016Z | be10baa5-57c4-4e18-b3c5-c3dc423e6a21 ====================
+00:20:03.506100 [info ]: Started loading project
+00:20:03.506417 [info ]: Loading profiles.yml
+00:20:03.509041 [info ]: Finished loading project [  0.00s]
+00:20:03.526969 [info ]: Cached model count updated: 2 models (estimate)
+00:20:03.527016 [info ]: Cached model count updated: 2 models (accurate)
+00:20:03.527046 [info ]: Started scheduling
+00:20:03.527093 [info ]: Finished scheduling [  0.00s]
+00:20:03.527107 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+00:20:03.528479 [info ]: Started building task graph
+00:20:03.528603 [info ]: Finished building task graph [  0.00s]
+00:20:03.529482 [info ]: Started rendering (1 nodes)
+00:20:03.529520 [info ]: Started model silver.team_standings
+00:20:03.529530 [debug]: Started rendering model silver.team_standings
+00:20:03.529914 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+00:20:03.530144 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+00:20:03.530183 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:20:03.530207 [info ]: Started analyzing (1 nodes)
+00:20:03.530215 [debug]: Started analyzing model silver.team_standings
+00:20:03.530698 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+00:20:03.530729 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:20:03.530737 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+00:20:03.533951 [info ]: Started scheduling
+00:20:03.534025 [info ]: Finished scheduling [  0.00s]
+00:20:03.534066 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [28ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+00:20:03.534174 [info ]: Cached model count updated: 2 models (accurate)
+00:20:23.452802 [debug]: Ignoring unsupported LSP notification
+00:20:26.960878 [debug]: Ignoring unsupported LSP notification
+00:20:27.027978 [debug]: Ignoring unsupported LSP notification
+00:20:53.267671 [debug]: Ignoring unsupported LSP notification
+==================== 2026-11-20T00:21:00.374711Z | f6bf4c40-fd93-4eaa-a4b5-6473b04b0d8a ====================
+00:21:00.374822 [info ]: Started loading project
+00:21:00.375086 [info ]: Loading profiles.yml
+00:21:00.382375 [info ]: Started parsing (1 nodes)
+00:21:00.433897 [info ]: Finished loading project [  0.06s]
+00:21:00.434388 [debug]:    Started building model nodes
+00:21:00.434424 [debug]:   Finished [  0.00s] building model nodes
+00:21:00.434540 [debug]:    Started building model nodes
+00:21:00.434580 [debug]:   Finished [  0.00s] building model nodes
+00:21:00.434932 [debug]:    Started resolving data tests
+00:21:00.434993 [debug]:   Finished [  0.00s] resolving data tests
+00:21:00.435043 [debug]:    Started resolving data tests
+00:21:00.435092 [debug]:   Finished [  0.00s] resolving data tests
+00:21:00.435923 [error]: [SerializationError (dbt1013)]: YAML error: models: invalid type: map, expected a sequence
+  --> models/silver/schema.yml:2:3
+00:21:00.436363 [debug]: Finished parsing models/silver/schema.yml [  0.00s]
+00:21:00.436830 [debug]:    Started building model nodes
+00:21:00.436861 [debug]:   Finished [  0.00s] building model nodes
+00:21:00.437279 [debug]:    Started resolving data tests
+00:21:00.437323 [debug]:   Finished [  0.00s] resolving data tests
+00:21:00.438000 [debug]:    Started typechecking macros
+00:21:00.556488 [debug]:   Finished [  0.12s] typechecking macros
+00:21:00.557461 [info ]: Finished parsing [  0.18s] (1 nodes, 0 skipped, 0 errors)
+00:21:00.558688 [info ]: Cached model count updated: 2 models (estimate)
+00:21:00.558724 [info ]: Cached model count updated: 2 models (accurate)
+00:21:00.558746 [info ]: Started scheduling
+00:21:00.558774 [info ]: Finished scheduling [  0.00s]
+00:21:00.558784 [debug]: Compilation - 0 nodes selected: {}
+00:21:00.558801 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+00:21:00.558813 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+00:21:00.559788 [info ]: Started building task graph
+00:21:00.559828 [info ]: Finished building task graph [  0.00s]
+00:21:00.563291 [info ]: Started scheduling
+00:21:00.563374 [info ]: Finished scheduling [  0.00s]
+00:21:00.564077 [info ]: suggestion: Run 'dbt deps' to see the latest dbt v2 compatible packages. For compatibility errors, try the autofix script: https://github.com/dbt-labs/dbt-autofix. Upgrading to dbt v2 requires updates to your project -- work with your team and follow our upgrade guide: https://docs.getdbt.com/docs/dbt-versions/dbt-upgrade/upgrading-to-v2
+00:21:00.564077 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings and 1 error for target 'dev' [189ms]
+00:21:00.564789 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-20T00:21:01.756408Z | 29a883bb-acb4-48c6-9c80-8fa357d8f4b7 ====================
+00:21:01.756492 [info ]: Started loading project
+00:21:01.756808 [info ]: Loading profiles.yml
+00:21:01.759235 [info ]: Finished loading project [  0.00s]
+00:21:01.775600 [info ]: Cached model count updated: 2 models (estimate)
+00:21:01.775652 [info ]: Cached model count updated: 2 models (accurate)
+00:21:01.775679 [info ]: Started scheduling
+00:21:01.775726 [info ]: Finished scheduling [  0.00s]
+00:21:01.775741 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+00:21:01.776795 [info ]: Started building task graph
+00:21:01.776854 [info ]: Finished building task graph [  0.00s]
+00:21:01.777753 [info ]: Started rendering (1 nodes)
+00:21:01.777790 [info ]: Started model silver.team_standings
+00:21:01.777800 [debug]: Started rendering model silver.team_standings
+00:21:01.778151 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+00:21:01.778324 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+00:21:01.778356 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:21:01.778370 [info ]: Started analyzing (1 nodes)
+00:21:01.778375 [debug]: Started analyzing model silver.team_standings
+00:21:01.778844 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+00:21:01.778876 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:21:01.778882 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+00:21:01.781928 [info ]: Started scheduling
+00:21:01.782001 [info ]: Finished scheduling [  0.00s]
+00:21:01.782326 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [25ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+00:21:01.782465 [info ]: Cached model count updated: 2 models (accurate)
+00:22:27.868212 [debug]: Ignoring unsupported LSP notification
+00:22:39.444170 [debug]: Ignoring unsupported LSP notification
+==================== 2026-11-20T00:24:23.120418Z | 08bdaeac-d237-42df-bb07-62d10a91ec0d ====================
+00:24:23.120535 [info ]: Started loading project
+00:24:23.120887 [info ]: Loading profiles.yml
+00:24:23.126449 [info ]: Finished loading project [  0.01s]
+==================== 2026-11-20T00:24:23.128491Z | 72bb51e3-0552-48cf-9aad-eea224b38f0b ====================
+00:24:23.128586 [info ]: Started loading project
+00:24:23.128830 [info ]: Loading profiles.yml
+00:24:23.214191 [debug]:    Started loading packages
+00:24:23.215202 [debug]:     Loaded [  0.00s] packages
+00:24:23.215882 [info ]: Finished loading project [  0.09s]
+00:24:23.216124 [info ]: Started parsing (3 nodes)
+00:24:23.251501 [debug]: Finished parsing models/silver/_sources.yml [  0.00s]
+00:24:23.251700 [debug]:    Started building model nodes
+00:24:23.251749 [debug]:   Finished [  0.00s] building model nodes
+00:24:23.252381 [debug]:    Started building model nodes
+00:24:23.252426 [debug]:   Finished [  0.00s] building model nodes
+00:24:23.252482 [debug]:    Started resolving data tests
+00:24:23.252565 [debug]:   Finished [  0.00s] resolving data tests
+00:24:23.253186 [debug]: Finished parsing models/gold/team_standings_by_day.sql [  0.00s]
+00:24:23.254228 [debug]:    Started building model nodes
+00:24:23.254387 [debug]:    Started resolving data tests
+00:24:23.254583 [debug]:   Finished [  0.00s] resolving data tests
+00:24:23.255217 [debug]:   Finished [  0.00s] building model nodes
+00:24:23.255821 [debug]:    Started resolving data tests
+00:24:23.255873 [debug]:   Finished [  0.00s] resolving data tests
+00:24:23.256019 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+00:24:23.256762 [debug]:    Started typechecking macros
+00:24:23.394825 [debug]:   Finished [  0.14s] typechecking macros
+00:24:23.395820 [info ]: Finished parsing [  0.18s] (3 nodes, 0 skipped, 0 errors)
+00:24:23.396022 [info ]: Cached model count updated: 2 models (estimate)
+00:24:23.396053 [info ]: Cached model count updated: 2 models (accurate)
+00:24:23.396078 [info ]: Started scheduling
+00:24:23.396110 [info ]: Finished scheduling [  0.00s]
+00:24:23.396125 [debug]: Compilation - 0 nodes selected: {}
+00:24:23.396167 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+00:24:23.396204 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+00:24:23.396245 [info ]: Started scheduling
+00:24:23.396303 [info ]: Finished scheduling [  0.00s]
+00:24:23.396349 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "nhle", schema: "bronze", table: "nhle_team_standings" }) and interval: None
+00:24:23.397447 [info ]: Started building task graph
+00:24:23.397502 [info ]: Finished building task graph [  0.00s]
+00:24:23.409703 [info ]: Started scheduling
+00:24:23.409801 [info ]: Finished scheduling [  0.00s]
+00:24:23.410109 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [281ms]
+00:24:23.410179 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [289ms]
+00:24:23.412066 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-20T00:24:24.643066Z | aac74272-7bcc-4a5d-89ff-7add530840fa ====================
+00:24:24.643145 [info ]: Started loading project
+00:24:24.643340 [info ]: Loading profiles.yml
+00:24:24.645320 [info ]: Finished loading project [  0.00s]
+00:24:24.661875 [info ]: Cached model count updated: 2 models (estimate)
+00:24:24.661927 [info ]: Cached model count updated: 2 models (accurate)
+00:24:24.661955 [info ]: Started scheduling
+00:24:24.662001 [info ]: Finished scheduling [  0.00s]
+00:24:24.662016 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+00:24:24.663236 [info ]: Started building task graph
+00:24:24.663298 [info ]: Finished building task graph [  0.00s]
+00:24:24.664232 [info ]: Started rendering (1 nodes)
+00:24:24.664269 [info ]: Started model silver.team_standings
+00:24:24.664280 [debug]: Started rendering model silver.team_standings
+00:24:24.665836 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+00:24:24.666007 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+00:24:24.666042 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:24:24.666057 [info ]: Started analyzing (1 nodes)
+00:24:24.666062 [debug]: Started analyzing model silver.team_standings
+00:24:24.666563 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+00:24:24.666594 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:24:24.666601 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+00:24:24.669587 [info ]: Started scheduling
+00:24:24.669660 [info ]: Finished scheduling [  0.00s]
+00:24:24.669882 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [26ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+00:24:24.670049 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-20T00:24:29.871886Z | 76fec4f4-60da-4a71-b31f-a85972f67159 ====================
+00:24:29.871978 [info ]: Started loading project
+00:24:29.872220 [info ]: Loading profiles.yml
+00:24:29.875255 [info ]: Finished loading project [  0.00s]
+==================== 2026-11-20T00:24:29.876985Z | 251a8b83-220f-4950-a7be-ea560432409f ====================
+00:24:29.877064 [info ]: Started loading project
+00:24:29.877297 [info ]: Loading profiles.yml
+00:24:29.883783 [debug]:    Started loading packages
+00:24:29.884670 [debug]:     Loaded [  0.00s] packages
+00:24:29.885575 [info ]: Finished loading project [  0.01s]
+00:24:29.885896 [info ]: Started parsing (4 nodes)
+00:24:29.913404 [debug]: Finished parsing models/silver/_sources.yml [  0.00s]
+00:24:29.913483 [debug]: Finished parsing models/silver/schema.yml [  0.00s]
+00:24:29.913649 [debug]:    Started building model nodes
+00:24:29.913686 [debug]:   Finished [  0.00s] building model nodes
+00:24:29.913712 [debug]:    Started building model nodes
+00:24:29.913722 [debug]:   Finished [  0.00s] building model nodes
+00:24:29.914131 [debug]:    Started resolving data tests
+00:24:29.914135 [debug]:    Started resolving data tests
+00:24:29.914211 [debug]:   Finished [  0.00s] resolving data tests
+00:24:29.914218 [debug]:   Finished [  0.00s] resolving data tests
+00:24:29.914737 [debug]: Finished parsing models/gold/team_standings_by_day.sql [  0.00s]
+00:24:29.915208 [debug]:    Started building model nodes
+00:24:29.915973 [debug]:   Finished [  0.00s] building model nodes
+00:24:29.916423 [debug]:    Started resolving data tests
+00:24:29.916471 [debug]:   Finished [  0.00s] resolving data tests
+00:24:29.916569 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+00:24:29.917083 [debug]:    Started typechecking macros
+00:24:30.035071 [debug]:   Finished [  0.12s] typechecking macros
+00:24:30.035867 [info ]: Finished parsing [  0.15s] (4 nodes, 0 skipped, 0 errors)
+00:24:30.036255 [info ]: Cached model count updated: 2 models (estimate)
+00:24:30.036285 [info ]: Cached model count updated: 2 models (accurate)
+00:24:30.036306 [info ]: Started scheduling
+00:24:30.036335 [info ]: Finished scheduling [  0.00s]
+00:24:30.036363 [debug]: Compilation - 0 nodes selected: {}
+00:24:30.036383 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+00:24:30.036396 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+00:24:30.036414 [info ]: Started scheduling
+00:24:30.036463 [info ]: Finished scheduling [  0.00s]
+00:24:30.036507 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "nhle", schema: "bronze", table: "nhle_team_standings" }) and interval: None
+00:24:30.037850 [info ]: Started building task graph
+00:24:30.037901 [info ]: Finished building task graph [  0.00s]
+00:24:30.043301 [info ]: Started scheduling
+00:24:30.043380 [info ]: Finished scheduling [  0.00s]
+00:24:30.043473 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [166ms]
+00:24:30.043551 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [171ms]
+00:24:30.045055 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-20T00:24:31.184032Z | 98d430b1-02c7-489f-b618-5598ddc64a5c ====================
+00:24:31.184149 [info ]: Started loading project
+00:24:31.184365 [info ]: Loading profiles.yml
+00:24:31.191846 [info ]: Started parsing (1 nodes)
+00:24:31.248066 [info ]: Finished loading project [  0.06s]
+00:24:31.248144 [debug]: Finished parsing models/silver/schema.yml [  0.00s]
+00:24:31.248473 [debug]:    Started building model nodes
+00:24:31.248511 [debug]:   Finished [  0.00s] building model nodes
+00:24:31.248590 [debug]:    Started building model nodes
+00:24:31.248633 [debug]:   Finished [  0.00s] building model nodes
+00:24:31.248720 [debug]:    Started building model nodes
+00:24:31.248757 [debug]:   Finished [  0.00s] building model nodes
+00:24:31.249023 [debug]:    Started resolving data tests
+00:24:31.249098 [debug]:   Finished [  0.00s] resolving data tests
+00:24:31.249380 [debug]:    Started resolving data tests
+00:24:31.249426 [debug]:    Started resolving data tests
+00:24:31.249463 [debug]:   Finished [  0.00s] resolving data tests
+00:24:31.249463 [debug]:   Finished [  0.00s] resolving data tests
+00:24:31.250483 [debug]:    Started typechecking macros
+00:24:31.373754 [debug]:   Finished [  0.12s] typechecking macros
+00:24:31.374932 [info ]: Finished parsing [  0.18s] (1 nodes, 0 skipped, 0 errors)
+00:24:31.376200 [info ]: Cached model count updated: 2 models (estimate)
+00:24:31.376239 [info ]: Cached model count updated: 2 models (accurate)
+00:24:31.376269 [info ]: Started scheduling
+00:24:31.376301 [info ]: Finished scheduling [  0.00s]
+00:24:31.376312 [debug]: Compilation - 0 nodes selected: {}
+00:24:31.376340 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+00:24:31.376380 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+00:24:31.377486 [info ]: Started building task graph
+00:24:31.377532 [info ]: Finished building task graph [  0.00s]
+00:24:31.381468 [info ]: Started scheduling
+00:24:31.381540 [info ]: Finished scheduling [  0.00s]
+00:24:31.381864 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [197ms]
+00:24:31.381969 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-20T00:24:34.660711Z | 4c2c5936-245f-430f-8a52-eb61d010b8ea ====================
+00:24:34.660782 [info ]: Started loading project
+00:24:34.661071 [info ]: Loading profiles.yml
+00:24:34.663580 [info ]: Finished loading project [  0.00s]
+00:24:34.682272 [info ]: Cached model count updated: 2 models (estimate)
+00:24:34.682319 [info ]: Cached model count updated: 2 models (accurate)
+00:24:34.682348 [info ]: Started scheduling
+00:24:34.682393 [info ]: Finished scheduling [  0.00s]
+00:24:34.682408 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+00:24:34.683905 [info ]: Started building task graph
+00:24:34.683970 [info ]: Finished building task graph [  0.00s]
+00:24:34.684943 [info ]: Started rendering (1 nodes)
+00:24:34.684979 [info ]: Started model silver.team_standings
+00:24:34.685011 [debug]: Started rendering model silver.team_standings
+00:24:34.690600 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+00:24:34.690825 [debug]: Finished rendering [  0.01s] model silver.team_standings [success]
+00:24:34.690867 [info ]: Finished rendering [  0.01s] (1 nodes, 0 skipped, 0 errors)
+00:24:34.690890 [info ]: Started analyzing (1 nodes)
+00:24:34.690898 [debug]: Started analyzing model silver.team_standings
+00:24:34.691296 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+00:24:34.691334 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:24:34.691343 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.01s]
+00:24:34.695037 [info ]: Started scheduling
+00:24:34.695126 [info ]: Finished scheduling [  0.00s]
+00:24:34.695229 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [34ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+00:24:34.695703 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-20T00:24:37.216765Z | c8ee5fc7-75f1-4148-83e0-87dca99a3c3e ====================
+00:24:37.216872 [info ]: Started loading project
+00:24:37.217118 [info ]: Loading profiles.yml
+00:24:37.222058 [info ]: Started parsing (1 nodes)
+00:24:37.270510 [info ]: Finished loading project [  0.05s]
+00:24:37.270525 [debug]: Finished parsing models/silver/schema.yml [  0.00s]
+00:24:37.271067 [debug]:    Started building model nodes
+00:24:37.271066 [debug]:    Started building model nodes
+00:24:37.271148 [debug]:   Finished [  0.00s] building model nodes
+00:24:37.271166 [debug]:   Finished [  0.00s] building model nodes
+00:24:37.271424 [debug]:    Started building model nodes
+00:24:37.271462 [debug]:   Finished [  0.00s] building model nodes
+00:24:37.271908 [debug]:    Started resolving data tests
+00:24:37.271946 [debug]:    Started resolving data tests
+00:24:37.271981 [debug]:   Finished [  0.00s] resolving data tests
+00:24:37.272005 [debug]:   Finished [  0.00s] resolving data tests
+00:24:37.272051 [debug]:    Started resolving data tests
+00:24:37.272097 [debug]:   Finished [  0.00s] resolving data tests
+00:24:37.273591 [debug]:    Started typechecking macros
+00:24:37.390054 [debug]:   Finished [  0.12s] typechecking macros
+00:24:37.390982 [info ]: Finished parsing [  0.17s] (1 nodes, 0 skipped, 0 errors)
+00:24:37.392404 [info ]: Cached model count updated: 2 models (estimate)
+00:24:37.392437 [info ]: Cached model count updated: 2 models (accurate)
+00:24:37.392461 [info ]: Started scheduling
+00:24:37.392489 [info ]: Finished scheduling [  0.00s]
+00:24:37.392498 [debug]: Compilation - 0 nodes selected: {}
+00:24:37.392516 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+00:24:37.392536 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+00:24:37.393498 [info ]: Started building task graph
+00:24:37.393538 [info ]: Finished building task graph [  0.00s]
+00:24:37.397343 [info ]: Started scheduling
+00:24:37.397415 [info ]: Finished scheduling [  0.00s]
+00:24:37.397854 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [181ms]
+00:24:37.397965 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-20T00:24:38.625458Z | ff44fea3-2d14-4335-89f7-f100ee5060ac ====================
+00:24:38.625542 [info ]: Started loading project
+00:24:38.625831 [info ]: Loading profiles.yml
+00:24:38.628468 [info ]: Finished loading project [  0.00s]
+00:24:38.648010 [info ]: Cached model count updated: 2 models (estimate)
+00:24:38.648057 [info ]: Cached model count updated: 2 models (accurate)
+00:24:38.648085 [info ]: Started scheduling
+00:24:38.648131 [info ]: Finished scheduling [  0.00s]
+00:24:38.648170 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+00:24:38.649926 [info ]: Started building task graph
+00:24:38.649984 [info ]: Finished building task graph [  0.00s]
+00:24:38.651030 [info ]: Started rendering (1 nodes)
+00:24:38.651064 [info ]: Started model silver.team_standings
+00:24:38.651074 [debug]: Started rendering model silver.team_standings
+00:24:38.651453 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+00:24:38.651666 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+00:24:38.651718 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:24:38.651741 [info ]: Started analyzing (1 nodes)
+00:24:38.651750 [debug]: Started analyzing model silver.team_standings
+00:24:38.652107 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+00:24:38.652140 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:24:38.652147 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+00:24:38.655571 [info ]: Started scheduling
+00:24:38.655640 [info ]: Finished scheduling [  0.00s]
+00:24:38.655702 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [30ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+00:24:38.655836 [info ]: Cached model count updated: 2 models (accurate)
+00:24:44.119742 [debug]: Ignoring unsupported LSP notification
+00:24:45.227139 [debug]: Ignoring unsupported LSP notification
+00:24:57.327605 [debug]: Ignoring unsupported LSP notification
+==================== 2026-11-20T00:25:04.456891Z | 6ed84787-b857-462e-bdf3-6ce49807b85b ====================
+00:25:04.456975 [info ]: Started loading project
+00:25:04.457205 [info ]: Loading profiles.yml
+00:25:04.463378 [info ]: Started parsing (2 nodes)
+00:25:04.515850 [info ]: Finished loading project [  0.06s]
+00:25:04.516464 [debug]:    Started building model nodes
+00:25:04.516517 [debug]:   Finished [  0.00s] building model nodes
+00:25:04.516568 [debug]:    Started building model nodes
+00:25:04.516591 [debug]:   Finished [  0.00s] building model nodes
+00:25:04.517120 [debug]:    Started resolving data tests
+00:25:04.517190 [debug]:   Finished [  0.00s] resolving data tests
+00:25:04.517204 [debug]:    Started resolving data tests
+00:25:04.517259 [debug]:   Finished [  0.00s] resolving data tests
+00:25:04.517439 [debug]: Finished parsing models/silver/schema.yml [  0.00s]
+00:25:04.564603 [debug]:    Started building model nodes
+00:25:04.566297 [debug]:   Finished [  0.00s] building model nodes
+00:25:04.568175 [debug]:    Started resolving data tests
+00:25:04.568226 [debug]:   Finished [  0.00s] resolving data tests
+00:25:04.568367 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+00:25:04.568894 [debug]:    Started typechecking macros
+00:25:04.684197 [debug]:   Finished [  0.12s] typechecking macros
+00:25:04.697696 [info ]: Finished parsing [  0.23s] (2 nodes, 0 skipped, 0 errors)
+00:25:04.699787 [info ]: Cached model count updated: 2 models (estimate)
+00:25:04.699837 [info ]: Cached model count updated: 2 models (accurate)
+00:25:04.699869 [info ]: Started scheduling
+00:25:04.699935 [info ]: Finished scheduling [  0.00s]
+00:25:04.699981 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+00:25:04.701114 [info ]: Started building task graph
+00:25:04.701188 [info ]: Finished building task graph [  0.00s]
+00:25:04.702286 [info ]: Started rendering (1 nodes)
+00:25:04.702347 [info ]: Started model silver.team_standings
+00:25:04.702360 [debug]: Started rendering model silver.team_standings
+00:25:04.703224 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+00:25:04.703602 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+00:25:04.703649 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:25:04.703669 [info ]: Started analyzing (1 nodes)
+00:25:04.703678 [debug]: Started analyzing model silver.team_standings
+00:25:04.704192 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+00:25:04.704240 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:25:04.704254 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+00:25:04.707650 [info ]: Started scheduling
+00:25:04.707733 [info ]: Finished scheduling [  0.00s]
+00:25:04.708194 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [251ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+00:25:04.708331 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-20T00:25:05.942445Z | d54108b0-5274-4558-a4ad-bdb6029eec03 ====================
+00:25:05.942568 [info ]: Started loading project
+00:25:05.942946 [info ]: Loading profiles.yml
+00:25:05.946688 [info ]: Finished loading project [  0.00s]
+00:25:05.965897 [info ]: Cached model count updated: 2 models (estimate)
+00:25:05.965951 [info ]: Cached model count updated: 2 models (accurate)
+00:25:05.965978 [info ]: Started scheduling
+00:25:05.966023 [info ]: Finished scheduling [  0.00s]
+00:25:05.966037 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+00:25:05.967051 [info ]: Started building task graph
+00:25:05.967109 [info ]: Finished building task graph [  0.00s]
+00:25:05.968020 [info ]: Started rendering (1 nodes)
+00:25:05.968062 [info ]: Started model silver.team_standings
+00:25:05.968072 [debug]: Started rendering model silver.team_standings
+00:25:05.968474 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+00:25:05.968636 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+00:25:05.968670 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:25:05.968684 [info ]: Started analyzing (1 nodes)
+00:25:05.968689 [debug]: Started analyzing model silver.team_standings
+00:25:05.969003 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+00:25:05.969034 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:25:05.969041 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+00:25:05.972265 [info ]: Started scheduling
+00:25:05.972335 [info ]: Finished scheduling [  0.00s]
+00:25:05.972553 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [30ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+00:25:05.972717 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-20T00:25:23.337564Z | 541eb898-fd24-4917-b26e-4f564f996352 ====================
+00:25:23.337655 [info ]: Started loading project
+00:25:23.337912 [info ]: Loading profiles.yml
+00:25:23.343963 [info ]: Started parsing (2 nodes)
+00:25:23.401635 [info ]: Finished loading project [  0.06s]
+00:25:23.401724 [debug]: Finished parsing models/silver/schema.yml [  0.00s]
+00:25:23.402172 [debug]:    Started building model nodes
+00:25:23.402220 [debug]:   Finished [  0.00s] building model nodes
+00:25:23.402298 [debug]:    Started building model nodes
+00:25:23.402316 [debug]:   Finished [  0.00s] building model nodes
+00:25:23.402888 [debug]:    Started resolving data tests
+00:25:23.402930 [debug]:    Started resolving data tests
+00:25:23.402971 [debug]:   Finished [  0.00s] resolving data tests
+00:25:23.402997 [debug]:   Finished [  0.00s] resolving data tests
+00:25:23.403248 [debug]:    Started building model nodes
+00:25:23.403799 [debug]:   Finished [  0.00s] building model nodes
+00:25:23.404337 [debug]:    Started resolving data tests
+00:25:23.404383 [debug]:   Finished [  0.00s] resolving data tests
+00:25:23.404493 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+00:25:23.405101 [debug]:    Started typechecking macros
+00:25:23.524239 [debug]:   Finished [  0.12s] typechecking macros
+00:25:23.525131 [info ]: Finished parsing [  0.18s] (2 nodes, 0 skipped, 0 errors)
+00:25:23.526563 [info ]: Cached model count updated: 2 models (estimate)
+00:25:23.526601 [info ]: Cached model count updated: 2 models (accurate)
+00:25:23.526628 [info ]: Started scheduling
+00:25:23.526696 [info ]: Finished scheduling [  0.00s]
+00:25:23.526710 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+00:25:23.527761 [info ]: Started building task graph
+00:25:23.527820 [info ]: Finished building task graph [  0.00s]
+00:25:23.528735 [info ]: Started rendering (1 nodes)
+00:25:23.528770 [info ]: Started model silver.team_standings
+00:25:23.528780 [debug]: Started rendering model silver.team_standings
+00:25:23.530172 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+00:25:23.530421 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+00:25:23.530499 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:25:23.530526 [info ]: Started analyzing (1 nodes)
+00:25:23.530536 [debug]: Started analyzing model silver.team_standings
+00:25:23.531033 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+00:25:23.531077 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:25:23.531087 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+00:25:23.534801 [info ]: Started scheduling
+00:25:23.534890 [info ]: Finished scheduling [  0.00s]
+00:25:23.535477 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [197ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+00:25:23.535611 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-20T00:25:24.774953Z | 90dc057c-0e9f-4776-a07c-ebcc6d2e14a3 ====================
+00:25:24.775032 [info ]: Started loading project
+00:25:24.775281 [info ]: Loading profiles.yml
+00:25:24.779937 [info ]: Finished loading project [  0.00s]
+00:25:24.798793 [info ]: Cached model count updated: 2 models (estimate)
+00:25:24.798866 [info ]: Cached model count updated: 2 models (accurate)
+00:25:24.798911 [info ]: Started scheduling
+00:25:24.798988 [info ]: Finished scheduling [  0.00s]
+00:25:24.799036 [debug]: Compilation - 1 nodes selected: {"model.hockey_analytics.team_standings"}
+00:25:24.801396 [info ]: Started building task graph
+00:25:24.801488 [info ]: Finished building task graph [  0.00s]
+00:25:24.802866 [info ]: Started rendering (1 nodes)
+00:25:24.802926 [info ]: Started model silver.team_standings
+00:25:24.802940 [debug]: Started rendering model silver.team_standings
+00:25:24.803356 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/.lsp/compiled/hockey_analytics/models/silver/team_standings.sql
+00:25:24.803551 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+00:25:24.803607 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:25:24.803632 [info ]: Started analyzing (1 nodes)
+00:25:24.803640 [debug]: Started analyzing model silver.team_standings
+00:25:24.804319 [debug]: Finished analyzing [  0.00s] model silver.team_standings [success]
+00:25:24.804353 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:25:24.804361 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.00s]
+00:25:24.807953 [info ]: Started scheduling
+00:25:24.808033 [info ]: Finished scheduling [  0.00s]
+00:25:24.808399 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [33ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+00:25:24.808557 [info ]: Cached model count updated: 2 models (accurate)

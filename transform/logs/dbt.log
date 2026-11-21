@@ -150,3 +150,1485 @@ select 1 as id
 05:50:37.983908 [info ]: 
 ==================== Execution Summary =====================
 Finished 'debug' successfully for target 'dev' [1.4s]
+==================== 2026-11-19T06:09:13.254963Z | 01a1f26c-6822-7503-8452-dfde22982f9f ====================
+06:09:13.255995 [info ]: dbt 2.0.12
+06:09:13.268948 [info ]: Started loading project
+06:09:13.314214 [info ]: Loading profiles.yml
+06:09:13.381008 [info ]: Finished loading project [  0.11s]
+06:09:13.408343 [info ]: Started debugging
+06:09:13.408513 [info ]: Debugging profile: dev
+06:09:13.408586 [info ]: Debugging dbt version: 2.0.12
+06:09:13.408600 [info ]: Debugging platform: linux x86_64 (unix)
+06:09:13.408654 [info ]: Debugging adapter type: duckdb (remote)
+06:09:13.410367 [info ]: Debugging dependencies:
+  git: OK
+06:09:13.410580 [info ]: Debugging connection:
+  "path": "../nhle.duckdb"
+06:09:13.416197 [debug]: DuckDB driver resolved: duckdb 1.5.4
+06:09:13.656700 [debug]: borrow_tlocal_connection() took 245.482645ms
+06:09:13.658976 [debug]: create_debug_span(...).entered() took 30.416µs
+06:09:13.671578 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 12.043989ms
+06:09:13.671632 [debug]: reader.schema() took 682ns
+06:09:13.671726 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 12.71753ms
+06:09:13.671804 [debug]: concat_batches + normalize_result_column_names took 45.429µs
+06:09:13.671842 [debug]: record_current_span_status_from_attrs took 12.089µs
+06:09:13.671855 [debug]: Query executed on node unknown:
+select 1 as id
+06:09:13.671892 [debug]: drop(query_span_guard) (span exit/export) took 42.017µs
+06:09:13.678966 [debug]: adapter.execute() (full call, incl. adbc_execute_with_options) took 22.212221ms
+06:09:13.679129 [info ]: Debugging connection test: OK
+06:09:13.682176 [info ]: Debugged All checks passed!
+06:09:13.682301 [info ]: Finished debugging [  0.27s]
+06:09:13.852120 [info ]: 
+==================== Execution Summary =====================
+Finished 'debug' successfully for target 'dev' [597ms]
+==================== 2026-11-19T06:09:20.286846Z | 01a1f26c-837d-7581-b6e1-186e02667291 ====================
+06:09:20.287106 [info ]: dbt 2.0.12
+06:09:20.287545 [info ]: Started loading project
+06:09:20.288568 [info ]: Loading profiles.yml
+06:09:20.297266 [debug]:    Started loading packages
+06:09:20.301023 [debug]:     Loaded [  0.00s] packages
+06:09:20.302505 [info ]: Finished loading project [  0.01s]
+06:09:20.303015 [info ]: Started parsing (3 nodes)
+06:09:20.350543 [debug]: Finished parsing models/silver/_sources.yml [  0.00s]
+06:09:20.352761 [debug]:    Started building model nodes
+06:09:20.352812 [debug]:   Finished [  0.00s] building model nodes
+06:09:20.352862 [debug]:    Started building model nodes
+06:09:20.352882 [debug]:   Finished [  0.00s] building model nodes
+06:09:20.353300 [debug]:    Started resolving data tests
+06:09:20.353377 [debug]:   Finished [  0.00s] resolving data tests
+06:09:20.353907 [debug]:    Started resolving data tests
+06:09:20.353966 [debug]:   Finished [  0.00s] resolving data tests
+06:09:20.359647 [debug]: Finished parsing models/gold/team_standings_by_day.sql [  0.00s]
+06:09:20.360192 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+06:09:20.360284 [debug]:    Started building model nodes
+06:09:20.361097 [debug]:   Finished [  0.00s] building model nodes
+06:09:20.361670 [debug]:    Started resolving data tests
+06:09:20.361723 [debug]:   Finished [  0.00s] resolving data tests
+06:09:20.362276 [debug]:    Started typechecking macros
+06:09:20.487713 [debug]:   Finished [  0.13s] typechecking macros
+06:09:20.488891 [info ]: Finished parsing [  0.19s] (3 nodes, 0 skipped, 0 errors)
+06:09:20.509202 [info ]: Started scheduling
+06:09:20.509388 [info ]: Finished scheduling [  0.00s]
+06:09:20.511815 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "nhle", schema: "bronze", table: "nhle_team_standings" }) and interval: None
+06:09:20.519371 [info ]: Started building task graph
+06:09:20.519536 [info ]: Finished building task graph [  0.00s]
+06:09:20.553313 [debug]: DuckDB driver resolved: duckdb 1.5.4
+06:09:20.593070 [debug]: create_debug_span(...).entered() took 29.031µs
+06:09:20.595261 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.060926ms
+06:09:20.595311 [debug]: reader.schema() took 684ns
+06:09:20.595374 [debug]: batch-consume loop (for res in reader) took 52.978µs
+06:09:20.595455 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.341779ms
+06:09:20.595513 [debug]: concat_batches + normalize_result_column_names took 18.865µs
+06:09:20.595530 [debug]: record_current_span_status_from_attrs took 8.894µs
+06:09:20.595544 [debug]: Query executed on node unknown:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"nhle"'
+    
+  
+  
+06:09:20.595589 [debug]: drop(query_span_guard) (span exit/export) took 47.7µs
+06:09:20.596518 [debug]: create_debug_span(...).entered() took 12.316µs
+06:09:20.598038 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 908.834µs
+06:09:20.598071 [debug]: reader.schema() took 294ns
+06:09:20.598097 [debug]: batch-consume loop (for res in reader) took 19.452µs
+06:09:20.598130 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 1.565975ms
+06:09:20.598141 [debug]: concat_batches + normalize_result_column_names took 7.038µs
+06:09:20.598146 [debug]: record_current_span_status_from_attrs took 2.15µs
+06:09:20.598152 [debug]: Query executed on node unknown:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='nhle'
+        and type='sqlite'
+    
+  
+06:09:20.598186 [debug]: drop(query_span_guard) (span exit/export) took 35.775µs
+06:09:20.598547 [debug]: create_debug_span(...).entered() took 7.135µs
+06:09:20.602498 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 3.765241ms
+06:09:20.602556 [debug]: reader.schema() took 684ns
+06:09:20.602612 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 4.035408ms
+06:09:20.602624 [debug]: concat_batches + normalize_result_column_names took 7.136µs
+06:09:20.602635 [debug]: record_current_span_status_from_attrs took 3.324µs
+06:09:20.602642 [debug]: Query executed on node unknown:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+    
+    
+        create schema if not exists "nhle"."silver"
+    
+06:09:20.602699 [debug]: drop(query_span_guard) (span exit/export) took 60.211µs
+06:09:20.603247 [info ]: Started rendering (1 nodes)
+06:09:20.603328 [info ]: Started model silver.team_standings
+06:09:20.603345 [debug]: Started rendering model silver.team_standings
+06:09:20.607880 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/compiled/hockey_analytics/models/silver/team_standings.sql
+06:09:20.608079 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+06:09:20.608159 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+06:09:20.608210 [info ]: Started analyzing (1 nodes)
+06:09:20.608315 [debug]: Started analyzing model silver.team_standings
+06:09:20.654484 [debug]: Finished analyzing [  0.05s] model silver.team_standings [success]
+06:09:20.654588 [info ]: Finished analyzing [  0.05s] (1 nodes, 0 skipped, 0 errors)
+06:09:20.654667 [info ]: Started running (1 nodes)
+06:09:20.654771 [info ]: Started running model silver.team_standings
+06:09:20.656438 [debug]: create_debug_span(...).entered() took 10.557µs
+06:09:20.660676 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.826789ms
+06:09:20.660714 [debug]: reader.schema() took 488ns
+06:09:20.660748 [debug]: batch-consume loop (for res in reader) took 27.662µs
+06:09:20.660816 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 4.339689ms
+06:09:20.660867 [debug]: concat_batches + normalize_result_column_names took 13.879µs
+06:09:20.660907 [debug]: record_current_span_status_from_attrs took 5.083µs
+06:09:20.660918 [debug]: Query executed on node model.hockey_analytics.team_standings:
+SELECT table_catalog, table_schema, table_name, table_type FROM information_schema.tables WHERE table_schema = 'silver' AND lower(table_catalog) = lower('nhle')
+06:09:20.660956 [debug]: drop(query_span_guard) (span exit/export) took 40.565µs
+06:09:20.663353 [debug]: Writing runtime sql for node "model.hockey_analytics.team_standings"
+06:09:20.666397 [debug]: create_debug_span(...).entered() took 13.685µs
+06:09:20.671623 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 3.748136ms
+06:09:20.671685 [debug]: reader.schema() took 684ns
+06:09:20.671773 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 5.342066ms
+06:09:20.671818 [debug]: concat_batches + normalize_result_column_names took 8.601µs
+06:09:20.671829 [debug]: record_current_span_status_from_attrs took 3.324µs
+06:09:20.671854 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+  
+  create view "nhle"."silver"."team_standings__dbt_tmp" as (
+    with bronze_team_standings as (
+    select
+        conference_abbrev,
+        conference_home_sequence,
+        conference_l10_sequence,
+        conference_name,
+        conference_road_sequence,
+        conference_sequence,
+        date,
+        division_abbrev,
+        division_home_sequence,
+        division_l10_sequence,
+        division_name,
+        division_road_sequence,
+        division_sequence,
+        game_type_id,
+        games_played,
+        goal_differential,
+        goal_differential_pctg,
+        goal_against,
+        goal_for,
+        goals_for_pctg,
+        home_games_played,
+        home_goal_differential,
+        home_goals_against,
+        home_goals_for,
+        home_losses,
+        home_ot_losses,
+        home_points,
+        home_regulation_plus_ot_wins,
+        home_regulation_wins,
+        home_ties,
+        home_wins,
+        l10_games_played,
+        l10_goal_differential,
+        l10_goals_against,
+        l10_goals_for,
+        l10_losses,
+        l10_ot_losses,
+        l10_points,
+        l10_regulation_plus_ot_wins,
+        l10_regulation_wins,
+        l10_ties,
+        l10_wins,
+        league_home_sequence,
+        league_l10_sequence,
+        league_road_sequence,
+        league_sequence,
+        losses,
+        ot_losses,
+        point_pctg,
+        points,
+        regulation_plus_ot_win_pctg,
+        regulation_plus_ot_wins,
+        regulation_win_pctg,
+        regulation_wins,
+        road_games_played,
+        road_goal_differential,
+        road_goals_against,
+        road_goals_for,
+        road_losses,
+        road_ot_losses,
+        road_points,
+        road_regulation_plus_ot_wins,
+        road_regulation_wins,
+        road_ties,
+        road_wins,
+        season_id,
+        shootout_losses,
+        shootout_wins,
+        streak_code,
+        streak_count,
+        team_logo,
+        team_logo_dark,
+        "ties",
+        waivers_sequence,
+        wildcard_sequence,
+        win_pctg,
+        wins,
+        team_abbrev__default,
+        team_common_name__default,
+        team_name__default,
+        team_name__fr,
+        place_name__default,
+        _dlt_load_id,
+        _dlt_id,
+        place_name__fr,
+        team_common_name__fr
+    from "nhle"."bronze"."nhle_team_standings" 
+)
+
+select
+    *
+from bronze_team_standings
+  );
+
+06:09:20.671979 [debug]: drop(query_span_guard) (span exit/export) took 132.347µs
+06:09:20.674557 [debug]: create_debug_span(...).entered() took 13.391µs
+06:09:20.678573 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 3.671308ms
+06:09:20.678636 [debug]: reader.schema() took 782ns
+06:09:20.678712 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 4.104808ms
+06:09:20.678757 [debug]: concat_batches + normalize_result_column_names took 7.624µs
+06:09:20.678769 [debug]: record_current_span_status_from_attrs took 3.519µs
+06:09:20.678780 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+alter view "nhle"."silver"."team_standings__dbt_tmp" rename to "team_standings"
+06:09:20.678838 [debug]: drop(query_span_guard) (span exit/export) took 61.091µs
+06:09:20.681862 [debug]: create_debug_span(...).entered() took 18.474µs
+06:09:20.682664 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 473.38µs
+06:09:20.682710 [debug]: reader.schema() took 391ns
+06:09:20.682759 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 844.029µs
+06:09:20.682801 [debug]: concat_batches + normalize_result_column_names took 6.647µs
+06:09:20.682812 [debug]: record_current_span_status_from_attrs took 2.15µs
+06:09:20.682820 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+      drop view if exists "nhle"."silver"."team_standings__dbt_backup" cascade
+    
+06:09:20.682896 [debug]: drop(query_span_guard) (span exit/export) took 76.925µs
+06:09:20.683611 [info ]: Finished running [  0.03s] model silver.team_standings [success]
+06:09:20.683703 [info ]: Finished running [  0.03s] (1 nodes, 0 skipped, 0 errors)
+06:09:20.683759 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.08s]
+06:09:20.801597 [info ]: 
+==================== Execution Summary =====================
+Finished 'build' successfully for target 'dev' [514ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+==================== 2026-11-19T06:09:23.613337Z | 01a1f26c-9099-7a83-aa4c-b892e3cd8fad ====================
+06:09:23.613529 [info ]: dbt 2.0.12
+06:09:23.613833 [info ]: Started loading project
+06:09:23.614717 [info ]: Loading profiles.yml
+06:09:23.622395 [debug]:    Started loading packages
+06:09:23.623435 [debug]:     Loaded [  0.00s] packages
+06:09:23.624220 [info ]: Finished loading project [  0.01s]
+06:09:23.624598 [info ]: Started parsing (3 nodes)
+06:09:23.663568 [debug]: Finished parsing models/silver/_sources.yml [  0.00s]
+06:09:23.663902 [debug]:    Started building model nodes
+06:09:23.663911 [debug]:    Started building model nodes
+06:09:23.663992 [debug]:   Finished [  0.00s] building model nodes
+06:09:23.664093 [debug]:   Finished [  0.00s] building model nodes
+06:09:23.664766 [debug]:    Started resolving data tests
+06:09:23.664824 [debug]:   Finished [  0.00s] resolving data tests
+06:09:23.664993 [debug]:    Started resolving data tests
+06:09:23.665065 [debug]:   Finished [  0.00s] resolving data tests
+06:09:23.665055 [debug]: Finished parsing models/gold/team_standings_by_day.sql [  0.00s]
+06:09:23.665587 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+06:09:23.665685 [debug]:    Started building model nodes
+06:09:23.666568 [debug]:   Finished [  0.00s] building model nodes
+06:09:23.667046 [debug]:    Started resolving data tests
+06:09:23.667093 [debug]:   Finished [  0.00s] resolving data tests
+06:09:23.667627 [debug]:    Started typechecking macros
+06:09:23.794985 [debug]:   Finished [  0.13s] typechecking macros
+06:09:23.796013 [info ]: Finished parsing [  0.17s] (3 nodes, 0 skipped, 0 errors)
+06:09:23.807981 [info ]: Started scheduling
+06:09:23.808131 [info ]: Finished scheduling [  0.00s]
+06:09:23.809813 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "nhle", schema: "bronze", table: "nhle_team_standings" }) and interval: None
+06:09:23.811422 [info ]: Started building task graph
+06:09:23.811580 [info ]: Finished building task graph [  0.00s]
+06:09:23.813868 [debug]: DuckDB driver resolved: duckdb 1.5.4
+06:09:23.847496 [debug]: create_debug_span(...).entered() took 34.504µs
+06:09:23.849262 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 474.552µs
+06:09:23.849300 [debug]: reader.schema() took 489ns
+06:09:23.849343 [debug]: batch-consume loop (for res in reader) took 36.948µs
+06:09:23.849393 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 1.851391ms
+06:09:23.849434 [debug]: concat_batches + normalize_result_column_names took 14.76µs
+06:09:23.849447 [debug]: record_current_span_status_from_attrs took 7.233µs
+06:09:23.849454 [debug]: Query executed on node unknown:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"nhle"'
+    
+  
+  
+06:09:23.849491 [debug]: drop(query_span_guard) (span exit/export) took 40.076µs
+06:09:23.850071 [debug]: create_debug_span(...).entered() took 7.233µs
+06:09:23.850969 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 568.876µs
+06:09:23.851001 [debug]: reader.schema() took 293ns
+06:09:23.851024 [debug]: batch-consume loop (for res in reader) took 16.421µs
+06:09:23.851054 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 953.113µs
+06:09:23.851086 [debug]: concat_batches + normalize_result_column_names took 4.399µs
+06:09:23.851093 [debug]: record_current_span_status_from_attrs took 1.271µs
+06:09:23.851099 [debug]: Query executed on node unknown:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='nhle'
+        and type='sqlite'
+    
+  
+06:09:23.851129 [debug]: drop(query_span_guard) (span exit/export) took 31.474µs
+06:09:23.851464 [debug]: create_debug_span(...).entered() took 7.037µs
+06:09:23.852157 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 528.117µs
+06:09:23.852188 [debug]: reader.schema() took 195ns
+06:09:23.852224 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 730.351µs
+06:09:23.852231 [debug]: concat_batches + normalize_result_column_names took 3.128µs
+06:09:23.852235 [debug]: record_current_span_status_from_attrs took 1.173µs
+06:09:23.852240 [debug]: Query executed on node unknown:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+    
+    
+        create schema if not exists "nhle"."silver"
+    
+06:09:23.852270 [debug]: drop(query_span_guard) (span exit/export) took 30.301µs
+06:09:23.852630 [info ]: Started rendering (1 nodes)
+06:09:23.852736 [info ]: Started model silver.team_standings
+06:09:23.852754 [debug]: Started rendering model silver.team_standings
+06:09:23.853656 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/compiled/hockey_analytics/models/silver/team_standings.sql
+06:09:23.853884 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+06:09:23.853987 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+06:09:23.854140 [info ]: Started analyzing (1 nodes)
+06:09:23.854209 [debug]: Started analyzing model silver.team_standings
+06:09:23.863925 [debug]: Finished analyzing [  0.01s] model silver.team_standings [success]
+06:09:23.864039 [info ]: Finished analyzing [  0.01s] (1 nodes, 0 skipped, 0 errors)
+06:09:23.864100 [info ]: Started running (1 nodes)
+06:09:23.864134 [info ]: Started running model silver.team_standings
+06:09:23.865610 [debug]: create_debug_span(...).entered() took 17.398µs
+06:09:23.870331 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 3.295478ms
+06:09:23.870369 [debug]: reader.schema() took 879ns
+06:09:23.870506 [debug]: batch-consume loop (for res in reader) took 129.317µs
+06:09:23.870598 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 4.944536ms
+06:09:23.870656 [debug]: concat_batches + normalize_result_column_names took 23.264µs
+06:09:23.870665 [debug]: record_current_span_status_from_attrs took 2.64µs
+06:09:23.870672 [debug]: Query executed on node model.hockey_analytics.team_standings:
+SELECT table_catalog, table_schema, table_name, table_type FROM information_schema.tables WHERE table_schema = 'silver' AND lower(table_catalog) = lower('nhle')
+06:09:23.870707 [debug]: drop(query_span_guard) (span exit/export) took 36.753µs
+06:09:23.873043 [debug]: Writing runtime sql for node "model.hockey_analytics.team_standings"
+06:09:23.873835 [debug]: create_debug_span(...).entered() took 13µs
+06:09:23.879777 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 4.502141ms
+06:09:23.879818 [debug]: reader.schema() took 391ns
+06:09:23.879906 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 6.037913ms
+06:09:23.879960 [debug]: concat_batches + normalize_result_column_names took 8.015µs
+06:09:23.879969 [debug]: record_current_span_status_from_attrs took 2.834µs
+06:09:23.879982 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+  
+  create view "nhle"."silver"."team_standings__dbt_tmp" as (
+    with bronze_team_standings as (
+    select
+        conference_abbrev,
+        conference_home_sequence,
+        conference_l10_sequence,
+        conference_name,
+        conference_road_sequence,
+        conference_sequence,
+        date,
+        division_abbrev,
+        division_home_sequence,
+        division_l10_sequence,
+        division_name,
+        division_road_sequence,
+        division_sequence,
+        game_type_id,
+        games_played,
+        goal_differential,
+        goal_differential_pctg,
+        goal_against,
+        goal_for,
+        goals_for_pctg,
+        home_games_played,
+        home_goal_differential,
+        home_goals_against,
+        home_goals_for,
+        home_losses,
+        home_ot_losses,
+        home_points,
+        home_regulation_plus_ot_wins,
+        home_regulation_wins,
+        home_ties,
+        home_wins,
+        l10_games_played,
+        l10_goal_differential,
+        l10_goals_against,
+        l10_goals_for,
+        l10_losses,
+        l10_ot_losses,
+        l10_points,
+        l10_regulation_plus_ot_wins,
+        l10_regulation_wins,
+        l10_ties,
+        l10_wins,
+        league_home_sequence,
+        league_l10_sequence,
+        league_road_sequence,
+        league_sequence,
+        losses,
+        ot_losses,
+        point_pctg,
+        points,
+        regulation_plus_ot_win_pctg,
+        regulation_plus_ot_wins,
+        regulation_win_pctg,
+        regulation_wins,
+        road_games_played,
+        road_goal_differential,
+        road_goals_against,
+        road_goals_for,
+        road_losses,
+        road_ot_losses,
+        road_points,
+        road_regulation_plus_ot_wins,
+        road_regulation_wins,
+        road_ties,
+        road_wins,
+        season_id,
+        shootout_losses,
+        shootout_wins,
+        streak_code,
+        streak_count,
+        team_logo,
+        team_logo_dark,
+        "ties",
+        waivers_sequence,
+        wildcard_sequence,
+        win_pctg,
+        wins,
+        team_abbrev__default,
+        team_common_name__default,
+        team_name__default,
+        team_name__fr,
+        place_name__default,
+        _dlt_load_id,
+        _dlt_id,
+        place_name__fr,
+        team_common_name__fr
+    from "nhle"."bronze"."nhle_team_standings" 
+)
+
+select
+    *
+from bronze_team_standings
+  );
+
+06:09:23.880021 [debug]: drop(query_span_guard) (span exit/export) took 46.722µs
+06:09:23.881766 [debug]: create_debug_span(...).entered() took 9.872µs
+06:09:23.884947 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.925317ms
+06:09:23.884984 [debug]: reader.schema() took 489ns
+06:09:23.885022 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.22471ms
+06:09:23.885033 [debug]: concat_batches + normalize_result_column_names took 5.962µs
+06:09:23.885044 [debug]: record_current_span_status_from_attrs took 2.835µs
+06:09:23.885051 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+alter view "nhle"."silver"."team_standings" rename to "team_standings__dbt_backup"
+06:09:23.885096 [debug]: drop(query_span_guard) (span exit/export) took 46.917µs
+06:09:23.886595 [debug]: create_debug_span(...).entered() took 14.564µs
+06:09:23.889865 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.971648ms
+06:09:23.889913 [debug]: reader.schema() took 685ns
+06:09:23.889974 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.33653ms
+06:09:23.889991 [debug]: concat_batches + normalize_result_column_names took 7.038µs
+06:09:23.890000 [debug]: record_current_span_status_from_attrs took 3.421µs
+06:09:23.890011 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+alter view "nhle"."silver"."team_standings__dbt_tmp" rename to "team_standings"
+06:09:23.890072 [debug]: drop(query_span_guard) (span exit/export) took 62.85µs
+06:09:23.892441 [debug]: create_debug_span(...).entered() took 10.263µs
+06:09:23.895199 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.481261ms
+06:09:23.895239 [debug]: reader.schema() took 587ns
+06:09:23.895291 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.816526ms
+06:09:23.895305 [debug]: concat_batches + normalize_result_column_names took 6.061µs
+06:09:23.895311 [debug]: record_current_span_status_from_attrs took 2.933µs
+06:09:23.895337 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+      drop view if exists "nhle"."silver"."team_standings__dbt_backup" cascade
+    
+06:09:23.895383 [debug]: drop(query_span_guard) (span exit/export) took 47.7µs
+06:09:23.896230 [info ]: Finished running [  0.03s] model silver.team_standings [success]
+06:09:23.896325 [info ]: Finished running [  0.03s] (1 nodes, 0 skipped, 0 errors)
+06:09:23.896391 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.04s]
+06:09:24.011998 [info ]: 
+==================== Execution Summary =====================
+Finished 'run' successfully for target 'dev' [398ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+==================== 2026-11-20T00:15:36.944518Z | 01a1f64f-0736-7111-8a41-83e3fa1b88a5 ====================
+00:15:36.963985 [info ]: dbt 2.0.12
+00:15:36.999505 [info ]: Started loading project
+00:15:37.065941 [info ]: Loading profiles.yml
+00:15:37.127006 [info ]: Finished loading project [  0.13s]
+00:15:37.164706 [info ]: Started debugging
+00:15:37.164817 [info ]: Debugging profile: dev
+00:15:37.164870 [info ]: Debugging dbt version: 2.0.12
+00:15:37.164882 [info ]: Debugging platform: linux x86_64 (unix)
+00:15:37.169899 [info ]: Debugging adapter type: duckdb (remote)
+00:15:37.172018 [info ]: Debugging dependencies:
+  git: OK
+00:15:37.172146 [info ]: Debugging connection:
+  "path": "../nhle.duckdb"
+00:15:37.177839 [debug]: DuckDB driver resolved: duckdb 1.5.4
+00:15:37.436932 [debug]: borrow_tlocal_connection() took 263.88483ms
+00:15:37.439032 [debug]: create_debug_span(...).entered() took 28.781µs
+00:15:37.450971 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 11.365323ms
+00:15:37.451017 [debug]: reader.schema() took 472ns
+00:15:37.451093 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 12.033344ms
+00:15:37.451173 [debug]: concat_batches + normalize_result_column_names took 55.582µs
+00:15:37.451225 [debug]: record_current_span_status_from_attrs took 11.23µs
+00:15:37.451238 [debug]: Query executed on node unknown:
+select 1 as id
+00:15:37.451275 [debug]: drop(query_span_guard) (span exit/export) took 41.71µs
+00:15:37.457768 [debug]: adapter.execute() (full call, incl. adbc_execute_with_options) took 20.790374ms
+00:15:37.457950 [info ]: Debugging connection test: OK
+00:15:37.461059 [info ]: Debugged All checks passed!
+00:15:37.461176 [info ]: Finished debugging [  0.30s]
+00:15:37.658220 [info ]: 
+==================== Execution Summary =====================
+Finished 'debug' successfully for target 'dev' [713ms]
+==================== 2026-11-20T00:15:40.716780Z | 01a1f64f-1691-7132-b8ad-184a73813399 ====================
+00:15:40.717015 [info ]: dbt 2.0.12
+00:15:40.717401 [info ]: Started loading project
+00:15:40.718255 [info ]: Loading profiles.yml
+00:15:40.726374 [debug]:    Started loading packages
+00:15:40.729683 [debug]:     Loaded [  0.00s] packages
+00:15:40.730505 [info ]: Finished loading project [  0.01s]
+00:15:40.730879 [info ]: Started parsing (3 nodes)
+00:15:40.777258 [debug]: Finished parsing models/silver/_sources.yml [  0.00s]
+00:15:40.778196 [debug]:    Started building model nodes
+00:15:40.778249 [debug]:   Finished [  0.00s] building model nodes
+00:15:40.778291 [debug]:    Started building model nodes
+00:15:40.778310 [debug]:   Finished [  0.00s] building model nodes
+00:15:40.779148 [debug]:    Started resolving data tests
+00:15:40.779215 [debug]:   Finished [  0.00s] resolving data tests
+00:15:40.779323 [debug]:    Started resolving data tests
+00:15:40.779404 [debug]:   Finished [  0.00s] resolving data tests
+00:15:40.785117 [debug]: Finished parsing models/gold/team_standings_by_day.sql [  0.00s]
+00:15:40.785648 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+00:15:40.785767 [debug]:    Started building model nodes
+00:15:40.787111 [debug]:   Finished [  0.00s] building model nodes
+00:15:40.787969 [debug]:    Started resolving data tests
+00:15:40.788030 [debug]:   Finished [  0.00s] resolving data tests
+00:15:40.788710 [debug]:    Started typechecking macros
+00:15:40.918064 [debug]:   Finished [  0.13s] typechecking macros
+00:15:40.919712 [info ]: Finished parsing [  0.19s] (3 nodes, 0 skipped, 0 errors)
+00:15:40.946939 [info ]: Started scheduling
+00:15:40.947105 [info ]: Finished scheduling [  0.00s]
+00:15:40.950262 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "nhle", schema: "bronze", table: "nhle_team_standings" }) and interval: None
+00:15:40.958036 [info ]: Started building task graph
+00:15:40.958191 [info ]: Finished building task graph [  0.00s]
+00:15:40.991172 [debug]: DuckDB driver resolved: duckdb 1.5.4
+00:15:41.035943 [debug]: create_debug_span(...).entered() took 28.109µs
+00:15:41.037565 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 443.515µs
+00:15:41.037596 [debug]: reader.schema() took 377ns
+00:15:41.037638 [debug]: batch-consume loop (for res in reader) took 35.56µs
+00:15:41.037683 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 1.696151ms
+00:15:41.037722 [debug]: concat_batches + normalize_result_column_names took 13.866µs
+00:15:41.037738 [debug]: record_current_span_status_from_attrs took 6.886µs
+00:15:41.037762 [debug]: Query executed on node unknown:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"nhle"'
+    
+  
+  
+00:15:41.037801 [debug]: drop(query_span_guard) (span exit/export) took 41.22µs
+00:15:41.038326 [debug]: create_debug_span(...).entered() took 6.508µs
+00:15:41.039251 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 613.112µs
+00:15:41.039296 [debug]: reader.schema() took 660ns
+00:15:41.039341 [debug]: batch-consume loop (for res in reader) took 37.73µs
+00:15:41.039418 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 1.063513ms
+00:15:41.039435 [debug]: concat_batches + normalize_result_column_names took 8.677µs
+00:15:41.039460 [debug]: record_current_span_status_from_attrs took 3.302µs
+00:15:41.039470 [debug]: Query executed on node unknown:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='nhle'
+        and type='sqlite'
+    
+  
+00:15:41.039507 [debug]: drop(query_span_guard) (span exit/export) took 39.899µs
+00:15:41.039956 [debug]: create_debug_span(...).entered() took 7.735µs
+00:15:41.040652 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 421.726µs
+00:15:41.040683 [debug]: reader.schema() took 189ns
+00:15:41.040717 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 731.49µs
+00:15:41.040724 [debug]: concat_batches + normalize_result_column_names took 3.49µs
+00:15:41.040729 [debug]: record_current_span_status_from_attrs took 944ns
+00:15:41.040732 [debug]: Query executed on node unknown:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+    
+    
+        create schema if not exists "nhle"."silver"
+    
+00:15:41.040763 [debug]: drop(query_span_guard) (span exit/export) took 30.844µs
+00:15:41.041410 [info ]: Started rendering (1 nodes)
+00:15:41.041490 [info ]: Started model silver.team_standings
+00:15:41.041506 [debug]: Started rendering model silver.team_standings
+00:15:41.042267 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/compiled/hockey_analytics/models/silver/team_standings.sql
+00:15:41.042461 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+00:15:41.042544 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:15:41.042618 [info ]: Started analyzing (1 nodes)
+00:15:41.042753 [debug]: Started analyzing model silver.team_standings
+00:15:41.088819 [debug]: Finished analyzing [  0.05s] model silver.team_standings [success]
+00:15:41.088927 [info ]: Finished analyzing [  0.05s] (1 nodes, 0 skipped, 0 errors)
+00:15:41.088984 [info ]: Started running (1 nodes)
+00:15:41.089032 [info ]: Started running model silver.team_standings
+00:15:41.091613 [debug]: create_debug_span(...).entered() took 21.506µs
+00:15:41.097384 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 3.902127ms
+00:15:41.097426 [debug]: reader.schema() took 660ns
+00:15:41.097513 [debug]: batch-consume loop (for res in reader) took 80.27µs
+00:15:41.097591 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 5.923416ms
+00:15:41.097642 [debug]: concat_batches + normalize_result_column_names took 22.072µs
+00:15:41.097651 [debug]: record_current_span_status_from_attrs took 2.735µs
+00:15:41.097658 [debug]: Query executed on node model.hockey_analytics.team_standings:
+SELECT table_catalog, table_schema, table_name, table_type FROM information_schema.tables WHERE table_schema = 'silver' AND lower(table_catalog) = lower('nhle')
+00:15:41.097696 [debug]: drop(query_span_guard) (span exit/export) took 40.183µs
+00:15:41.099846 [debug]: Writing runtime sql for node "model.hockey_analytics.team_standings"
+00:15:41.100572 [debug]: create_debug_span(...).entered() took 10.376µs
+00:15:41.106431 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 4.54929ms
+00:15:41.106474 [debug]: reader.schema() took 566ns
+00:15:41.106538 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 5.937847ms
+00:15:41.106549 [debug]: concat_batches + normalize_result_column_names took 6.037µs
+00:15:41.106555 [debug]: record_current_span_status_from_attrs took 2.924µs
+00:15:41.106566 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+  
+  create view "nhle"."silver"."team_standings__dbt_tmp" as (
+    with bronze_team_standings as (
+    select
+        conference_abbrev,
+        conference_home_sequence,
+        conference_l10_sequence,
+        conference_name,
+        conference_road_sequence,
+        conference_sequence,
+        date,
+        division_abbrev,
+        division_home_sequence,
+        division_l10_sequence,
+        division_name,
+        division_road_sequence,
+        division_sequence,
+        game_type_id,
+        games_played,
+        goal_differential,
+        goal_differential_pctg,
+        goal_against,
+        goal_for,
+        goals_for_pctg,
+        home_games_played,
+        home_goal_differential,
+        home_goals_against,
+        home_goals_for,
+        home_losses,
+        home_ot_losses,
+        home_points,
+        home_regulation_plus_ot_wins,
+        home_regulation_wins,
+        home_ties,
+        home_wins,
+        l10_games_played,
+        l10_goal_differential,
+        l10_goals_against,
+        l10_goals_for,
+        l10_losses,
+        l10_ot_losses,
+        l10_points,
+        l10_regulation_plus_ot_wins,
+        l10_regulation_wins,
+        l10_ties,
+        l10_wins,
+        league_home_sequence,
+        league_l10_sequence,
+        league_road_sequence,
+        league_sequence,
+        losses,
+        ot_losses,
+        point_pctg,
+        points,
+        regulation_plus_ot_win_pctg,
+        regulation_plus_ot_wins,
+        regulation_win_pctg,
+        regulation_wins,
+        road_games_played,
+        road_goal_differential,
+        road_goals_against,
+        road_goals_for,
+        road_losses,
+        road_ot_losses,
+        road_points,
+        road_regulation_plus_ot_wins,
+        road_regulation_wins,
+        road_ties,
+        road_wins,
+        season_id,
+        shootout_losses,
+        shootout_wins,
+        streak_code,
+        streak_count,
+        team_logo,
+        team_logo_dark,
+        "ties",
+        waivers_sequence,
+        wildcard_sequence,
+        win_pctg,
+        wins,
+        team_abbrev__default,
+        team_common_name__default,
+        team_name__default,
+        team_name__fr,
+        place_name__default,
+        place_name__fr,
+        team_common_name__fr
+    from "nhle"."bronze"."nhle_team_standings" 
+)
+
+select
+    *
+from bronze_team_standings
+  );
+
+00:15:41.106612 [debug]: drop(query_span_guard) (span exit/export) took 52.351µs
+00:15:41.108988 [debug]: create_debug_span(...).entered() took 17.262µs
+00:15:41.117683 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 8.341246ms
+00:15:41.117726 [debug]: reader.schema() took 660ns
+00:15:41.117783 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 8.746466ms
+00:15:41.117814 [debug]: concat_batches + normalize_result_column_names took 6.131µs
+00:15:41.117825 [debug]: record_current_span_status_from_attrs took 4.056µs
+00:15:41.117844 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+alter view "nhle"."silver"."team_standings" rename to "team_standings__dbt_backup"
+00:15:41.117921 [debug]: drop(query_span_guard) (span exit/export) took 81.497µs
+00:15:41.119448 [debug]: create_debug_span(...).entered() took 9.15µs
+00:15:41.122347 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.670621ms
+00:15:41.122384 [debug]: reader.schema() took 755ns
+00:15:41.122433 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.9552ms
+00:15:41.122443 [debug]: concat_batches + normalize_result_column_names took 6.037µs
+00:15:41.122452 [debug]: record_current_span_status_from_attrs took 2.264µs
+00:15:41.122459 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+alter view "nhle"."silver"."team_standings__dbt_tmp" rename to "team_standings"
+00:15:41.122495 [debug]: drop(query_span_guard) (span exit/export) took 38.862µs
+00:15:41.124849 [debug]: create_debug_span(...).entered() took 18.299µs
+00:15:41.127888 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.664018ms
+00:15:41.127925 [debug]: reader.schema() took 471ns
+00:15:41.127973 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.07037ms
+00:15:41.128007 [debug]: concat_batches + normalize_result_column_names took 5.943µs
+00:15:41.128017 [debug]: record_current_span_status_from_attrs took 3.113µs
+00:15:41.128024 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+      drop view if exists "nhle"."silver"."team_standings__dbt_backup" cascade
+    
+00:15:41.128064 [debug]: drop(query_span_guard) (span exit/export) took 42.54µs
+00:15:41.128713 [info ]: Finished running [  0.04s] model silver.team_standings [success]
+00:15:41.128809 [info ]: Finished running [  0.04s] (1 nodes, 0 skipped, 0 errors)
+00:15:41.128930 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.09s]
+00:15:41.266439 [info ]: 
+==================== Execution Summary =====================
+Finished 'build' successfully for target 'dev' [549ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+==================== 2026-11-20T00:16:08.765596Z | 01a1f64f-843a-75f2-8fe1-1304998bfb18 ====================
+00:16:08.765807 [info ]: dbt 2.0.12
+00:16:08.766068 [info ]: Started loading project
+00:16:08.766950 [info ]: Loading profiles.yml
+00:16:08.774365 [debug]:    Started loading packages
+00:16:08.775269 [debug]:     Loaded [  0.00s] packages
+00:16:08.775919 [info ]: Finished loading project [  0.01s]
+00:16:08.776255 [info ]: Started parsing (3 nodes)
+00:16:08.813283 [debug]: Finished parsing models/silver/_sources.yml [  0.00s]
+00:16:08.813539 [debug]:    Started building model nodes
+00:16:08.813539 [debug]:    Started building model nodes
+00:16:08.813613 [debug]:   Finished [  0.00s] building model nodes
+00:16:08.813717 [debug]:   Finished [  0.00s] building model nodes
+00:16:08.814307 [debug]:    Started resolving data tests
+00:16:08.814366 [debug]:   Finished [  0.00s] resolving data tests
+00:16:08.814476 [debug]:    Started resolving data tests
+00:16:08.814538 [debug]:   Finished [  0.00s] resolving data tests
+00:16:08.814880 [debug]: Finished parsing models/gold/team_standings_by_day.sql [  0.00s]
+00:16:08.815375 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+00:16:08.815466 [debug]:    Started building model nodes
+00:16:08.816238 [debug]:   Finished [  0.00s] building model nodes
+00:16:08.816680 [debug]:    Started resolving data tests
+00:16:08.816729 [debug]:   Finished [  0.00s] resolving data tests
+00:16:08.817322 [debug]:    Started typechecking macros
+00:16:08.935840 [debug]:   Finished [  0.12s] typechecking macros
+00:16:08.936577 [info ]: Finished parsing [  0.16s] (3 nodes, 0 skipped, 0 errors)
+00:16:08.948849 [info ]: Started scheduling
+00:16:08.948982 [info ]: Finished scheduling [  0.00s]
+00:16:08.950737 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "nhle", schema: "bronze", table: "nhle_team_standings" }) and interval: None
+00:16:08.952378 [info ]: Started building task graph
+00:16:08.952537 [info ]: Finished building task graph [  0.00s]
+00:16:08.955030 [debug]: DuckDB driver resolved: duckdb 1.5.4
+00:16:08.990185 [debug]: create_debug_span(...).entered() took 29.348µs
+00:16:08.992248 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 808.236µs
+00:16:08.992295 [debug]: reader.schema() took 661ns
+00:16:08.992368 [debug]: batch-consume loop (for res in reader) took 66.622µs
+00:16:08.992445 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.213613ms
+00:16:08.992492 [debug]: concat_batches + normalize_result_column_names took 16.137µs
+00:16:08.992506 [debug]: record_current_span_status_from_attrs took 7.738µs
+00:16:08.992513 [debug]: Query executed on node unknown:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"nhle"'
+    
+  
+  
+00:16:08.992553 [debug]: drop(query_span_guard) (span exit/export) took 41.804µs
+00:16:08.993252 [debug]: create_debug_span(...).entered() took 9.059µs
+00:16:08.994363 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 619.223µs
+00:16:08.994428 [debug]: reader.schema() took 660ns
+00:16:08.994462 [debug]: batch-consume loop (for res in reader) took 25.007µs
+00:16:08.994524 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 1.239295ms
+00:16:08.994563 [debug]: concat_batches + normalize_result_column_names took 11.796µs
+00:16:08.994574 [debug]: record_current_span_status_from_attrs took 3.114µs
+00:16:08.994582 [debug]: Query executed on node unknown:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='nhle'
+        and type='sqlite'
+    
+  
+00:16:08.994653 [debug]: drop(query_span_guard) (span exit/export) took 72.473µs
+00:16:08.995142 [debug]: create_debug_span(...).entered() took 10.003µs
+00:16:08.995879 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 490.32µs
+00:16:08.995913 [debug]: reader.schema() took 378ns
+00:16:08.995981 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 805.499µs
+00:16:08.996013 [debug]: concat_batches + normalize_result_column_names took 5.945µs
+00:16:08.996022 [debug]: record_current_span_status_from_attrs took 2.076µs
+00:16:08.996028 [debug]: Query executed on node unknown:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+    
+    
+        create schema if not exists "nhle"."silver"
+    
+00:16:08.996064 [debug]: drop(query_span_guard) (span exit/export) took 37.746µs
+00:16:08.996340 [info ]: Started rendering (1 nodes)
+00:16:08.996432 [info ]: Started model silver.team_standings
+00:16:08.996449 [debug]: Started rendering model silver.team_standings
+00:16:08.997211 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/compiled/hockey_analytics/models/silver/team_standings.sql
+00:16:08.997326 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+00:16:08.997408 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:16:08.997500 [info ]: Started analyzing (1 nodes)
+00:16:08.997545 [debug]: Started analyzing model silver.team_standings
+00:16:09.006935 [debug]: Finished analyzing [  0.01s] model silver.team_standings [success]
+00:16:09.007032 [info ]: Finished analyzing [  0.01s] (1 nodes, 0 skipped, 0 errors)
+00:16:09.007098 [info ]: Started running (1 nodes)
+00:16:09.007171 [info ]: Started running model silver.team_standings
+00:16:09.008617 [debug]: create_debug_span(...).entered() took 11.418µs
+00:16:09.012900 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.917953ms
+00:16:09.012942 [debug]: reader.schema() took 377ns
+00:16:09.013022 [debug]: batch-consume loop (for res in reader) took 73.039µs
+00:16:09.013082 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 4.428641ms
+00:16:09.013111 [debug]: concat_batches + normalize_result_column_names took 22.27µs
+00:16:09.013137 [debug]: record_current_span_status_from_attrs took 2.831µs
+00:16:09.013147 [debug]: Query executed on node model.hockey_analytics.team_standings:
+SELECT table_catalog, table_schema, table_name, table_type FROM information_schema.tables WHERE table_schema = 'silver' AND lower(table_catalog) = lower('nhle')
+00:16:09.013183 [debug]: drop(query_span_guard) (span exit/export) took 38.218µs
+00:16:09.015328 [debug]: Writing runtime sql for node "model.hockey_analytics.team_standings"
+00:16:09.016048 [debug]: create_debug_span(...).entered() took 12.834µs
+00:16:09.020985 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 3.537648ms
+00:16:09.021025 [debug]: reader.schema() took 378ns
+00:16:09.021076 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 4.997474ms
+00:16:09.021087 [debug]: concat_batches + normalize_result_column_names took 6.511µs
+00:16:09.021114 [debug]: record_current_span_status_from_attrs took 2.926µs
+00:16:09.021128 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+  
+  create view "nhle"."silver"."team_standings__dbt_tmp" as (
+    with bronze_team_standings as (
+    select
+        conference_abbrev,
+        conference_home_sequence,
+        conference_l10_sequence,
+        conference_name,
+        conference_road_sequence,
+        conference_sequence,
+        date,
+        division_abbrev,
+        division_home_sequence,
+        division_l10_sequence,
+        division_name,
+        division_road_sequence,
+        division_sequence,
+        game_type_id,
+        games_played,
+        goal_differential,
+        goal_differential_pctg,
+        goal_against,
+        goal_for,
+        goals_for_pctg,
+        home_games_played,
+        home_goal_differential,
+        home_goals_against,
+        home_goals_for,
+        home_losses,
+        home_ot_losses,
+        home_points,
+        home_regulation_plus_ot_wins,
+        home_regulation_wins,
+        home_ties,
+        home_wins,
+        l10_games_played,
+        l10_goal_differential,
+        l10_goals_against,
+        l10_goals_for,
+        l10_losses,
+        l10_ot_losses,
+        l10_points,
+        l10_regulation_plus_ot_wins,
+        l10_regulation_wins,
+        l10_ties,
+        l10_wins,
+        league_home_sequence,
+        league_l10_sequence,
+        league_road_sequence,
+        league_sequence,
+        losses,
+        ot_losses,
+        point_pctg,
+        points,
+        regulation_plus_ot_win_pctg,
+        regulation_plus_ot_wins,
+        regulation_win_pctg,
+        regulation_wins,
+        road_games_played,
+        road_goal_differential,
+        road_goals_against,
+        road_goals_for,
+        road_losses,
+        road_ot_losses,
+        road_points,
+        road_regulation_plus_ot_wins,
+        road_regulation_wins,
+        road_ties,
+        road_wins,
+        season_id,
+        shootout_losses,
+        shootout_wins,
+        streak_code,
+        streak_count,
+        team_logo,
+        team_logo_dark,
+        "ties",
+        waivers_sequence,
+        wildcard_sequence,
+        win_pctg,
+        wins,
+        team_abbrev__default,
+        team_common_name__default,
+        team_name__default,
+        team_name__fr,
+        place_name__default,
+        place_name__fr,
+        team_common_name__fr
+    from "nhle"."bronze"."nhle_team_standings" 
+)
+
+select
+    *
+from bronze_team_standings
+  );
+
+00:16:09.021170 [debug]: drop(query_span_guard) (span exit/export) took 48.693µs
+00:16:09.022871 [debug]: create_debug_span(...).entered() took 9.719µs
+00:16:09.025859 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.751587ms
+00:16:09.025895 [debug]: reader.schema() took 471ns
+00:16:09.025933 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.033361ms
+00:16:09.025943 [debug]: concat_batches + normalize_result_column_names took 5.756µs
+00:16:09.025948 [debug]: record_current_span_status_from_attrs took 2.36µs
+00:16:09.025955 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+alter view "nhle"."silver"."team_standings" rename to "team_standings__dbt_backup"
+00:16:09.025996 [debug]: drop(query_span_guard) (span exit/export) took 43.785µs
+00:16:09.027519 [debug]: create_debug_span(...).entered() took 8.775µs
+00:16:09.030181 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.455943ms
+00:16:09.030223 [debug]: reader.schema() took 472ns
+00:16:09.030266 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.717711ms
+00:16:09.030275 [debug]: concat_batches + normalize_result_column_names took 5.661µs
+00:16:09.030284 [debug]: record_current_span_status_from_attrs took 1.793µs
+00:16:09.030290 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+alter view "nhle"."silver"."team_standings__dbt_tmp" rename to "team_standings"
+00:16:09.030328 [debug]: drop(query_span_guard) (span exit/export) took 39.445µs
+00:16:09.032478 [debug]: create_debug_span(...).entered() took 12.834µs
+00:16:09.035669 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.932014ms
+00:16:09.035707 [debug]: reader.schema() took 472ns
+00:16:09.035756 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.241531ms
+00:16:09.035766 [debug]: concat_batches + normalize_result_column_names took 5.945µs
+00:16:09.035771 [debug]: record_current_span_status_from_attrs took 2.359µs
+00:16:09.035778 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+      drop view if exists "nhle"."silver"."team_standings__dbt_backup" cascade
+    
+00:16:09.035824 [debug]: drop(query_span_guard) (span exit/export) took 48.032µs
+00:16:09.036475 [info ]: Finished running [  0.03s] model silver.team_standings [success]
+00:16:09.036566 [info ]: Finished running [  0.03s] (1 nodes, 0 skipped, 0 errors)
+00:16:09.036616 [info ]:  Succeeded model silver.team_standings (view) [1 of 1 in 0.04s]
+00:16:09.158557 [info ]: 
+==================== Execution Summary =====================
+Finished 'run' successfully for target 'dev' [392ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+==================== 2026-11-20T00:25:34.180425Z | 01a1f658-2438-7092-b4ee-6b064bb3a462 ====================
+00:25:34.197864 [info ]: dbt 2.0.12
+00:25:34.224585 [info ]: Started loading project
+00:25:34.296463 [info ]: Loading profiles.yml
+00:25:34.357663 [info ]: Finished loading project [  0.13s]
+00:25:34.394700 [info ]: Started debugging
+00:25:34.394808 [info ]: Debugging profile: dev
+00:25:34.394885 [info ]: Debugging dbt version: 2.0.12
+00:25:34.394957 [info ]: Debugging platform: linux x86_64 (unix)
+00:25:34.400060 [info ]: Debugging adapter type: duckdb (remote)
+00:25:34.403181 [info ]: Debugging dependencies:
+  git: OK
+00:25:34.403305 [info ]: Debugging connection:
+  "path": "../nhle.duckdb"
+00:25:34.408986 [debug]: DuckDB driver resolved: duckdb 1.5.4
+00:25:34.658748 [debug]: borrow_tlocal_connection() took 254.572811ms
+00:25:34.660882 [debug]: create_debug_span(...).entered() took 31.067µs
+00:25:34.673026 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 11.448706ms
+00:25:34.673070 [debug]: reader.schema() took 567ns
+00:25:34.673139 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 12.22754ms
+00:25:34.673179 [debug]: concat_batches + normalize_result_column_names took 35.787µs
+00:25:34.673216 [debug]: record_current_span_status_from_attrs took 11.992µs
+00:25:34.673229 [debug]: Query executed on node unknown:
+select 1 as id
+00:25:34.673287 [debug]: drop(query_span_guard) (span exit/export) took 63.833µs
+00:25:34.679894 [debug]: adapter.execute() (full call, incl. adbc_execute_with_options) took 21.095746ms
+00:25:34.680073 [info ]: Debugging connection test: OK
+00:25:34.683215 [info ]: Debugged All checks passed!
+00:25:34.683322 [info ]: Finished debugging [  0.29s]
+00:25:34.835540 [info ]: 
+==================== Execution Summary =====================
+Finished 'debug' successfully for target 'dev' [655ms]
+==================== 2026-11-20T00:25:37.007669Z | 01a1f658-2fec-7700-9866-ae4e3b98f5db ====================
+00:25:37.007866 [info ]: dbt 2.0.12
+00:25:37.008194 [info ]: Started loading project
+00:25:37.008970 [info ]: Loading profiles.yml
+00:25:37.017379 [debug]:    Started loading packages
+00:25:37.020597 [debug]:     Loaded [  0.00s] packages
+00:25:37.021416 [info ]: Finished loading project [  0.01s]
+00:25:37.048512 [info ]: Started parsing (4 nodes)
+00:25:37.094760 [debug]: Finished parsing models/silver/_sources.yml [  0.00s]
+00:25:37.094975 [debug]: Finished parsing models/silver/schema.yml [  0.00s]
+00:25:37.095252 [debug]:    Started building model nodes
+00:25:37.095299 [debug]:   Finished [  0.00s] building model nodes
+00:25:37.095529 [debug]:    Started building model nodes
+00:25:37.095587 [debug]:   Finished [  0.00s] building model nodes
+00:25:37.096255 [debug]:    Started resolving data tests
+00:25:37.096330 [debug]:   Finished [  0.00s] resolving data tests
+00:25:37.096532 [debug]:    Started resolving data tests
+00:25:37.096586 [debug]:   Finished [  0.00s] resolving data tests
+00:25:37.103150 [debug]: Finished parsing models/gold/team_standings_by_day.sql [  0.00s]
+00:25:37.103974 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+00:25:37.104136 [debug]:    Started building model nodes
+00:25:37.106798 [debug]:   Finished [  0.00s] building model nodes
+00:25:37.107305 [debug]:    Started resolving data tests
+00:25:37.107981 [debug]: Finished parsing target/generic_tests/not_null_team_standings_date.sql [  0.00s]
+00:25:37.108366 [debug]:   Finished [  0.00s] resolving data tests
+00:25:37.108909 [debug]:    Started typechecking macros
+00:25:37.226058 [debug]:   Finished [  0.12s] typechecking macros
+00:25:37.227713 [info ]: Finished parsing [  0.18s] (4 nodes, 0 skipped, 0 errors)
+00:25:37.238265 [info ]: Started scheduling
+00:25:37.238429 [info ]: Finished scheduling [  0.00s]
+00:25:37.239734 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "nhle", schema: "silver", table: "team_standings" }) and interval: None
+00:25:37.248001 [info ]: Started building task graph
+00:25:37.248231 [info ]: Finished building task graph [  0.00s]
+00:25:37.281203 [info ]: Started rendering (1 nodes)
+00:25:37.281290 [info ]: Started test dbt_test__audit.not_null_team_standings_date
+00:25:37.281306 [debug]: Started rendering test dbt_test__audit.not_null_team_standings_date
+00:25:37.285026 [debug]: Compiled SQL for node test.hockey_analytics.not_null_team_standings_date.dfde82a4ab at target/compiled/hockey_analytics/target/generic_tests/not_null_team_standings_date.sql
+00:25:37.285181 [debug]: Finished rendering [  0.00s] test dbt_test__audit.not_null_team_standings_date [success]
+00:25:37.285270 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:25:37.285367 [info ]: Started analyzing (1 nodes)
+00:25:37.285435 [debug]: Started analyzing test dbt_test__audit.not_null_team_standings_date
+00:25:37.331370 [debug]: Finished analyzing [  0.05s] test dbt_test__audit.not_null_team_standings_date [success]
+00:25:37.331483 [info ]: Finished analyzing [  0.05s] (1 nodes, 0 skipped, 0 errors)
+00:25:37.331629 [info ]: Started running (1 nodes)
+00:25:37.331681 [info ]: Started running test dbt_test__audit.not_null_team_standings_date
+00:25:37.333667 [debug]: Writing runtime sql for node "test.hockey_analytics.not_null_team_standings_date.dfde82a4ab"
+00:25:37.335414 [debug]: DuckDB driver resolved: duckdb 1.5.4
+00:25:37.370735 [debug]: create_debug_span(...).entered() took 25.684µs
+00:25:37.374582 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.37023ms
+00:25:37.374617 [debug]: reader.schema() took 472ns
+00:25:37.374759 [debug]: batch-consume loop (for res in reader) took 133.236µs
+00:25:37.374820 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 4.041664ms
+00:25:37.374866 [debug]: concat_batches + normalize_result_column_names took 18.602µs
+00:25:37.374893 [debug]: record_current_span_status_from_attrs took 2.549µs
+00:25:37.374903 [debug]: Query executed on node test.hockey_analytics.not_null_team_standings_date.dfde82a4ab:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.hockey_analytics.not_null_team_standings_date.dfde82a4ab", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select date
+from "nhle"."silver"."team_standings"
+where date is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+00:25:37.374940 [debug]: drop(query_span_guard) (span exit/export) took 39.754µs
+00:25:37.375615 [info ]: Finished running [  0.04s] test dbt_test__audit.not_null_team_standings_date [pass]
+00:25:37.375704 [info ]: Finished running [  0.04s] (1 nodes, 0 skipped, 0 errors)
+00:25:37.375767 [info ]:     Passed test  not_null_team_standings_date [1 of 1 in 0.09s]
+00:25:37.429444 [info ]: 
+==================== Execution Summary =====================
+Finished 'test' successfully for target 'dev' [421ms]
+Processed: 1 test
+Summary: 1 total | 1 success
+==================== 2026-11-20T00:25:45.128691Z | 01a1f658-4fa1-7920-9ffa-3044cdf70202 ====================
+00:25:45.128884 [info ]: dbt 2.0.12
+00:25:45.129139 [info ]: Started loading project
+00:25:45.129904 [info ]: Loading profiles.yml
+00:25:45.138403 [debug]:    Started loading packages
+00:25:45.139412 [debug]:     Loaded [  0.00s] packages
+00:25:45.140531 [info ]: Finished loading project [  0.01s]
+00:25:45.140888 [info ]: Started parsing (4 nodes)
+00:25:45.187507 [debug]: Finished parsing models/silver/_sources.yml [  0.00s]
+00:25:45.187771 [debug]: Finished parsing models/silver/schema.yml [  0.00s]
+00:25:45.188121 [debug]:    Started building model nodes
+00:25:45.188174 [debug]:   Finished [  0.00s] building model nodes
+00:25:45.188602 [debug]:    Started building model nodes
+00:25:45.188642 [debug]:   Finished [  0.00s] building model nodes
+00:25:45.189180 [debug]:    Started resolving data tests
+00:25:45.189250 [debug]:   Finished [  0.00s] resolving data tests
+00:25:45.189478 [debug]: Finished parsing models/gold/team_standings_by_day.sql [  0.00s]
+00:25:45.189898 [debug]:    Started resolving data tests
+00:25:45.189970 [debug]:   Finished [  0.00s] resolving data tests
+00:25:45.190153 [debug]: Finished parsing models/silver/team_standings.sql [  0.00s]
+00:25:45.190247 [debug]:    Started building model nodes
+00:25:45.192361 [debug]:   Finished [  0.00s] building model nodes
+00:25:45.193055 [debug]:    Started resolving data tests
+00:25:45.193903 [debug]: Finished parsing target/generic_tests/not_null_team_standings_date.sql [  0.00s]
+00:25:45.194450 [debug]:   Finished [  0.00s] resolving data tests
+00:25:45.195062 [debug]:    Started typechecking macros
+00:25:45.319392 [debug]:   Finished [  0.12s] typechecking macros
+00:25:45.320229 [info ]: Finished parsing [  0.18s] (4 nodes, 0 skipped, 0 errors)
+00:25:45.336091 [info ]: Started scheduling
+00:25:45.336222 [info ]: Finished scheduling [  0.00s]
+00:25:45.338511 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "nhle", schema: "bronze", table: "nhle_team_standings" }) and interval: None
+00:25:45.340755 [info ]: Started building task graph
+00:25:45.340957 [info ]: Finished building task graph [  0.00s]
+00:25:45.343411 [debug]: DuckDB driver resolved: duckdb 1.5.4
+00:25:45.375556 [debug]: create_debug_span(...).entered() took 27.378µs
+00:25:45.377625 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 940.686µs
+00:25:45.377679 [debug]: reader.schema() took 569ns
+00:25:45.377750 [debug]: batch-consume loop (for res in reader) took 64.607µs
+00:25:45.377820 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.225153ms
+00:25:45.377861 [debug]: concat_batches + normalize_result_column_names took 16.484µs
+00:25:45.377873 [debug]: record_current_span_status_from_attrs took 6.916µs
+00:25:45.377880 [debug]: Query executed on node unknown:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"nhle"'
+    
+  
+  
+00:25:45.377918 [debug]: drop(query_span_guard) (span exit/export) took 39.882µs
+00:25:45.378487 [debug]: create_debug_span(...).entered() took 8.052µs
+00:25:45.379329 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 359.506µs
+00:25:45.379360 [debug]: reader.schema() took 284ns
+00:25:45.379381 [debug]: batch-consume loop (for res in reader) took 15.347µs
+00:25:45.379408 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 889.436µs
+00:25:45.379414 [debug]: concat_batches + normalize_result_column_names took 2.747µs
+00:25:45.379417 [debug]: record_current_span_status_from_attrs took 947ns
+00:25:45.379421 [debug]: Query executed on node unknown:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='nhle'
+        and type='sqlite'
+    
+  
+00:25:45.379450 [debug]: drop(query_span_guard) (span exit/export) took 29.177µs
+00:25:45.379738 [debug]: create_debug_span(...).entered() took 5.21µs
+00:25:45.380533 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 650.712µs
+00:25:45.380568 [debug]: reader.schema() took 474ns
+00:25:45.380620 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 851.353µs
+00:25:45.380632 [debug]: concat_batches + normalize_result_column_names took 6.821µs
+00:25:45.380638 [debug]: record_current_span_status_from_attrs took 2.652µs
+00:25:45.380645 [debug]: Query executed on node unknown:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+    
+    
+        create schema if not exists "nhle"."silver"
+    
+00:25:45.380667 [debug]: drop(query_span_guard) (span exit/export) took 25.294µs
+00:25:45.381020 [info ]: Started rendering (2 nodes)
+00:25:45.381201 [info ]: Started model silver.team_standings
+00:25:45.381229 [debug]: Started rendering model silver.team_standings
+00:25:45.382050 [debug]: Compiled SQL for node model.hockey_analytics.team_standings at target/compiled/hockey_analytics/models/silver/team_standings.sql
+00:25:45.382244 [debug]: Finished rendering [  0.00s] model silver.team_standings [success]
+00:25:45.382459 [info ]: Started analyzing (2 nodes)
+00:25:45.382554 [debug]: Started analyzing model silver.team_standings
+00:25:45.396039 [debug]: Finished analyzing [  0.01s] model silver.team_standings [success]
+00:25:45.396161 [info ]: Started running (2 nodes)
+00:25:45.396207 [info ]: Started running model silver.team_standings
+00:25:45.397810 [debug]: create_debug_span(...).entered() took 12.504µs
+00:25:45.401630 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.450614ms
+00:25:45.401666 [debug]: reader.schema() took 758ns
+00:25:45.401746 [debug]: batch-consume loop (for res in reader) took 73.133µs
+00:25:45.401806 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.959595ms
+00:25:45.401853 [debug]: concat_batches + normalize_result_column_names took 21.22µs
+00:25:45.401862 [debug]: record_current_span_status_from_attrs took 2.652µs
+00:25:45.401868 [debug]: Query executed on node model.hockey_analytics.team_standings:
+SELECT table_catalog, table_schema, table_name, table_type FROM information_schema.tables WHERE table_schema = 'silver' AND lower(table_catalog) = lower('nhle')
+00:25:45.401904 [debug]: drop(query_span_guard) (span exit/export) took 37.703µs
+00:25:45.404002 [debug]: Writing runtime sql for node "model.hockey_analytics.team_standings"
+00:25:45.404715 [debug]: create_debug_span(...).entered() took 11.557µs
+00:25:45.410808 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 4.731943ms
+00:25:45.410848 [debug]: reader.schema() took 474ns
+00:25:45.410895 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 6.149129ms
+00:25:45.410909 [debug]: concat_batches + normalize_result_column_names took 6.631µs
+00:25:45.410917 [debug]: record_current_span_status_from_attrs took 2.842µs
+00:25:45.410932 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+  
+  create view "nhle"."silver"."team_standings__dbt_tmp" as (
+    with bronze_team_standings as (
+    select
+        conference_abbrev,
+        conference_home_sequence,
+        conference_l10_sequence,
+        conference_name,
+        conference_road_sequence,
+        conference_sequence,
+        date,
+        division_abbrev,
+        division_home_sequence,
+        division_l10_sequence,
+        division_name,
+        division_road_sequence,
+        division_sequence,
+        game_type_id,
+        games_played,
+        goal_differential,
+        goal_differential_pctg,
+        goal_against,
+        goal_for,
+        goals_for_pctg,
+        home_games_played,
+        home_goal_differential,
+        home_goals_against,
+        home_goals_for,
+        home_losses,
+        home_ot_losses,
+        home_points,
+        home_regulation_plus_ot_wins,
+        home_regulation_wins,
+        home_ties,
+        home_wins,
+        l10_games_played,
+        l10_goal_differential,
+        l10_goals_against,
+        l10_goals_for,
+        l10_losses,
+        l10_ot_losses,
+        l10_points,
+        l10_regulation_plus_ot_wins,
+        l10_regulation_wins,
+        l10_ties,
+        l10_wins,
+        league_home_sequence,
+        league_l10_sequence,
+        league_road_sequence,
+        league_sequence,
+        losses,
+        ot_losses,
+        point_pctg,
+        points,
+        regulation_plus_ot_win_pctg,
+        regulation_plus_ot_wins,
+        regulation_win_pctg,
+        regulation_wins,
+        road_games_played,
+        road_goal_differential,
+        road_goals_against,
+        road_goals_for,
+        road_losses,
+        road_ot_losses,
+        road_points,
+        road_regulation_plus_ot_wins,
+        road_regulation_wins,
+        road_ties,
+        road_wins,
+        season_id,
+        shootout_losses,
+        shootout_wins,
+        streak_code,
+        streak_count,
+        team_logo,
+        team_logo_dark,
+        "ties",
+        waivers_sequence,
+        wildcard_sequence,
+        win_pctg,
+        wins,
+        team_abbrev__default,
+        team_common_name__default,
+        team_name__default,
+        team_name__fr,
+        place_name__default,
+        place_name__fr,
+        team_common_name__fr
+    from "nhle"."bronze"."nhle_team_standings" 
+)
+
+select
+    *
+from bronze_team_standings
+  );
+
+00:25:45.410988 [debug]: drop(query_span_guard) (span exit/export) took 66.123µs
+00:25:45.413123 [debug]: create_debug_span(...).entered() took 15.158µs
+00:25:45.420426 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 7.011187ms
+00:25:45.420463 [debug]: reader.schema() took 474ns
+00:25:45.420503 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 7.341422ms
+00:25:45.420515 [debug]: concat_batches + normalize_result_column_names took 6.347µs
+00:25:45.420525 [debug]: record_current_span_status_from_attrs took 2.463µs
+00:25:45.420531 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+alter view "nhle"."silver"."team_standings" rename to "team_standings__dbt_backup"
+00:25:45.420574 [debug]: drop(query_span_guard) (span exit/export) took 44.903µs
+00:25:45.422077 [debug]: create_debug_span(...).entered() took 8.431µs
+00:25:45.425648 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 3.367049ms
+00:25:45.425686 [debug]: reader.schema() took 379ns
+00:25:45.425726 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.618371ms
+00:25:45.425742 [debug]: concat_batches + normalize_result_column_names took 9µs
+00:25:45.425777 [debug]: record_current_span_status_from_attrs took 3.695µs
+00:25:45.425789 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+alter view "nhle"."silver"."team_standings__dbt_tmp" rename to "team_standings"
+00:25:45.425855 [debug]: drop(query_span_guard) (span exit/export) took 68.396µs
+00:25:45.428080 [debug]: create_debug_span(...).entered() took 10.8µs
+00:25:45.431026 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.69199ms
+00:25:45.431066 [debug]: reader.schema() took 379ns
+00:25:45.431114 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.003563ms
+00:25:45.431129 [debug]: concat_batches + normalize_result_column_names took 6.632µs
+00:25:45.431137 [debug]: record_current_span_status_from_attrs took 3.126µs
+00:25:45.431144 [debug]: Query executed on node model.hockey_analytics.team_standings:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.hockey_analytics.team_standings", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+      drop view if exists "nhle"."silver"."team_standings__dbt_backup" cascade
+    
+00:25:45.431202 [debug]: drop(query_span_guard) (span exit/export) took 59.113µs
+00:25:45.431860 [info ]: Finished running [  0.04s] model silver.team_standings [success]
+00:25:45.431956 [info ]:  Succeeded model silver.team_standings (view) [1 of 2 in 0.05s]
+00:25:45.432058 [info ]: Started test dbt_test__audit.not_null_team_standings_date
+00:25:45.432069 [debug]: Started rendering test dbt_test__audit.not_null_team_standings_date
+00:25:45.433158 [debug]: Compiled SQL for node test.hockey_analytics.not_null_team_standings_date.dfde82a4ab at target/compiled/hockey_analytics/target/generic_tests/not_null_team_standings_date.sql
+00:25:45.433505 [debug]: Finished rendering [  0.00s] test dbt_test__audit.not_null_team_standings_date [success]
+00:25:45.433656 [info ]: Finished rendering [  0.05s] (2 nodes, 0 skipped, 0 errors)
+00:25:45.433869 [debug]: Started analyzing test dbt_test__audit.not_null_team_standings_date
+00:25:45.435392 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_team_standings_date [success]
+00:25:45.435501 [info ]: Finished analyzing [  0.05s] (2 nodes, 0 skipped, 0 errors)
+00:25:45.435645 [info ]: Started running test dbt_test__audit.not_null_team_standings_date
+00:25:45.438271 [debug]: Writing runtime sql for node "test.hockey_analytics.not_null_team_standings_date.dfde82a4ab"
+00:25:45.439496 [debug]: create_debug_span(...).entered() took 15.062µs
+00:25:45.443320 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 995.346µs
+00:25:45.443356 [debug]: reader.schema() took 474ns
+00:25:45.443418 [debug]: batch-consume loop (for res in reader) took 55.702µs
+00:25:45.443481 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.939323ms
+00:25:45.443511 [debug]: concat_batches + normalize_result_column_names took 4.642µs
+00:25:45.443519 [debug]: record_current_span_status_from_attrs took 2.463µs
+00:25:45.443526 [debug]: Query executed on node test.hockey_analytics.not_null_team_standings_date.dfde82a4ab:
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.hockey_analytics.not_null_team_standings_date.dfde82a4ab", "profile_name": "hockey_analytics", "target_name": "dev"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select date
+from "nhle"."silver"."team_standings"
+where date is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+00:25:45.443636 [debug]: drop(query_span_guard) (span exit/export) took 112.352µs
+00:25:45.444387 [info ]: Finished running [  0.01s] test dbt_test__audit.not_null_team_standings_date [pass]
+00:25:45.444520 [info ]: Finished running [  0.05s] (2 nodes, 0 skipped, 0 errors)
+00:25:45.444578 [info ]:     Passed test  not_null_team_standings_date [2 of 2 in 0.01s]
+00:25:45.579125 [info ]: 
+==================== Execution Summary =====================
+Finished 'build' successfully for target 'dev' [450ms]
+Processed: 1 model | 1 test
+Summary: 2 total | 2 success
