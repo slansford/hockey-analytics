@@ -73,6 +73,15 @@ def load_nhle(start_date: date, end_date: date) -> None:
     load_info = pipeline.run(nhle_source(start_date, end_date))
     print(load_info)
 
+def load_nhle_file(start_date: date, end_date: date) -> None:
+    pipeline = dlt.pipeline(
+        pipeline_name="nhle_file",
+        destination="filesystem",
+        dataset_name="bronze"
+    )
+    load_info = pipeline.run(nhle_source(start_date, end_date), loader_file_format="csv")
+    print(load_info)
+
 if __name__ == "__main__":
     yesterday = date.today() - timedelta(days=1)
-    load_nhle(date(2026,9, 29), yesterday)
+    load_nhle_file(yesterday, yesterday)
