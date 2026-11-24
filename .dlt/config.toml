@@ -7,5 +7,6 @@ dlthub_telemetry = true
 [destination.duckdb]
 
 [destination.filesystem]
-bucket_url = "file:///home/slansford/projects/hockey-analytics"
-
+bucket_url="gs://hockey-analytics-api-data"
+layout="{table_name}/{load_id}_{file_id}_{YYYY}-{MM}-{DD}.{ext}"
+location="US"

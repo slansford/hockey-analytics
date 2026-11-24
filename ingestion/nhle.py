@@ -61,7 +61,7 @@ def nhle_source(start_date: date, end_date: date):
                         "position_group": group
                     }
 
-    return team_standings, games, player_game_stats
+    return team_standings#, games, player_game_stats
 
 def load_nhle(start_date: date, end_date: date) -> None:
     pipeline = dlt.pipeline(
@@ -79,7 +79,7 @@ def load_nhle_file(start_date: date, end_date: date) -> None:
         destination="filesystem",
         dataset_name="bronze"
     )
-    load_info = pipeline.run(nhle_source(start_date, end_date), loader_file_format="csv")
+    load_info = pipeline.run(nhle_source(start_date, end_date), loader_file_format="jsonl")
     print(load_info)
 
 if __name__ == "__main__":
