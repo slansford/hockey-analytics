@@ -72,7 +72,7 @@ with bronze_team_standings as (
         streak_count,
         team_logo,
         team_logo_dark,
-        "ties",
+        ties,
         waivers_sequence,
         wildcard_sequence,
         win_pctg,

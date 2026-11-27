@@ -1,0 +1,6 @@
+dlt[bigquery]
+dlt[duckdb]
+dlt[filesystem]
+
+dbt[bigquery]
+dbt[duckdb]

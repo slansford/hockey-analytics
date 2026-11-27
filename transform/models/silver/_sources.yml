@@ -1,6 +1,6 @@
 sources:
   - name: bronze
-    database: nhle
+    database: 'my-project-1546209889053'
     schema: bronze
     tables:
       - name: nhle_games

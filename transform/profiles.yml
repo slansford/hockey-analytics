@@ -1,7 +1,19 @@
 hockey_analytics:
-  target: dev
+  target: bq_dev
   outputs:
     dev:
       type: duckdb
       path: '../nhle.duckdb'
       threads: 4
+    bq_dev:
+      type: bigquery
+      method: service-account
+      project: 'my-project-1546209889053'
+      dataset: 'dev'
+      keyfile: '/Users/stephenlansford/projects/hockey-analytics/keys/gcp_dlt_loader_sa_key.json'
+    bq_prod:
+      type: bigquery
+      method: service-account
+      project: 'my-project-1546209889053'
+      dataset: 'analytics'
+      keyfile: '/Users/stephenlansford/projects/hockey-analytics/keys/gcp_dlt_loader_sa_key.json'

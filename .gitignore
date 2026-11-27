@@ -4,3 +4,5 @@
 transform/target/
 transform/logs/
 nhle.duckdb
+keys/
+logs/

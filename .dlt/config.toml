@@ -4,9 +4,19 @@
 log_level="WARNING"  # the system log level of dlt
 # use the dlthub_telemetry setting to enable/disable anonymous usage data reporting, see https://dlthub.com/docs/reference/telemetry
 dlthub_telemetry = true
-[destination.duckdb]
 
-[destination.filesystem]
+[destination.gcs]
+destination_type = "filesystem"
 bucket_url="gs://hockey-analytics-api-data"
-layout="{table_name}/{load_id}_{file_id}_{YYYY}-{MM}-{DD}.{ext}"
+layout="{table_name}/{YYYY}_{MM}_{DD}/{load_id}_{file_id}.{ext}"
+location="US"
+
+[destination.local_db]
+destination_type = "duckdb"
+credentials = "nhle.duckdb"
+
+[destination.local_file]
+destination_type = "filesystem"
+bucket_url="/Users/stephenlansford/projects/hockey-analytics/raw"
+layout="{table_name}/{YYYY}_{MM}_{DD}/{load_id}_{file_id}.{ext}"
 location="US"

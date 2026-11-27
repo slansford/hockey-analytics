@@ -16,8 +16,7 @@ def nhle_source(start_date: date, end_date: date):
     @dlt.resource(
             name="team_standings",
             table_name="nhle_team_standings",
-            write_disposition="merge",
-            primary_key=["date", "team_abbrev__default"]
+            write_disposition="append"
     )       
     def team_standings():
 
@@ -29,8 +28,7 @@ def nhle_source(start_date: date, end_date: date):
     @dlt.resource(
             name="games",
             table_name="nhle_games",
-            write_disposition="merge",
-            primary_key="id",
+            write_disposition="append",
             max_table_nesting=0
     )
     def games():
@@ -42,8 +40,7 @@ def nhle_source(start_date: date, end_date: date):
     @dlt.transformer(
         data_from=games,
         table_name="nhle_player_game_stats",
-        write_disposition="merge",
-        primary_key=["game_id", "player_id"]
+        write_disposition="append"
     )
     def player_game_stats(game):
         if game.get("gameState") not in ('OFF', 'FINAL'):
@@ -61,7 +58,7 @@ def nhle_source(start_date: date, end_date: date):
                         "position_group": group
                     }
 
-    return team_standings#, games, player_game_stats
+    return team_standings, games, player_game_stats
 
 def load_nhle(start_date: date, end_date: date) -> None:
     pipeline = dlt.pipeline(
@@ -76,7 +73,8 @@ def load_nhle(start_date: date, end_date: date) -> None:
 def load_nhle_file(start_date: date, end_date: date) -> None:
     pipeline = dlt.pipeline(
         pipeline_name="nhle_file",
-        destination="filesystem",
+        destination="bigquery",
+        staging="gcs",
         dataset_name="bronze"
     )
     load_info = pipeline.run(nhle_source(start_date, end_date), loader_file_format="jsonl")
