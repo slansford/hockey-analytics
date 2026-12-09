@@ -3,7 +3,7 @@ with silver as (
         date,
         conference_name,
         division_name,
-        team_name__default,
+        team_common_name__default,
         games_played,
         wins,
         losses,
@@ -17,7 +17,7 @@ select
     date,
     conference_name,
     division_name,
-    team_name__default as team_name,
+    team_common_name__default as team_name,
     games_played,
     wins,
     losses,
@@ -25,3 +25,5 @@ select
     points,
     point_pctg
 from silver
+
+order by date, conference_name, division_name, team_name desc

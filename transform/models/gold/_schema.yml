@@ -1,0 +1,6 @@
+models:
+  - name: fct_team_standings_daily
+    columns:
+      - name: date
+        data_tests:
+          - not_null
