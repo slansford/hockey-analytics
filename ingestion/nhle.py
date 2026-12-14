@@ -58,19 +58,9 @@ def nhle_source(start_date: date, end_date: date):
                         "position_group": group
                     }
 
-    return team_standings, games, player_game_stats
+    return team_standings
 
 def load_nhle(start_date: date, end_date: date) -> None:
-    pipeline = dlt.pipeline(
-        pipeline_name="nhle",
-        destination=dlt.destinations.duckdb("nhle.duckdb"),
-        dataset_name="bronze",
-    )
-
-    load_info = pipeline.run(nhle_source(start_date, end_date))
-    print(load_info)
-
-def load_nhle_file(start_date: date, end_date: date) -> None:
     pipeline = dlt.pipeline(
         pipeline_name="nhle_file",
         destination="bigquery",
@@ -81,5 +71,6 @@ def load_nhle_file(start_date: date, end_date: date) -> None:
     print(load_info)
 
 if __name__ == "__main__":
-    yesterday = date.today() - timedelta(days=1)
-    load_nhle_file(yesterday, yesterday)
+    start_date = date.today() - timedelta(days=8) # Last 7 days, ending yesterday
+    end_date = date.today() - timedelta(days=1) # Yesterday
+    load_nhle(start_date, end_date)
